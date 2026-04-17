@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Automation Daily · 17 Apr 2026</title>
+<style>
+  :root {
+    --bg: #0b0d10;
+    --panel: #13161b;
+    --ink: #e9eef5;
+    --dim: #8a94a5;
+    --accent: #ff7a45;
+    --accent-2: #6ee7b7;
+    --rule: #222831;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+  body {
+    font: 16px/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+    padding: 48px 20px 80px;
+    display: flex;
+    justify-content: center;
+  }
+  main { width: 100%; max-width: 760px; }
+  header { margin-bottom: 36px; }
+  .eyebrow {
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    font-size: 12px;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  h1 {
+    font-size: clamp(32px, 5vw, 44px);
+    line-height: 1.1;
+    margin: 8px 0 6px;
+    letter-spacing: -0.01em;
+  }
+  .sub { color: var(--dim); font-size: 15px; }
+  h2 {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: .14em;
+    color: var(--accent-2);
+    margin: 40px 0 14px;
+  }
+  ol, ul { padding-left: 0; list-style: none; margin: 0; }
+  li.item {
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin-bottom: 10px;
+    display: grid;
+    grid-template-columns: 34px 1fr;
+    gap: 14px;
+    align-items: start;
+  }
+  li.item .n {
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    color: var(--accent);
+    font-size: 18px;
+    line-height: 1.4;
+  }
+  li.item .title {
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 4px;
+  }
+  li.item .desc { color: var(--dim); font-size: 14.5px; }
+  li.item a { color: var(--ink); text-decoration: none; border-bottom: 1px dotted var(--dim); }
+  li.item a:hover { color: var(--accent); border-color: var(--accent); }
+  .note {
+    display: flex;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--rule);
+    color: var(--dim);
+    font-size: 14.5px;
+  }
+  .note:last-child { border-bottom: 0; }
+  .note b { color: var(--ink); font-weight: 600; }
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    color: var(--dim);
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  footer a { color: var(--dim); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">AI Automation · Daily Brief</div>
+    <h1>Agents leave the lab.</h1>
+    <p class="sub">Friday, 17 April 2026 — five Claude Code shifts and three signals from the wider market.</p>
+  </header>
+
+  <h2>Top 5 Claude Code updates</h2>
+  <ol>
+    <li class="item">
+      <div class="n">01</div>
+      <div>
+        <div class="title">Opus 4.7 + <code>/effort</code> slider</div>
+        <div class="desc">A new <b>xhigh</b> effort tier with an interactive slider lets you trade latency for depth mid-session. Opus 4.7 is live for Max subscribers with auto-mode. <a href="https://code.claude.com/docs/en/changelog.md">changelog</a></div>
+      </div>
+    </li>
+    <li class="item">
+      <div class="n">02</div>
+      <div>
+        <div class="title"><code>/ultrareview</code> — parallel multi-agent review</div>
+        <div class="desc">Fans out review work across multiple agents at once for deeper findings than <code>/review</code>. Big unlock for PRs touching many files. <a href="https://code.claude.com/docs/en/changelog.md">changelog</a></div>
+      </div>
+    </li>
+    <li class="item">
+      <div class="n">03</div>
+      <div>
+        <div class="title">Desktop app redesign with parallel sessions</div>
+        <div class="desc">New sidebar lists all active and recent sessions, plus integrated terminal, in-app editor, and a rebuilt diff viewer for large changesets. <a href="https://siliconangle.com/2026/04/14/anthropics-claude-code-gets-automated-routines-and-a-desktop-makeover/">siliconangle</a></div>
+      </div>
+    </li>
+    <li class="item">
+      <div class="n">04</div>
+      <div>
+        <div class="title">Routines — repeatable, automated runs</div>
+        <div class="desc">Save a prompt + repos + connectors as a <b>routine</b> that kicks off on its own. Workflow automation without handing the keys to an autonomous agent. <a href="https://9to5mac.com/2026/04/14/anthropic-adds-repeatable-routines-feature-to-claude-code-heres-how-it-works/">9to5mac</a></div>
+      </div>
+    </li>
+    <li class="item">
+      <div class="n">05</div>
+      <div>
+        <div class="title">Flicker-free TUI + <code>/tui</code> &amp; <code>/focus</code></div>
+        <div class="desc">Fullscreen terminal mode, progressive rendering (<code>CLAUDE_CODE_NO_FLICKER</code>), and a <code>/focus</code> toggle to collapse verbose transcripts. <a href="https://code.claude.com/docs/en/changelog.md">changelog</a></div>
+      </div>
+    </li>
+  </ol>
+
+  <h2>Also worth noting</h2>
+  <ul>
+    <li class="note"><b>Recap</b><span>Auto-generates context when you return to an old session — less re-reading, faster pickup.</span></li>
+    <li class="note"><b>PowerShell tool</b><span>Native Windows execution ships opt-in preview; Bash is no longer the only way.</span></li>
+    <li class="note"><b>MCP elicitation</b><span>MCP servers can now request structured input via dialogs, with matching hooks for reactive flows.</span></li>
+  </ul>
+
+  <h2>Wider AI automation pulse</h2>
+  <ul>
+    <li class="note"><b>Nvidia GTC</b><span>Agent Toolkit launched with Adobe, Salesforce, SAP and 14 others standardising on a shared enterprise agent stack. <a href="https://venturebeat.com/technology/nvidia-launches-enterprise-ai-agent-platform-with-adobe-salesforce-sap-among">venturebeat</a></span></li>
+    <li class="note"><b>OpenAI Agents SDK</b><span>New safety + capability upgrades aimed squarely at production enterprise deployments. <a href="https://techcrunch.com/2026/04/15/openai-updates-its-agents-sdk-to-help-enterprises-build-safer-more-capable-agents/">techcrunch</a></span></li>
+    <li class="note"><b>Canva &amp; Avid × Google Cloud</b><span>Agentic AI pushes into end-to-end design and media production workflows. <a href="https://theaiinsider.tech/2026/04/16/canva-expands-ai-assistant-to-power-end-to-end-design-workflows-and-agentic-automation/">aiinsider</a> · <a href="https://www.googlecloudpresscorner.com/2026-04-16-Avid-and-Google-Cloud-Announce-Partnership-to-Bring-Agentic-AI-to-Media-Production">google</a></span></li>
+    <li class="note"><b>Market</b><span>Agent market tracking $7.8B → $52.6B by 2030 (CAGR 46.3%); Gartner sees 40% of enterprise apps embedding task agents by year-end.</span></li>
+    <li class="note"><b>Shift in framing</b><span>Zapier-era "trigger-action" tools are repositioning as agent platforms — execution, not just assistance.</span></li>
+  </ul>
+
+  <footer>
+    <span>Built by Claude Code · refreshed daily</span>
+    <span>17 Apr 2026</span>
+  </footer>
+</main>
+</body>
+</html>
