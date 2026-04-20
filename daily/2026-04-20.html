@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AI Automation Daily · 20 Apr 2026</title>
+<style>
+  :root {
+    --bg: #0b0d12;
+    --panel: #12151d;
+    --ink: #e8ecf3;
+    --muted: #8a93a6;
+    --accent: #ff7a45;
+    --accent-2: #7cdbd3;
+    --rule: #1d222d;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+  body {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Inter, sans-serif;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 56px 28px 96px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 1px solid var(--rule); padding-bottom: 18px; margin-bottom: 36px; }
+  .brand { font-weight: 700; letter-spacing: -0.02em; font-size: 22px; }
+  .brand span { color: var(--accent); }
+  .date { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 14px; }
+  h1 {
+    font-size: clamp(34px, 5vw, 48px);
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+    margin: 0 0 12px;
+  }
+  .kicker { color: var(--accent-2); font-size: 13px; text-transform: uppercase; letter-spacing: 0.14em; margin-bottom: 10px; }
+  .lede { color: var(--muted); font-size: 17px; margin: 0 0 44px; max-width: 60ch; }
+  section { margin-bottom: 48px; }
+  h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: var(--muted);
+    margin: 0 0 18px;
+    font-weight: 600;
+  }
+  ol.feed { list-style: none; padding: 0; margin: 0; counter-reset: item; }
+  ol.feed li {
+    counter-increment: item;
+    padding: 18px 0;
+    border-top: 1px solid var(--rule);
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    gap: 16px;
+  }
+  ol.feed li:last-child { border-bottom: 1px solid var(--rule); }
+  ol.feed li::before {
+    content: counter(item, decimal-leading-zero);
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 14px;
+    padding-top: 2px;
+  }
+  .headline { font-weight: 600; font-size: 17px; letter-spacing: -0.01em; margin-bottom: 4px; }
+  .detail { color: var(--muted); font-size: 14.5px; }
+  .detail a { color: var(--accent-2); text-decoration: none; border-bottom: 1px dotted var(--accent-2); }
+  .detail a:hover { color: var(--ink); }
+  .cc {
+    background: linear-gradient(180deg, #161a24 0%, #12151d 100%);
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    padding: 28px;
+  }
+  .cc h2 { color: var(--accent); margin-bottom: 6px; }
+  .cc p.sub { color: var(--muted); font-size: 14px; margin: 0 0 22px; }
+  .cc ol { padding-left: 20px; margin: 0; }
+  .cc ol li { margin-bottom: 12px; }
+  .cc ol li strong { color: var(--ink); }
+  .cc ol li span { color: var(--muted); font-size: 14px; display: block; margin-top: 2px; }
+  .tag { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 999px; background: rgba(255,122,69,0.12); color: var(--accent); margin-left: 6px; letter-spacing: 0.04em; vertical-align: middle; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 12px; text-align: center; border-top: 1px solid var(--rule); padding-top: 24px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">AI Automation <span>Daily</span></div>
+      <div class="date">Mon · 20 Apr 2026</div>
+    </header>
+
+    <div class="kicker">Today's briefing</div>
+    <h1>Agents stop rehearsing, start shipping.</h1>
+    <p class="lede">Enterprise AI crosses the line from pilot to payroll: Meta reclaims megawatts with a single agent platform, Visa hands agents a wallet, and Dow trades headcount for automation.</p>
+
+    <section>
+      <h2>Top signals — 20 Apr 2026</h2>
+      <ol class="feed">
+        <li>
+          <div>
+            <div class="headline">Claude Mythos 5 lands <span class="tag">Anthropic</span></div>
+            <div class="detail">First ten-trillion-parameter model aimed at cybersecurity, research, and complex coding — joined this month by GPT-5.4, Gemini 3.1 Ultra, and Grok 4.20.</div>
+          </div>
+        </li>
+        <li>
+          <div>
+            <div class="headline">Visa Intelligent Commerce Connect goes live <span class="tag">payments</span></div>
+            <div class="detail">Tokenized rails let agents browse, choose, and pay on a user's behalf with authentication and spend controls — the first serious agentic checkout stack.</div>
+          </div>
+        </li>
+        <li>
+          <div>
+            <div class="headline">Meta's unified agent platform reclaims hundreds of MW</div>
+            <div class="detail">Infra issues that ate 10 engineer-hours now close in 30 minutes; single agent loop finds and patches data-center faults.</div>
+          </div>
+        </li>
+        <li>
+          <div>
+            <div class="headline">HubSpot ships four production agents <span class="tag">SaaS</span></div>
+            <div class="detail">Prospecting Agent doubles reply rates vs industry; Customer Agent resolves ~70% of inbound email without a human in the loop.</div>
+          </div>
+        </li>
+        <li>
+          <div>
+            <div class="headline">Cloudflare Mesh plugs agents into private networks</div>
+            <div class="detail">Secure access to internal DBs and tools in minutes instead of days — the "last mile" problem for enterprise agent rollout gets smaller.</div>
+          </div>
+        </li>
+        <li>
+          <div>
+            <div class="headline">Dow cuts 4,500 roles, pivots to AI + automated manufacturing</div>
+            <div class="detail">Clearest signal yet that large industrials are treating agent platforms as line items, not experiments.</div>
+          </div>
+        </li>
+        <li>
+          <div>
+            <div class="headline">Robotaxis go driver-free in Dubai</div>
+            <div class="detail">Uber and WeRide pull safety operators from commercial service — regulators are catching up faster outside the US.</div>
+          </div>
+        </li>
+        <li>
+          <div>
+            <div class="headline">The hallucination bill keeps growing <span class="tag">risk</span></div>
+            <div class="detail">US courts have sanctioned attorneys $145k+ in Q1 2026 alone for AI-fabricated citations; Nebraska suspension sets a sharper precedent.</div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="cc">
+      <h2>Claude Code · the 5 biggest updates</h2>
+      <p class="sub">Everything that actually changes how you work in the terminal.</p>
+      <ol>
+        <li>
+          <strong>Ultraplan Cloud Planning (v2.1.92–2.1.101)</strong>
+          <span>Multi-agent planning: draft in CLI, review/comment in the web editor, execute remotely or pull local. Auto-spins cloud envs.</span>
+        </li>
+        <li>
+          <strong>Computer Use in CLI (v2.1.86–2.1.91)</strong>
+          <span>Claude now drives native GUI apps from the terminal — clicks, opens windows, verifies its own work. Research preview.</span>
+        </li>
+        <li>
+          <strong>Auto Mode for Permissions (v2.1.83–2.1.85)</strong>
+          <span>Intelligent classifier auto-approves safe actions and blocks risky ones. Kills prompt fatigue without going full YOLO.</span>
+        </li>
+        <li>
+          <strong>Opus 4.7 + /effort slider (v2.1.111)</strong>
+          <span>New xhigh tier on Opus 4.7; interactive effort command; Auto mode extended to Max subscribers on Opus 4.7.</span>
+        </li>
+        <li>
+          <strong>Security &amp; MCP hardening</strong>
+          <span>PID-namespaced bash sandbox, MCP result-size overrides up to 500K, deniedMcpServers blocklist, managed settings policy fragments.</span>
+        </li>
+      </ol>
+      <p class="sub" style="margin-top:22px">Also worth noting: <strong>/team-onboarding</strong> generates colleague ramp-up guides · <strong>/loop</strong> for self-paced recurring tasks · <strong>/autofix-pr</strong> fixes CI failures from the terminal · new <strong>Monitor</strong> tool tails live logs.</p>
+    </section>
+
+    <footer>
+      Compiled 20 Apr 2026 · sources: Crescendo AI, TechCrunch, MarketingProfs, CIO, Hype Magazine, Claude Code changelog.
+    </footer>
+  </div>
+</body>
+</html>
