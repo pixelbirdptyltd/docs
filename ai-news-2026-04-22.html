@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AI Automation Daily — 22 Apr 2026</title>
+<style>
+  :root {
+    --bg: #0b0d10;
+    --panel: #141820;
+    --ink: #e8ecf1;
+    --mute: #8a94a3;
+    --line: #1f2630;
+    --accent: #ff7a45;
+    --accent-2: #62d6c4;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: radial-gradient(1200px 600px at 80% -10%, #1a2130 0%, var(--bg) 55%) fixed;
+    color: var(--ink);
+    font: 16px/1.55 ui-sans-serif, -apple-system, "Segoe UI", Inter, Roboto, sans-serif;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 56px 24px 80px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 28px; }
+  h1 { font-size: clamp(28px, 4vw, 40px); margin: 0; letter-spacing: -0.02em; }
+  h1 span { color: var(--accent); }
+  .date { color: var(--mute); font-variant-numeric: tabular-nums; font-size: 14px; }
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.14em; color: var(--accent-2); margin: 40px 0 14px; }
+  .grid { display: grid; gap: 12px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 16px 18px;
+    transition: transform .15s ease, border-color .15s ease;
+  }
+  .card:hover { border-color: #2a3342; transform: translateY(-1px); }
+  .card h3 { margin: 0 0 4px; font-size: 16px; letter-spacing: -0.01em; }
+  .card p { margin: 0; color: var(--mute); font-size: 14.5px; }
+  .tag {
+    display: inline-block; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--accent); border: 1px solid #3a2418; background: #1b120d;
+    padding: 2px 8px; border-radius: 999px; margin-right: 8px; vertical-align: middle;
+  }
+  ol.claude { counter-reset: c; list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  ol.claude li {
+    counter-increment: c;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px 18px 14px 58px;
+    position: relative;
+  }
+  ol.claude li::before {
+    content: counter(c);
+    position: absolute; left: 16px; top: 50%; transform: translateY(-50%);
+    width: 30px; height: 30px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--accent), #ffb089);
+    color: #1a0f08; font-weight: 700; display: grid; place-items: center;
+    font-size: 14px;
+  }
+  ol.claude strong { color: var(--ink); }
+  ol.claude span { color: var(--mute); }
+  footer { margin-top: 48px; color: var(--mute); font-size: 12.5px; border-top: 1px solid var(--line); padding-top: 18px; }
+  footer a { color: var(--accent-2); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>AI Automation <span>Daily</span></h1>
+      <div class="date">Wed · 22 Apr 2026</div>
+    </header>
+
+    <h2>Today in AI automation</h2>
+    <div class="grid">
+      <div class="card">
+        <h3><span class="tag">Agents</span>OpenAI rolls out ChatGPT Workspace Agents</h3>
+        <p>Codex-powered team agents that keep running when no-one is watching — an evolution of custom GPTs for multi-step workflows.</p>
+      </div>
+      <div class="card">
+        <h3><span class="tag">Deal</span>Snowflake × OpenAI — $200M agentic AI pact</h3>
+        <p>Frontier models plugged directly into Snowflake's Data Cloud so enterprises can build agents over proprietary data.</p>
+      </div>
+      <div class="card">
+        <h3><span class="tag">Browser</span>Google ships "Auto Browse" to Chrome Enterprise</h3>
+        <p>Gemini-powered automation for research, data entry and routine web tasks across managed Chrome fleets.</p>
+      </div>
+      <div class="card">
+        <h3><span class="tag">Industry</span>NVIDIA at Hannover Messe 2026</h3>
+        <p>AI physics, Metropolis VSS and Cosmos on the factory floor — Invisible AI's Vision Execution System debuts for real-time production analysis.</p>
+      </div>
+      <div class="card">
+        <h3><span class="tag">M&amp;A</span>Canva acquires Simtheory + Ortto</h3>
+        <p>Design + agentic workflow orchestration + marketing automation consolidated into one stack.</p>
+      </div>
+      <div class="card">
+        <h3><span class="tag">Signal</span>Gartner: 42% plan agents in 12 months</h3>
+        <p>…but >40% of projects predicted to fail by end of 2027 on cost and security. Pilot carefully.</p>
+      </div>
+    </div>
+
+    <h2>5 biggest Claude Code updates</h2>
+    <ol class="claude">
+      <li><strong>Opus 4.7 + Auto mode.</strong> <span>New top model with an <em>xhigh</em> effort tier; Auto mode trims permission prompts (users were already approving ~93%).</span></li>
+      <li><strong>Computer Use in Claude Code.</strong> <span>Pro/Max: Claude can open files, drive dev tools and click around the screen — no setup.</span></li>
+      <li><strong>Scheduled Tasks.</strong> <span>Recurring jobs on Anthropic-managed cloud with repos, connectors and env — runs with your laptop closed.</span></li>
+      <li><strong>Ultraplan (early preview).</strong> <span>Draft a plan from the CLI, review it in a web editor, execute cloud or local. First run auto-provisions an env.</span></li>
+      <li><strong>Session Recap + prompt caching controls.</strong> <span><code>/recap</code> restores context on return; <code>ENABLE_PROMPT_CACHING_1H</code> and forced 5-min TTL via env.</span></li>
+    </ol>
+
+    <h2>Also worth noting</h2>
+    <ol class="claude" start="6">
+      <li><strong>NO_FLICKER rendering &amp; 60% faster Write tool.</strong> <span>Smoother TUI, new Focus View.</span></li>
+      <li><strong>Monitor tool + Linux sandboxing.</strong> <span>Stream events from background scripts; subprocess PID-namespace isolation on Linux.</span></li>
+      <li><strong>Skill-invokable slash commands.</strong> <span>The model can now call <code>/init</code>, <code>/review</code>, <code>/security-review</code> via the Skill tool.</span></li>
+    </ol>
+
+    <footer>
+      Sources: <a href="https://llm-stats.com/ai-news">LLM Stats</a> ·
+      <a href="https://www.crescendo.ai/news/latest-ai-news-and-updates">Crescendo AI</a> ·
+      <a href="https://code.claude.com/docs/en/changelog">Claude Code changelog</a> ·
+      <a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md">GitHub CHANGELOG</a> ·
+      <a href="https://www.builder.io/blog/claude-code-updates">Builder.io recap</a>
+    </footer>
+  </div>
+</body>
+</html>
