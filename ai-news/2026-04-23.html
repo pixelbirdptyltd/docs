@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Automation Daily · 23 Apr 2026</title>
+<style>
+  :root {
+    --bg: #0b0d12;
+    --bg-2: #11141c;
+    --ink: #e9ecf1;
+    --muted: #8b93a7;
+    --line: #1e2230;
+    --accent: #ff7a45;
+    --accent-2: #7cf0c2;
+    --chip: #1a1f2c;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+  body {
+    font: 16px/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Inter, Roboto, sans-serif;
+    background:
+      radial-gradient(1200px 600px at 85% -10%, rgba(255,122,69,.12), transparent 60%),
+      radial-gradient(900px 500px at -10% 20%, rgba(124,240,194,.08), transparent 60%),
+      var(--bg);
+    min-height: 100vh;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 56px 28px 80px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 36px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: .02em; font-size: 14px; color: var(--muted); text-transform: uppercase; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); }
+  .date { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 14px; }
+  h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin: 0 0 12px;
+    font-weight: 800;
+  }
+  h1 .hl { background: linear-gradient(90deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .lede { color: var(--muted); font-size: 17px; max-width: 62ch; margin: 0 0 40px; }
+  h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: .14em;
+    color: var(--muted);
+    margin: 40px 0 16px;
+    font-weight: 700;
+  }
+  ol.cards { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  ol.cards li {
+    background: linear-gradient(180deg, var(--bg-2), #0f1219);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 20px;
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    gap: 14px;
+    align-items: start;
+    transition: transform .15s ease, border-color .15s ease;
+  }
+  ol.cards li:hover { transform: translateY(-1px); border-color: #2a3045; }
+  .num {
+    font-variant-numeric: tabular-nums;
+    font-weight: 800;
+    font-size: 18px;
+    color: var(--accent);
+    line-height: 1.2;
+  }
+  .worth .num { color: var(--accent-2); }
+  .t { font-weight: 700; font-size: 16px; margin: 0 0 4px; letter-spacing: -0.005em; }
+  .d { color: var(--muted); font-size: 14.5px; margin: 0; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .chip { font-size: 11.5px; padding: 3px 8px; border-radius: 999px; background: var(--chip); color: var(--muted); border: 1px solid var(--line); letter-spacing: .02em; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12.5px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+  footer a { color: var(--muted); text-decoration: none; border-bottom: 1px dotted #3a4156; }
+  footer a:hover { color: var(--ink); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><span class="dot"></span> AI Automation Daily</div>
+      <div class="date">Thu · 23 Apr 2026</div>
+    </header>
+
+    <h1>What moved in <span class="hl">AI automation</span> today.</h1>
+    <p class="lede">A tight read on the biggest Claude Code shifts of the week plus the wider agentic news worth your attention. Eight points. No filler.</p>
+
+    <h2>Top 5 · Claude Code</h2>
+    <ol class="cards">
+      <li>
+        <span class="num">01</span>
+        <div>
+          <p class="t">Opus 4.7 is now the default model</p>
+          <p class="d">Step-change in agentic coding; stronger reasoning and longer-horizon automation out of the box.</p>
+          <div class="chips"><span class="chip">released 16 Apr</span><span class="chip">model</span></div>
+        </div>
+      </li>
+      <li>
+        <span class="num">02</span>
+        <div>
+          <p class="t">Desktop redesign + Routines preview</p>
+          <p class="d">Multi-session parallel agents in one window with drag-drop layouts; Routines expose cloud automation via HTTP API for CI/CD and alerting.</p>
+          <div class="chips"><span class="chip">released 14 Apr</span><span class="chip">desktop</span><span class="chip">automation</span></div>
+        </div>
+      </li>
+      <li>
+        <span class="num">03</span>
+        <div>
+          <p class="t">Ultraplan in research preview</p>
+          <p class="d">Draft complex plans in Anthropic's cloud containers in minutes, review in-browser, then execute locally or remotely.</p>
+          <div class="chips"><span class="chip">cloud</span><span class="chip">planning</span></div>
+        </div>
+      </li>
+      <li>
+        <span class="num">04</span>
+        <div>
+          <p class="t">Agent SDK v0.2.118 lands SessionStore</p>
+          <p class="d">Full SessionStore protocol, distributed W3C trace context, and a prompt-cache fix that cuts input tokens up to 12x.</p>
+          <div class="chips"><span class="chip">sdk</span><span class="chip">observability</span></div>
+        </div>
+      </li>
+      <li>
+        <span class="num">05</span>
+        <div>
+          <p class="t">MCP on-demand loading + @agent mentions</p>
+          <p class="d">Tool schemas now fetch via ToolSearch at call-time (~10x less context with 50+ tools); type @agent-name to invoke subagents with typeahead.</p>
+          <div class="chips"><span class="chip">mcp</span><span class="chip">subagents</span></div>
+        </div>
+      </li>
+    </ol>
+
+    <h2>Worth Noting</h2>
+    <ol class="cards worth" start="6">
+      <li>
+        <span class="num">06</span>
+        <div>
+          <p class="t">Frontier model wave this month</p>
+          <p class="d">GPT-5.4 (Standard / Thinking / Pro) ships native computer-use; Gemini 3.1 Ultra adds native multimodal reasoning; Grok 4.20 enhances real-time web access.</p>
+          <div class="chips"><span class="chip">openai</span><span class="chip">google</span><span class="chip">xai</span></div>
+        </div>
+      </li>
+      <li>
+        <span class="num">07</span>
+        <div>
+          <p class="t">Multi-agent goes mainstream</p>
+          <p class="d">Multi-agent architectures up 327% in four months; Gartner says 42% of companies plan to deploy AI agents within 12 months.</p>
+          <div class="chips"><span class="chip">enterprise</span><span class="chip">gartner</span></div>
+        </div>
+      </li>
+      <li>
+        <span class="num">08</span>
+        <div>
+          <p class="t">Industrial automation &amp; the workforce line</p>
+          <p class="d">Siemens unveils the Eigen Engineering Agent for automation workflows; Dow announces ~4,500 role cuts as it pivots to AI and automated manufacturing.</p>
+          <div class="chips"><span class="chip">industry</span><span class="chip">jobs</span></div>
+        </div>
+      </li>
+    </ol>
+
+    <footer>
+      <span>Compiled 23 Apr 2026 · AI Automation Daily</span>
+      <span>Sources: Anthropic release notes · TechCrunch · Gartner · PRNewswire · devFlokers</span>
+    </footer>
+  </div>
+</body>
+</html>
