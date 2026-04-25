@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Automation Daily — 25 Apr 2026</title>
+<style>
+  :root{
+    --bg:#0b0b10;
+    --panel:#13131c;
+    --ink:#f5f5f7;
+    --muted:#9aa0b4;
+    --line:#23232f;
+    --accent:#ff7a45;
+    --accent2:#ffd166;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font:16px/1.55 ui-sans-serif,system-ui,-apple-system,"Inter","Segoe UI",sans-serif;
+    -webkit-font-smoothing:antialiased;}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:760px;margin:0 auto;padding:48px 24px 80px}
+  header{display:flex;align-items:baseline;justify-content:space-between;gap:16px;
+    border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:36px;flex-wrap:wrap}
+  .brand{font-weight:700;letter-spacing:-.01em;font-size:14px;text-transform:uppercase;color:var(--muted)}
+  .brand span{color:var(--accent)}
+  time{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+  h1{font-size:clamp(32px,5vw,52px);line-height:1.05;letter-spacing:-.025em;margin:0 0 8px;
+    background:linear-gradient(90deg,var(--ink) 0%,var(--accent2) 60%,var(--accent) 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .lede{color:var(--muted);max-width:60ch;margin:0 0 40px;font-size:17px}
+  h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);
+    margin:48px 0 16px;font-weight:600}
+  ol.feed{list-style:none;padding:0;margin:0;counter-reset:n}
+  ol.feed li{counter-increment:n;padding:18px 0 18px 56px;border-top:1px solid var(--line);position:relative}
+  ol.feed li:last-child{border-bottom:1px solid var(--line)}
+  ol.feed li::before{content:counter(n,decimal-leading-zero);
+    position:absolute;left:0;top:18px;font-variant-numeric:tabular-nums;
+    font-weight:700;font-size:14px;color:var(--accent);
+    background:var(--panel);border:1px solid var(--line);border-radius:8px;
+    padding:4px 10px}
+  .item-title{font-size:18px;font-weight:600;margin:0 0 4px;letter-spacing:-.01em}
+  .item-body{color:#c9cad6;margin:0 0 6px}
+  .item-meta{color:var(--muted);font-size:13px}
+  .pill{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+    padding:2px 8px;border-radius:999px;border:1px solid var(--line);
+    color:var(--muted);margin-right:8px;vertical-align:middle}
+  .pill.hot{color:var(--accent);border-color:var(--accent)}
+  footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--line);
+    color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  @media (prefers-color-scheme: light){
+    :root{--bg:#fafafa;--panel:#fff;--ink:#0b0b10;--muted:#5a6072;--line:#e6e6ea}
+    ol.feed li::before{background:#fff}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">AI Automation <span>Daily</span></div>
+    <time datetime="2026-04-25">Saturday, 25 April 2026</time>
+  </header>
+
+  <h1>Agents are shipping. Quietly, then all at once.</h1>
+  <p class="lede">Eight things worth knowing today across AI automation, agents, and the platforms developers are building on.</p>
+
+  <h2>Today's Brief</h2>
+  <ol class="feed">
+
+    <li>
+      <p class="item-title"><span class="pill hot">Lead</span>OpenAI ships Workspace Agents in ChatGPT</p>
+      <p class="item-body">Enterprise teams can now create, share and govern reusable agents from scattered team knowledge. Free until 6 May, then credit-based.</p>
+      <p class="item-meta"><a href="https://www.reworked.co/digital-workplace/openai-launches-workspace-agents-for-enterprise-workflow-automation/">Reworked</a></p>
+    </li>
+
+    <li>
+      <p class="item-title">Microsoft puts agents in the Windows 11 taskbar</p>
+      <p class="item-body">Type <code>@</code> on the taskbar to invoke agents like M365 Researcher — agents move from app silos to the OS surface.</p>
+      <p class="item-meta"><a href="https://www.crescendo.ai/news/latest-ai-news-and-updates">Crescendo AI</a></p>
+    </li>
+
+    <li>
+      <p class="item-title">HubSpot's Prospecting &amp; Customer Agents land in production</p>
+      <p class="item-body">Early customers report 2× sales response rates; the Customer Agent auto-resolves 70% of inbound emails — a real automation benchmark, not a demo.</p>
+      <p class="item-meta"><a href="https://aiagentstore.ai/ai-agent-news/this-week">AI Agent Store</a></p>
+    </li>
+
+    <li>
+      <p class="item-title">Cloudflare Mesh: agents into private networks in minutes</p>
+      <p class="item-body">Mesh gives agents secure, audited access to internal databases and services — solving the most awkward gap in agentic deployments.</p>
+      <p class="item-meta"><a href="https://aiagentstore.ai/ai-agent-news/this-week">AI Agent Store</a></p>
+    </li>
+
+    <li>
+      <p class="item-title">Gartner: 42% of firms plan agents in 12 months — and 40% will fail by 2027</p>
+      <p class="item-body">First-ever Gartner agent report. Capability isn't the bottleneck anymore; cost discipline and security are.</p>
+      <p class="item-meta"><a href="https://www.crescendo.ai/news/latest-ai-news-and-updates">Crescendo AI</a></p>
+    </li>
+
+    <li>
+      <p class="item-title">Anthropic releases Claude Mythos 5</p>
+      <p class="item-body">First widely-recognised 10T-parameter model, tuned for cybersecurity, research and complex coding — a likely backbone for high-stakes automation pipelines.</p>
+      <p class="item-meta"><a href="https://www.devflokers.com/blog/ai-news-last-24-hours-april-2026-model-releases-breakthroughs">devFlokers</a></p>
+    </li>
+
+    <li>
+      <p class="item-title">Dow cuts 4,500 jobs, redirects to AI &amp; autonomous supply chain</p>
+      <p class="item-body">A heavyweight signal that predictive maintenance and autonomous logistics are now boardroom-level cost levers, not pilots.</p>
+      <p class="item-meta"><a href="https://coaio.com/news/2026/04/revolutionizing-tech-ai-cybersecurity-and-automation-breakthroughs-in-2l4c/">Coaio</a></p>
+    </li>
+
+    <li>
+      <p class="item-title">AI Scientist-v2 paper accepted at major conference</p>
+      <p class="item-body">A fully autonomous loop — hypothesis, experiment, analysis, write-up — clears workshop peer review. Research workflows get their first credible end-to-end agent.</p>
+      <p class="item-meta"><a href="https://www.startuphub.ai/ai-news/ai-research/2026/agentic-workflows-bridging-ai-and-science">StartupHub.ai</a></p>
+    </li>
+
+  </ol>
+
+  <footer>
+    <span>Compiled 2026-04-25 — sourced from public reporting.</span>
+    <span>8 of 8 stories</span>
+  </footer>
+
+</div>
+</body>
+</html>
