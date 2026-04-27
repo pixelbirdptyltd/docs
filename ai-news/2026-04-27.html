@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Automation Brief — 27 Apr 2026</title>
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --panel: #11151a;
+      --ink: #e8ecf1;
+      --muted: #8a95a3;
+      --accent: #7cf0c5;
+      --rule: #1c222b;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+    body {
+      font: 16px/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Inter, sans-serif;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 56px 24px 96px;
+    }
+    header { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 40px; }
+    .eyebrow { font: 600 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+    .date { font: 600 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--muted); }
+    h1 { font-size: 34px; line-height: 1.15; margin: 8px 0 0; letter-spacing: -.01em; }
+    .lede { color: var(--muted); margin-top: 12px; max-width: 56ch; }
+    ol { list-style: none; counter-reset: item; padding: 0; margin: 32px 0 0; }
+    li {
+      counter-increment: item;
+      padding: 20px 0 22px;
+      border-top: 1px solid var(--rule);
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      gap: 16px;
+    }
+    li::before {
+      content: counter(item, decimal-leading-zero);
+      font: 600 12px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--accent);
+      padding-top: 4px;
+    }
+    li:last-child { border-bottom: 1px solid var(--rule); }
+    .headline { font-weight: 600; font-size: 17px; margin: 0 0 4px; }
+    .body { color: var(--muted); margin: 0; }
+    .tag {
+      display: inline-block;
+      font: 500 10.5px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border: 1px solid var(--rule);
+      border-radius: 999px;
+      padding: 4px 8px;
+      margin-right: 6px;
+      vertical-align: 2px;
+    }
+    footer { margin-top: 48px; color: var(--muted); font-size: 13px; }
+    footer a { color: var(--ink); text-decoration: none; border-bottom: 1px dotted var(--muted); }
+    footer a:hover { color: var(--accent); border-color: var(--accent); }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="eyebrow">AI Automation Brief</div>
+      <h1>What moved today.</h1>
+    </div>
+    <div class="date">2026·04·27</div>
+  </header>
+
+  <p class="lede">Eight stories from the last 24–72 hours shaping how agents, platforms, and enterprises actually ship automation.</p>
+
+  <ol>
+    <li>
+      <div>
+        <p class="headline"><span class="tag">Deals</span>Microsoft &amp; OpenAI rewrite their pact</p>
+        <p class="body">OpenAI can now serve every product across any cloud, and Microsoft drops its revenue share — the most consequential reshape of the partnership since 2019.</p>
+      </div>
+    </li>
+    <li>
+      <div>
+        <p class="headline"><span class="tag">Benchmark</span>Agents jump 12% → 66% on real computer tasks</p>
+        <p class="body">Stanford's 2026 AI Index marks the year agents stopped being demos. Real-world software navigation now approaches human reliability.</p>
+      </div>
+    </li>
+    <li>
+      <div>
+        <p class="headline"><span class="tag">Platform</span>Microsoft puts agents in the Windows 11 taskbar</p>
+        <p class="body">Click an agent or type "@" to summon Microsoft 365 Researcher and friends. Agents become an OS-level primitive, not an app.</p>
+      </div>
+    </li>
+    <li>
+      <div>
+        <p class="headline"><span class="tag">Enterprise</span>BNY Mellon deploys 20,000 AI agents</p>
+        <p class="body">A 343-year-old bank rolls agents to its entire workforce. The question stops being "should we?" and becomes "how fast?".</p>
+      </div>
+    </li>
+    <li>
+      <div>
+        <p class="headline"><span class="tag">Capital</span>Snowflake + OpenAI sign a $200M agentic deal</p>
+        <p class="body">Data warehouses are repositioning as the substrate for enterprise agents — model + data + governance bundled into one buy.</p>
+      </div>
+    </li>
+    <li>
+      <div>
+        <p class="headline"><span class="tag">Platform</span>Google launches Gemini Enterprise Agent Platform</p>
+        <p class="body">200+ foundation models, governance, and agent tooling under one roof. The hyperscaler agent platform war is now fully joined.</p>
+      </div>
+    </li>
+    <li>
+      <div>
+        <p class="headline"><span class="tag">Outcomes</span>80% of IT tickets now auto-resolved</p>
+        <p class="body">Automation Anywhere reports agents cutting IT service costs by up to 50%, with 8-week deployments. The first clean ROI story of the year.</p>
+      </div>
+    </li>
+    <li>
+      <div>
+        <p class="headline"><span class="tag">Infra</span>MCP becomes the default agent protocol</p>
+        <p class="body">Amazon doubles down on Model Context Protocol while Cloudflare Mesh gives agents minutes-not-days access to private networks. The plumbing is settling.</p>
+      </div>
+    </li>
+  </ol>
+
+  <footer>
+    Compiled from public reporting on
+    <a href="https://www.crescendo.ai/news/latest-ai-news-and-updates">Crescendo</a>,
+    <a href="https://aiagentstore.ai/ai-agent-news/this-week">AI Agent Store</a>,
+    <a href="https://www.aiandnews.com/blog/april-2026-ai-news/">AI &amp; News</a>, and
+    <a href="https://www.epsilla.com/blogs/ai-agent-developments-april-18-2026">Epsilla</a>.
+    Generated 2026-04-27.
+  </footer>
+</body>
+</html>
