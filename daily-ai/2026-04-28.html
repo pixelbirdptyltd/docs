@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Daily AI Automation Brief · 28 Apr 2026</title>
+<style>
+  :root{
+    --bg:#0b0d12; --panel:#11141b; --line:#1f2330;
+    --ink:#e7e9ee; --mute:#8b93a7; --accent:#b6f56b; --accent2:#7ab8ff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",sans-serif;
+    -webkit-font-smoothing:antialiased;line-height:1.55}
+  .wrap{max-width:880px;margin:0 auto;padding:56px 24px 80px}
+  header{display:flex;justify-content:space-between;align-items:baseline;
+    border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:36px}
+  header h1{margin:0;font-size:22px;letter-spacing:-0.01em;font-weight:600}
+  header .date{color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
+  .hero{font-size:42px;line-height:1.1;letter-spacing:-0.025em;font-weight:700;
+    margin:0 0 12px;background:linear-gradient(90deg,var(--accent),var(--accent2));
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .lede{color:var(--mute);font-size:16px;max-width:640px;margin:0 0 48px}
+  section{margin-bottom:48px}
+  h2{font-size:11px;text-transform:uppercase;letter-spacing:0.16em;
+    color:var(--accent);margin:0 0 20px;font-weight:600}
+  ol,ul{margin:0;padding:0;list-style:none}
+  .item{display:grid;grid-template-columns:32px 1fr;gap:16px;
+    padding:16px 0;border-top:1px solid var(--line)}
+  .item:last-child{border-bottom:1px solid var(--line)}
+  .num{color:var(--mute);font-variant-numeric:tabular-nums;font-size:13px;padding-top:2px}
+  .item h3{margin:0 0 4px;font-size:16px;font-weight:600;letter-spacing:-0.005em}
+  .item p{margin:0;color:var(--mute);font-size:14px}
+  .pill{display:inline-block;font-size:10px;text-transform:uppercase;
+    letter-spacing:0.12em;padding:2px 8px;border-radius:999px;
+    background:#1a1f2b;color:var(--accent2);margin-right:8px;vertical-align:middle}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+    padding:16px}
+  .card h4{margin:0 0 4px;font-size:14px;font-weight:600}
+  .card p{margin:0;color:var(--mute);font-size:13px}
+  footer{margin-top:56px;color:var(--mute);font-size:12px;
+    border-top:1px solid var(--line);padding-top:18px;display:flex;
+    justify-content:space-between}
+  footer a{color:var(--accent2);text-decoration:none}
+  @media (max-width:560px){.grid{grid-template-columns:1fr}.hero{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>· Daily AI Brief</h1>
+    <span class="date">Tue 28 Apr 2026</span>
+  </header>
+
+  <h2 style="color:var(--mute)">Today in AI &amp; Automation</h2>
+  <p class="hero">Agents stop piloting.<br/>They start shipping.</p>
+  <p class="lede">A snapshot of the headlines that actually move the needle &mdash;
+  enterprise rollouts, model shifts, and the Claude Code releases worth your attention.</p>
+
+  <section>
+    <h2>Top stories</h2>
+    <ol>
+      <li class="item"><span class="num">01</span><div>
+        <h3><span class="pill">Google</span>Gemini Enterprise becomes the agent stack</h3>
+        <p>Workspace Studio lets non-devs build agents in plain English across Gmail, Docs, Sheets, Drive, Meet &amp; Chat. A2A protocol pitched as the cross-vendor handshake.</p>
+      </div></li>
+      <li class="item"><span class="num">02</span><div>
+        <h3><span class="pill">Benchmark</span>Agents hit 66% on real computer tasks</h3>
+        <p>Stanford&rsquo;s 2026 AI Index shows a jump from 12% &rarr; 66% human performance on full computer-use tasks &mdash; the threshold most CIOs were waiting for.</p>
+      </div></li>
+      <li class="item"><span class="num">03</span><div>
+        <h3><span class="pill">Case study</span>Danfoss: 42 hours &rarr; near real-time</h3>
+        <p>Industrial manufacturer automates 80% of email-based order decisions with Google agents. Cited everywhere this week as the &ldquo;it works at scale&rdquo; reference.</p>
+      </div></li>
+      <li class="item"><span class="num">04</span><div>
+        <h3><span class="pill">Microsoft</span>Agents land in the Windows 11 taskbar</h3>
+        <p>Type &ldquo;@&rdquo; to summon Microsoft 365 Researcher and friends from anywhere in the OS. Rolling out this week.</p>
+      </div></li>
+      <li class="item"><span class="num">05</span><div>
+        <h3><span class="pill">OpenAI</span>Workspace Agents in ChatGPT Business</h3>
+        <p>Teams can build, share, and run agents that act across Slack, Gmail and the wider tool surface. Direct shot at Google&rsquo;s same-day announcement.</p>
+      </div></li>
+      <li class="item"><span class="num">06</span><div>
+        <h3><span class="pill">Workforce</span>Dow cuts 4,500 roles, cites AI</h3>
+        <p>The clearest signal yet that automation is being booked as headcount, not just opex. Expect more of these in Q2 earnings.</p>
+      </div></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Claude Code &mdash; 5 biggest updates</h2>
+    <ol>
+      <li class="item"><span class="num">01</span><div>
+        <h3>Computer Use lands in the CLI</h3>
+        <p>Research preview: Claude can open native apps, click through UI and verify changes from your terminal.</p>
+      </div></li>
+      <li class="item"><span class="num">02</span><div>
+        <h3>Ultraplan (early preview)</h3>
+        <p>Draft a plan in the cloud from the CLI, review &amp; comment in a web editor, then run remotely or pull it local.</p>
+      </div></li>
+      <li class="item"><span class="num">03</span><div>
+        <h3>Opus 4.7 + new <code>xhigh</code> effort tier</h3>
+        <p>New default model with an effort level between high and max. Auto mode added for Max subscribers.</p>
+      </div></li>
+      <li class="item"><span class="num">04</span><div>
+        <h3>Monitor tool &amp; <code>/loop</code></h3>
+        <p>Background events stream live into the conversation so Claude can tail logs and react. <code>/loop</code> self-paces when no interval is given.</p>
+      </div></li>
+      <li class="item"><span class="num">05</span><div>
+        <h3>1M context window for Opus, GA</h3>
+        <p>~750k words of code &amp; context in a single session for Max, Team and Enterprise. Plus MCP tool output ceiling raised to 500k chars.</p>
+      </div></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Worth noting</h2>
+    <div class="grid">
+      <div class="card"><h4>/autofix-pr from terminal</h4><p>Turn on PR auto-fix without leaving the CLI &mdash; pairs nicely with PR activity subscriptions.</p></div>
+      <div class="card"><h4>/team-onboarding</h4><p>Packages your CLAUDE.md, hooks &amp; skills into a replayable guide for new teammates.</p></div>
+      <div class="card"><h4>Vim visual mode</h4><p>v / V selection with operators inside the editor &mdash; small thing, surprisingly nice.</p></div>
+      <div class="card"><h4>67% faster <code>/resume</code></h4><p>Big win on 40MB+ sessions. Plus merged <code>/cost</code> + <code>/stats</code> into <code>/usage</code>.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Generated 28 Apr 2026 &middot; Claude Code</span>
+    <a href="#top">&uarr; top</a>
+  </footer>
+
+</div>
+</body>
+</html>
