@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AI Automation — 29 Apr 2026</title>
+<style>
+  :root {
+    --bg: #0b0d10;
+    --panel: #11151a;
+    --ink: #e9eef5;
+    --mute: #8a96a6;
+    --line: #1f2630;
+    --accent: #7cf0c0;
+    --accent-2: #ffb86b;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+  body {
+    font: 16px/1.55 ui-sans-serif, system-ui, -apple-system, "Inter", "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 56px 24px 96px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 40px; }
+  .eyebrow {
+    font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--mute);
+  }
+  h1 {
+    font-size: clamp(34px, 5vw, 48px);
+    line-height: 1.05; margin: 8px 0 12px; letter-spacing: -0.02em;
+    font-weight: 700;
+  }
+  .lede { color: var(--mute); margin: 0 0 32px; font-size: 17px; }
+  .grid { display: grid; gap: 14px; }
+  article.card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 20px;
+    transition: transform .15s ease, border-color .15s ease;
+  }
+  article.card:hover { transform: translateY(-1px); border-color: #2a3441; }
+  .tag {
+    display: inline-block; font-size: 11px; letter-spacing: .1em; text-transform: uppercase;
+    color: var(--accent); background: rgba(124,240,192,.08);
+    padding: 3px 8px; border-radius: 999px; margin-bottom: 10px;
+  }
+  .tag.ship { color: var(--accent-2); background: rgba(255,184,107,.10); }
+  h2 { font-size: 18px; margin: 0 0 6px; line-height: 1.3; letter-spacing: -0.01em; }
+  p.body { margin: 0; color: #c8d1de; font-size: 15px; }
+  .source { display: inline-block; margin-top: 10px; font-size: 12px; color: var(--mute); text-decoration: none; border-bottom: 1px dashed #2a3441; }
+  .source:hover { color: var(--ink); }
+  footer { margin-top: 56px; color: var(--mute); font-size: 12px; border-top: 1px solid var(--line); padding-top: 18px; }
+  .stamp { font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <div class="eyebrow">Daily Brief · AI Automation</div>
+      <h1>What shipped today.</h1>
+    </div>
+    <div class="stamp eyebrow">Wed · 29 Apr 2026</div>
+  </header>
+
+  <p class="lede">Eight signals from the last 48 hours. Read time: 2 minutes.</p>
+
+  <section class="grid">
+
+    <article class="card">
+      <span class="tag ship">Launch</span>
+      <h2>Salesforce ships Agentforce Operations</h2>
+      <p class="body">Specialised AI agents now run back-office work — reconciliation, exception handling, vendor admin. GA today; Flow auto-sync hits beta in May.</p>
+      <a class="source" href="https://siliconangle.com/2026/04/29/salesforce-introduces-agentforce-operations-automate-outdated-back-office-tasks/" target="_blank" rel="noopener">SiliconANGLE</a>
+    </article>
+
+    <article class="card">
+      <span class="tag">Platform</span>
+      <h2>Google centres Gemini Enterprise on long-running agents</h2>
+      <p class="body">A new Agent Platform lets business users build agents that persist across hours and tools, not just chat turns. Workspace Intelligence claims 9× faster sheet population.</p>
+      <a class="source" href="https://siliconangle.com/2026/04/22/google-puts-gemini-enterprise-heart-new-agentic-taskforce-enterprise-automation/" target="_blank" rel="noopener">SiliconANGLE</a>
+    </article>
+
+    <article class="card">
+      <span class="tag">Platform</span>
+      <h2>OpenAI Workspace Agents land in ChatGPT</h2>
+      <p class="body">Codex-powered cloud agents wired into Slack, Google Drive, M365, Salesforce, Notion and Atlassian Rovo — bringing the agent UX where the work already lives.</p>
+      <a class="source" href="https://www.crescendo.ai/news/latest-ai-news-and-updates" target="_blank" rel="noopener">Crescendo AI</a>
+    </article>
+
+    <article class="card">
+      <span class="tag">Market</span>
+      <h2>Anthropic takes 40% of enterprise LLM spend</h2>
+      <p class="body">OpenAI slid from 50% (2023) to 27%. Stanford's 2026 AI Index also clocks agent task success leaping 12% → 66% on real computer tasks year-on-year.</p>
+      <a class="source" href="https://www.crescendo.ai/news/latest-ai-news-and-updates" target="_blank" rel="noopener">AI Index / Crescendo</a>
+    </article>
+
+    <article class="card">
+      <span class="tag ship">Launch</span>
+      <h2>Microsoft drops Agent Governance Toolkit</h2>
+      <p class="body">Open-source guardrails for ten attack classes — goal hijacking, memory poisoning, rogue agents — finally giving security teams something concrete to deploy.</p>
+      <a class="source" href="https://www.crescendo.ai/news/agentic-ai-news-and-developments" target="_blank" rel="noopener">Crescendo AI</a>
+    </article>
+
+    <article class="card">
+      <span class="tag">Capital</span>
+      <h2>Avoca hits $1B selling voice agents to plumbers</h2>
+      <p class="body">$125M raised across Seed → B. Vertical, deeply-integrated agents for HVAC, plumbing, auto and field services — proof the money's in the boring industries.</p>
+      <a class="source" href="https://asanify.com/blog/news/ai-agents-enterprise-stack-april-28-2026/" target="_blank" rel="noopener">Asanify</a>
+    </article>
+
+    <article class="card">
+      <span class="tag ship">Launch</span>
+      <h2>TestMu's Kane CLI: browsers as a tool call</h2>
+      <p class="body">Terminal-native browser automation built for agents. Native bindings for Claude Code, Codex CLI, Cursor and Gemini CLI — closes the codegen-to-verification loop.</p>
+      <a class="source" href="https://telecomreseller.com/2026/04/28/testmu-ai-launches-kane-cli-the-new-browser-automation-tool-built-for-ai-agents-and-developers/" target="_blank" rel="noopener">Telecom Reseller</a>
+    </article>
+
+    <article class="card">
+      <span class="tag">Deal</span>
+      <h2>Snowflake + OpenAI: $200M, models in the warehouse</h2>
+      <p class="body">OpenAI's frontier models embedded directly inside the Data Cloud — agents reasoning over governed enterprise data without pipelines moving.</p>
+      <a class="source" href="https://www.crescendo.ai/news/latest-ai-news-and-updates" target="_blank" rel="noopener">Crescendo AI</a>
+    </article>
+
+  </section>
+
+  <footer>
+    Curated 29 Apr 2026 · Eight stories, no fluff. Tomorrow: same time.
+  </footer>
+</main>
+</body>
+</html>
