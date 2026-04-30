@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Daily AI Automation Brief — 30 Apr 2026</title>
+<style>
+  :root {
+    --bg: #0b0d12;
+    --panel: #11141b;
+    --ink: #e7ecf3;
+    --muted: #8a93a4;
+    --accent: #ff7a59;
+    --accent-2: #5ad1c4;
+    --border: #1d2230;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.55 ui-sans-serif, -apple-system, "Inter", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased; }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
+  header { display: flex; align-items: baseline; justify-content: space-between;
+    gap: 16px; flex-wrap: wrap; padding-bottom: 24px;
+    border-bottom: 1px solid var(--border); }
+  header h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; font-weight: 700; }
+  header .date { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 14px; }
+  .kicker { color: var(--accent); font-size: 12px; letter-spacing: 0.18em;
+    text-transform: uppercase; margin: 0 0 6px; }
+  section { margin-top: 40px; }
+  section h2 { font-size: 18px; margin: 0 0 14px; letter-spacing: -0.01em;
+    display: flex; align-items: center; gap: 10px; }
+  section h2::before { content: ""; width: 8px; height: 8px; border-radius: 2px;
+    background: var(--accent-2); display: inline-block; }
+  ol, ul { margin: 0; padding: 0; list-style: none; }
+  li { padding: 14px 16px; border: 1px solid var(--border);
+    border-radius: 10px; background: var(--panel); margin-bottom: 10px;
+    transition: border-color 0.15s ease, transform 0.15s ease; }
+  li:hover { border-color: #2a3045; transform: translateY(-1px); }
+  li .title { font-weight: 600; color: var(--ink); display: block; margin-bottom: 2px; }
+  li .desc { color: var(--muted); font-size: 14.5px; }
+  .rank { color: var(--accent); font-variant-numeric: tabular-nums;
+    font-weight: 700; margin-right: 8px; }
+  .badge { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 999px;
+    background: rgba(90, 209, 196, 0.12); color: var(--accent-2);
+    border: 1px solid rgba(90, 209, 196, 0.3); margin-left: 6px;
+    vertical-align: middle; letter-spacing: 0.04em; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border);
+    color: var(--muted); font-size: 12.5px; display: flex; justify-content: space-between;
+    flex-wrap: wrap; gap: 8px; }
+  footer a { color: var(--muted); text-decoration: none; border-bottom: 1px dotted #3a4156; }
+  footer a:hover { color: var(--ink); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <p class="kicker">Daily AI Automation Brief</p>
+      <h1>What moved today.</h1>
+    </div>
+    <span class="date">Thu · 30 Apr 2026</span>
+  </header>
+
+  <section>
+    <h2>Top Stories — AI Automation</h2>
+    <ol>
+      <li><span class="rank">01</span><span class="title">Salesforce launches Agentforce Operations</span>
+        <span class="desc">Specialised agents move into the back office; Flow auto-sync hits beta in May.</span></li>
+      <li><span class="rank">02</span><span class="title">Mistral ships Workflows orchestration engine</span>
+        <span class="desc">Temporal-powered platform already running millions of daily executions across logistics, finance and support.</span></li>
+      <li><span class="rank">03</span><span class="title">Snowflake × OpenAI — $200M agentic deal</span>
+        <span class="desc">OpenAI's frontier models land natively in the Data Cloud for autonomous enterprise agents.</span></li>
+      <li><span class="rank">04</span><span class="title">BNY Mellon deploys 20,000 internal AI agents</span>
+        <span class="desc">One of the largest workforce-wide rollouts to date, aimed at literacy and operational lift.</span></li>
+      <li><span class="rank">05</span><span class="title">Adobe CX Enterprise unifies agents + MCP</span>
+        <span class="desc">Marketing acquisition through to loyalty now driven by skills and Model Context Protocol endpoints.</span></li>
+      <li><span class="rank">06</span><span class="title">Stanford AI Index: agents 12% → 66% on real tasks</span>
+        <span class="desc">Computer-use success rates leapt this cycle — production graduation, not just demos.</span></li>
+      <li><span class="rank">07</span><span class="title">Meta's unified agent platform recovers MW of power</span>
+        <span class="desc">Engineers now diagnose infra issues in 30 min vs. 10 hr; agentic ops at hyperscaler scale.</span></li>
+      <li><span class="rank">08</span><span class="title">Reality check: Gartner — 40% of agent projects to fail by '27</span>
+        <span class="desc">Cost, security and unclear ROI remain the dominant blockers despite the hype.</span></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Claude Code — 5 biggest updates <span class="badge">+ 3 worth noting</span></h2>
+    <ol>
+      <li><span class="rank">01</span><span class="title">Claude Opus 4.7 with effort levels</span>
+        <span class="desc">New <code>xhigh</code> tier and auto mode; interactive <code>/effort</code> slider for Max users.</span></li>
+      <li><span class="rank">02</span><span class="title">Ultrareview — cloud-powered code review</span>
+        <span class="desc">Multi-agent parallel PR review via <code>/ultrareview</code>, billed per run.</span></li>
+      <li><span class="rank">03</span><span class="title">Flicker-free alt-screen rendering</span>
+        <span class="desc">New <code>/tui</code> command and NO_FLICKER engine kill jank on long transcripts.</span></li>
+      <li><span class="rank">04</span><span class="title">Concurrent MCP server connections</span>
+        <span class="desc">Parallel startup drops MCP init to sub-second in most setups.</span></li>
+      <li><span class="rank">05</span><span class="title">Native PowerShell tool for Windows</span>
+        <span class="desc">First-class Windows support (preview) with hardened permission checks.</span></li>
+    </ol>
+    <ul style="margin-top:14px">
+      <li><span class="title">Extended thinking with progress indicators</span>
+        <span class="desc">Rotating hints + perf work make long reasoning runs less opaque.</span></li>
+      <li><span class="title">Model selection persists across restarts</span>
+        <span class="desc">Opus/Sonnet choice survives session restarts instead of resetting.</span></li>
+      <li><span class="title">Security fix: workspace trust in hooks</span>
+        <span class="desc">Patched a path where hook commands could run before trust verification.</span></li>
+    </ul>
+  </section>
+
+  <footer>
+    <span>Generated 30 Apr 2026 · sources: SiliconANGLE, VentureBeat, PYMNTS, Stanford AI Index, Crescendo, code.claude.com</span>
+    <span>Refresh daily.</span>
+  </footer>
+</main>
+</body>
+</html>
