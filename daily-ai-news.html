@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Daily AI Automation Brief — 1 May 2026</title>
+<style>
+  :root {
+    --bg: #0b0d10;
+    --panel: #11151a;
+    --line: #1f262e;
+    --ink: #e7ecf2;
+    --mute: #8a96a4;
+    --accent: #ff7a59;
+    --accent-2: #6cf2c7;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+  body {
+    font-family: ui-sans-serif, -apple-system, "Inter", "SF Pro Text", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 40px; }
+  .eyebrow {
+    font-family: ui-monospace, "JetBrains Mono", "SF Mono", Menlo, monospace;
+    font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--accent);
+  }
+  h1 {
+    font-size: clamp(34px, 5vw, 52px);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin: 8px 0 0;
+    font-weight: 700;
+  }
+  h1 em {
+    font-style: normal;
+    background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .date { color: var(--mute); font-size: 13px; white-space: nowrap; }
+  .lede { color: var(--mute); font-size: 17px; margin: 18px 0 40px; max-width: 60ch; }
+  section { margin: 0 0 40px; }
+  h2 {
+    font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--mute); margin: 0 0 16px; font-weight: 600;
+  }
+  ol.cards { list-style: none; padding: 0; margin: 0; counter-reset: pt; }
+  ol.cards > li {
+    counter-increment: pt;
+    border-top: 1px solid var(--line);
+    padding: 18px 0 18px 56px;
+    position: relative;
+  }
+  ol.cards > li:last-child { border-bottom: 1px solid var(--line); }
+  ol.cards > li::before {
+    content: counter(pt, decimal-leading-zero);
+    position: absolute; left: 0; top: 18px;
+    font-family: ui-monospace, "JetBrains Mono", "SF Mono", Menlo, monospace;
+    font-size: 12px; color: var(--accent); letter-spacing: 0.08em;
+  }
+  .title { font-size: 18px; font-weight: 600; margin: 0 0 4px; letter-spacing: -0.005em; }
+  .body { color: var(--mute); font-size: 14.5px; margin: 0; }
+  .tag {
+    display: inline-block; font-size: 11px; letter-spacing: 0.08em;
+    color: var(--accent-2); text-transform: uppercase;
+    border: 1px solid var(--line); border-radius: 999px;
+    padding: 2px 8px; margin-left: 8px; vertical-align: 2px;
+  }
+  footer {
+    margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
+    color: var(--mute); font-size: 12.5px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  }
+  footer a { color: var(--ink); text-decoration: none; border-bottom: 1px dotted var(--mute); }
+  footer a:hover { color: var(--accent-2); border-color: var(--accent-2); }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div>
+        <div class="eyebrow">Daily AI Automation Brief</div>
+        <h1>Five things in <em>Claude&nbsp;Code</em>, plus what else moved.</h1>
+      </div>
+      <div class="date">Fri 01 May 2026</div>
+    </header>
+
+    <p class="lede">
+      A short, sharp read. The five biggest Claude Code shifts of the past month, then three signals from the wider AI-automation world worth keeping on your radar.
+    </p>
+
+    <section>
+      <h2>Top 5 — Claude Code</h2>
+      <ol class="cards">
+        <li>
+          <p class="title">Opus 4.7 xhigh + Auto mode <span class="tag">Apr 2026</span></p>
+          <p class="body">Opus 4.7 went GA with a new <code>xhigh</code> reasoning tier; Max subscribers got an Auto mode that picks model + effort per task. Pair it with the new <code>/effort</code> and <code>/ultrareview</code> commands for one-shot escalation.</p>
+        </li>
+        <li>
+          <p class="title">Computer use lands in Claude Code <span class="tag">Mar 23</span></p>
+          <p class="body">Pro and Max users can let Claude open files, run dev tools, and point-click around the screen — no setup. The CLI is no longer terminal-only.</p>
+        </li>
+        <li>
+          <p class="title">MCP tool results: 500K characters <span class="tag">MCP 500K</span></p>
+          <p class="body">Tool result ceilings expanded to 500,000 chars, plus tool search with lazy loading so only relevant tools get activated by context. Big-context agents finally feasible without truncation gymnastics.</p>
+        </li>
+        <li>
+          <p class="title">Prompt caching controls + session recap <span class="tag">caching</span></p>
+          <p class="body">New 1-hour and forced 5-minute cache TTLs you can set per call, plus a session recap that rebuilds context when you return to a paused thread. Cheaper, faster, less re-explaining.</p>
+        </li>
+        <li>
+          <p class="title">Powerups, skills search, richer hooks <span class="tag">DX</span></p>
+          <p class="body"><code>/powerup</code> onboarding, a type-to-filter <code>/skills</code> box, beefier hooks, native VS Code support, and a stack of stability fixes (memory leaks, OAuth, resume crashes, shell tools).</p>
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Also worth noting</h2>
+      <ol class="cards">
+        <li>
+          <p class="title">Agents crossed the usability line</p>
+          <p class="body">Stanford's 2026 AI Index: success on real computer tasks jumped 12% → 66% in twelve months. Gartner now expects 40% of enterprise apps to embed agents by year-end.</p>
+        </li>
+        <li>
+          <p class="title">MCP is the de-facto standard</p>
+          <p class="body">Anthropic's Model Context Protocol passed 97M installs in March. Every major provider now ships MCP-compatible tooling — it's the USB-C of agent ↔ tool wiring.</p>
+        </li>
+        <li>
+          <p class="title">Big-money agentic deals</p>
+          <p class="body">Snowflake + OpenAI signed a $200M partnership for enterprise agentic AI on the Data Cloud. Meta's internal agent platform is recovering hundreds of MW by auto-fixing infra (10h investigations → 30min).</p>
+        </li>
+      </ol>
+    </section>
+
+    <footer>
+      <span>Generated by Claude Code · sources: Anthropic changelog, MIT Tech Review, Stanford AI Index, NVIDIA Newsroom, TechRadar.</span>
+      <span>Next refresh: 02 May 2026</span>
+    </footer>
+  </main>
+</body>
+</html>
