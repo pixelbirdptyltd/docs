@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI Automation Daily — 2 May 2026</title>
+<style>
+  :root {
+    --bg: #0b0d12;
+    --panel: #14171f;
+    --line: #232838;
+    --text: #e7ecf3;
+    --muted: #8a93a6;
+    --accent: #7c5cff;
+    --accent-2: #00d4ff;
+    --good: #29d39a;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 56px 24px 80px; }
+  header { display: flex; align-items: baseline; justify-content: space-between;
+    border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 28px; }
+  h1 { font-size: 28px; font-weight: 700; letter-spacing: -0.02em; margin: 0;
+    background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .date { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+  .lede { color: var(--muted); font-size: 15px; line-height: 1.6; margin: 0 0 28px; }
+  .grid { display: grid; gap: 14px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: 18px 20px; transition: border-color .15s ease, transform .15s ease; }
+  .card:hover { border-color: #2f364a; transform: translateY(-1px); }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--accent-2); margin-bottom: 8px; font-weight: 600; }
+  .card h2 { margin: 0 0 6px; font-size: 16px; font-weight: 600; line-height: 1.35; }
+  .card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.55; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 28px 0; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+    padding: 14px; text-align: center; }
+  .stat .num { font-size: 22px; font-weight: 700; color: var(--good); font-variant-numeric: tabular-nums; }
+  .stat .lbl { font-size: 11px; color: var(--muted); margin-top: 4px; letter-spacing: 0.04em; text-transform: uppercase; }
+  footer { margin-top: 36px; color: var(--muted); font-size: 12px; text-align: center; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>AI Automation Daily</h1>
+      <span class="date">2 May 2026</span>
+    </header>
+
+    <p class="lede">Agents are crossing from demo to deployment. Today: a 20,000-agent rollout at a global bank, fresh agent platforms from Anthropic, OpenAI and Microsoft, and the first sober numbers on how often these projects actually ship.</p>
+
+    <div class="stats">
+      <div class="stat"><div class="num">20,000</div><div class="lbl">BNY agents</div></div>
+      <div class="stat"><div class="num">42%</div><div class="lbl">Plan to deploy in 12mo</div></div>
+      <div class="stat"><div class="num">$200M</div><div class="lbl">Snowflake × OpenAI</div></div>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <span class="tag">Enterprise</span>
+        <h2>BNY Mellon deploys 20,000 AI agents</h2>
+        <p>Bank-wide rollout to automate financial analysis, data reconciliation and compliance reporting — the largest single-employer agent deployment to date.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag">Platform</span>
+        <h2>Anthropic launches Managed Agents (public beta)</h2>
+        <p>Hosted agent runtime priced at $0.08 per session-hour, with persistent memory also in beta. Removes the ops burden of running long-lived agents yourself.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag">Platform</span>
+        <h2>OpenAI ships ChatGPT Workspace Agents</h2>
+        <p>Team-shared agents with persistent memory, usable inside ChatGPT or Slack — build once, share with the team.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag">OS</span>
+        <h2>Microsoft puts agents in the Windows 11 taskbar</h2>
+        <p>Type "@" anywhere to invoke agents like Microsoft 365 Researcher — first time agentic AI reaches a default OS surface.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag">Data</span>
+        <h2>Snowflake × OpenAI: $200M agent partnership</h2>
+        <p>OpenAI models embed directly in Snowflake's Data Cloud so customers can build agents that analyze data and execute workflows without ETL plumbing.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag">Vertical</span>
+        <h2>HubSpot's prospecting agent doubles response rates</h2>
+        <p>Four new agents launched; the Customer Agent is auto-resolving 70% of inbound cases according to early-access data.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag">Pharma</span>
+        <h2>Novo Nordisk goes all-in with OpenAI</h2>
+        <p>Strategic deal to embed AI across drug discovery, clinical trials, manufacturing and commercial ops — full deployment targeted by end of 2026.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag">Reality check</span>
+        <h2>Gartner: 40% of agent projects will fail by 2027</h2>
+        <p>First dedicated AI agent report. 42% of companies plan to deploy within 12 months, but cost overruns and security gaps are predicted to kill nearly half before 2028.</p>
+      </article>
+    </div>
+
+    <footer>
+      Generated 2 May 2026 · Sources: Crescendo AI, TechCrunch, Salesforce, Gartner, vendor announcements.
+    </footer>
+  </div>
+</body>
+</html>
