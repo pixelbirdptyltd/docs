@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Automation Daily Brief — 3 May 2026</title>
+<style>
+  :root{
+    --bg:#0b0c0f; --panel:#13151a; --line:#23262d;
+    --ink:#eef0f4; --muted:#9aa3b2; --accent:#ff7a59; --accent2:#7c9cff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font:16px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Inter,Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  main{max-width:760px;margin:0 auto;padding:56px 24px 96px}
+  header{display:flex;justify-content:space-between;align-items:baseline;
+    border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:36px}
+  header h1{font-size:22px;margin:0;letter-spacing:-.01em}
+  header .date{color:var(--muted);font-variant-numeric:tabular-nums;font-size:13px}
+  h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);
+    margin:44px 0 14px}
+  h2.alt{color:var(--accent2)}
+  ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+  li{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+    padding:14px 16px;display:grid;grid-template-columns:24px 1fr;gap:12px;align-items:start}
+  li .n{color:var(--muted);font-variant-numeric:tabular-nums;font-size:13px;padding-top:1px}
+  li .body{font-size:15px}
+  li .body strong{color:#fff;font-weight:600}
+  li .body .meta{display:block;color:var(--muted);font-size:12.5px;margin-top:4px}
+  a{color:var(--accent2);text-decoration:none;border-bottom:1px solid transparent}
+  a:hover{border-color:var(--accent2)}
+  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);
+    color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  .pill{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--bg);background:var(--accent);padding:2px 8px;border-radius:999px;margin-right:8px;font-weight:700}
+  .pill.alt{background:var(--accent2)}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>AI Automation — Daily Brief</h1>
+    <span class="date">Sun, 3 May 2026</span>
+  </header>
+
+  <h2>Top 5 — Claude Code updates</h2>
+  <ul>
+    <li><span class="n">01</span><span class="body">
+      <strong>Claude Opus 4.7 with effort levels.</strong>
+      New <code>xhigh</code> mode and <code>/effort</code> slider trade speed for depth; auto mode for Max subscribers.
+      <span class="meta"><a href="https://code.claude.com/docs/en/changelog.md">changelog</a></span>
+    </span></li>
+    <li><span class="n">02</span><span class="body">
+      <strong>No-flicker terminal rendering.</strong>
+      Opt-in <code>NO_FLICKER</code> kills scroll jitter in long sessions — big win on iTerm2 + tmux.
+      <span class="meta"><a href="https://code.claude.com/docs/en/changelog.md">changelog</a></span>
+    </span></li>
+    <li><span class="n">03</span><span class="body">
+      <strong>Native PowerShell tool on Windows (preview).</strong>
+      Drops the Git Bash dependency; PowerShell is now the Windows default.
+      <span class="meta"><a href="https://code.claude.com/docs/en/changelog.md">changelog</a></span>
+    </span></li>
+    <li><span class="n">04</span><span class="body">
+      <strong>New interactive overlays.</strong>
+      <code>/ultrareview</code> runs parallel multi-agent review; fullscreen <code>/tui</code> mode and <kbd>Ctrl+O</kbd> focus view land too.
+      <span class="meta"><a href="https://code.claude.com/docs/en/changelog.md">changelog</a></span>
+    </span></li>
+    <li><span class="n">05</span><span class="body">
+      <strong>Managed settings &amp; policy framework.</strong>
+      <code>managed-settings.d/</code> drop-ins, <code>blockedMarketplaces</code>, and per-plugin policy controls for enterprise.
+      <span class="meta"><a href="https://code.claude.com/docs/en/changelog.md">changelog</a></span>
+    </span></li>
+  </ul>
+
+  <h2 class="alt">Also worth noting</h2>
+  <ul>
+    <li><span class="n">06</span><span class="body">
+      <span class="pill alt">Claude Code</span><strong>1M context default for Opus 4.6</strong> on Max, Team and Enterprise plans.
+    </span></li>
+    <li><span class="n">07</span><span class="body">
+      <span class="pill">Industry</span><strong>Stanford 2026 AI Index:</strong> agent success on real computer tasks jumped 12% → 66% YoY.
+      <span class="meta"><a href="https://www.crescendo.ai/news/latest-ai-news-and-updates">crescendo.ai roundup</a></span>
+    </span></li>
+    <li><span class="n">08</span><span class="body">
+      <span class="pill">Industry</span><strong>Microsoft puts agents in the Windows 11 taskbar</strong> this week — type <code>@</code> to call M365 Researcher and friends.
+      <span class="meta"><a href="https://www.crescendo.ai/news/latest-ai-news-and-updates">source</a> · related: <a href="https://blog.mean.ceo/ai-agents-news-may-2026/">BNY Mellon deploys 20k agents</a>, <a href="https://www.fifthrow.com/blog/ai-agent-orchestration-goes-enterprise-the-april-2026-playbook-for-systematic-innovation-risk-and-value-at-scale">Cloudflare Mesh</a></span>
+    </span></li>
+  </ul>
+
+  <footer>
+    <span>Auto-generated brief · 8 items max</span>
+    <span>Next run: 4 May 2026</span>
+  </footer>
+</main>
+</body>
+</html>
