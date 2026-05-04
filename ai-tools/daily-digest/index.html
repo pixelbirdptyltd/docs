@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Automation Daily — 4 May 2026</title>
+  <meta name="description" content="A short, sharp daily digest of AI automation and Claude Code news." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E%E2%9A%A1%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #0b0c10;
+      --surface: #14161d;
+      --surface-2: #1b1e27;
+      --border: #2a2e3a;
+      --text: #e8eaf0;
+      --muted: #9aa0ad;
+      --accent: #ff7a59;
+      --accent-2: #7c8cff;
+      --good: #6ee7a7;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #fbfaf7;
+        --surface: #ffffff;
+        --surface-2: #f3f1ec;
+        --border: #e6e2d9;
+        --text: #1a1c22;
+        --muted: #6b6f7a;
+        --accent: #d24a1e;
+        --accent-2: #3a4cd6;
+        --good: #1f8a55;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font: 16px/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
+    header { margin-bottom: 40px; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--muted);
+    }
+    .dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 25%, transparent);
+    }
+    h1 {
+      font-size: clamp(32px, 5vw, 44px);
+      line-height: 1.1; letter-spacing: -0.02em;
+      margin: 12px 0 8px;
+      font-weight: 700;
+    }
+    .lede { color: var(--muted); font-size: 17px; margin: 0; }
+    section { margin-top: 44px; }
+    h2 {
+      font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--accent-2); margin: 0 0 16px; display: flex; align-items: center; gap: 10px;
+    }
+    h2::after {
+      content: ""; flex: 1; height: 1px; background: var(--border);
+    }
+    .cards { display: grid; gap: 12px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    .card:hover { transform: translateY(-1px); border-color: color-mix(in srgb, var(--accent) 40%, var(--border)); }
+    .card h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    .card p { margin: 0; color: var(--muted); font-size: 15px; }
+    .card .tag {
+      display: inline-block;
+      font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--accent); margin-bottom: 6px;
+    }
+    .cc h3::before {
+      content: "›"; color: var(--accent); margin-right: 8px; font-weight: 700;
+    }
+    a { color: var(--accent-2); text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--accent-2) 35%, transparent); }
+    a:hover { color: var(--accent); border-color: var(--accent); }
+    footer {
+      margin-top: 56px; padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted); font-size: 13px;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    }
+    .pill {
+      display: inline-block; padding: 2px 8px; border-radius: 999px;
+      background: var(--surface-2); border: 1px solid var(--border);
+      font-size: 12px; color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <span class="eyebrow"><span class="dot"></span> Daily digest · Mon 4 May 2026</span>
+      <h1>AI Automation, sharpened.</h1>
+      <p class="lede">The signal from a noisy news cycle — what shipped, what matters, what to watch.</p>
+    </header>
+
+    <section>
+      <h2>AI Automation</h2>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">Enterprise</span>
+          <h3>Salesforce Agentforce Operations goes GA</h3>
+          <p>Targets back-office work — procure-to-pay, vendor onboarding, contract review. Salesforce cites 50–70% shorter cycle times and 80% less manual data entry.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Partnership</span>
+          <h3>Snowflake × OpenAI: $200M agentic AI deal</h3>
+          <p>OpenAI models embed directly in Snowflake's Data Cloud so enterprises can build agents that analyse proprietary data and execute workflows in place.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Infrastructure</span>
+          <h3>Cloudflare Mesh ships</h3>
+          <p>Gives AI agents secure access to private corporate networks in minutes — solving the "let agents touch internal databases without exposing them" problem.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Trend</span>
+          <h3>Multi-agent architectures up 327%</h3>
+          <p>Manager-agent orchestration over specialist agents (research / execute / review) is the dominant pattern. Gartner: 40% of enterprise apps will embed task-specific agents by year-end.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Developer tools</span>
+          <h3>Runpod Flash open-sourced</h3>
+          <p>Python SDK that promotes a local function to an auto-scaling inference endpoint in minutes. Notable for solo builders shipping agent backends.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Claude Code — top updates</h2>
+      <div class="cards cc">
+        <article class="card">
+          <h3>Opus 4.7 with new xhigh effort + auto mode</h3>
+          <p>Interactive <code>/effort</code> slider; auto mode now available for Max subscribers — Claude picks effort per task.</p>
+        </article>
+        <article class="card">
+          <h3>Flicker-free terminal rendering (<code>/tui</code>)</h3>
+          <p>Fullscreen TypeScript scroll implementation. Big quality-of-life win inside VS Code and Cursor's integrated terminals.</p>
+        </article>
+        <article class="card">
+          <h3>Hook system: conditional + reactive</h3>
+          <p>New <code>if</code> field plus <code>TaskCreated</code>, <code>CwdChanged</code>, <code>FileChanged</code> events. <code>PostToolUse</code> can now replace tool results.</p>
+        </article>
+        <article class="card">
+          <h3>Cloud code review via <code>/ultrareview</code></h3>
+          <p>Parallel multi-agent bug-hunt runs in the cloud and syncs findings to CLI/Desktop. <code>--dry-run</code> supported.</p>
+        </article>
+        <article class="card">
+          <h3>Project state purge</h3>
+          <p><code>claude project purge [path]</code> nukes transcripts, history, and config — with <code>--dry-run</code>, interactive, and <code>--all</code> modes.</p>
+        </article>
+      </div>
+
+      <h2 style="margin-top:32px;">Also worth noting</h2>
+      <div class="cards cc">
+        <article class="card">
+          <h3>MCP: OAuth + bigger tool results</h3>
+          <p>RFC 9728 resource discovery, per-server env vars, and tool-result persistence up to 500K chars.</p>
+        </article>
+        <article class="card">
+          <h3>Agent SDK subagent upgrades</h3>
+          <p>Forked subagents on external builds, frontmatter MCP loading, <code>initialPrompt</code> auto-submit, live status in <code>/agents</code>.</p>
+        </article>
+        <article class="card">
+          <h3>Session recap, custom themes, deep links</h3>
+          <p>Recap surfaces after 75+ min offline; <code>/theme</code> edits named themes; <code>claude-cli://open?q=…</code> deep links for sharing.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <span>Generated 4 May 2026 · sources: VentureBeat, Asanify, Salesforce, Cloudflare, Anthropic.</span>
+      <span class="pill">v1 · daily</span>
+    </footer>
+  </main>
+</body>
+</html>
