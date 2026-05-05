@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Daily AI Automation Brief — 5 May 2026</title>
+<style>
+  :root{
+    --bg:#0b0d12;
+    --panel:#11141b;
+    --line:#1f2430;
+    --ink:#e8ecf3;
+    --mute:#8a93a6;
+    --accent:#7c5cff;
+    --accent-2:#22d3ee;
+    --good:#34d399;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Inter,sans-serif;
+    -webkit-font-smoothing:antialiased;line-height:1.55}
+  .wrap{max-width:760px;margin:0 auto;padding:48px 24px 80px}
+  header{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:28px}
+  .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+  h1{font-size:34px;line-height:1.15;margin:6px 0 0;letter-spacing:-.02em}
+  h1 span{background:linear-gradient(90deg,var(--accent),var(--accent-2));
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .date{font-variant-numeric:tabular-nums;color:var(--mute);font-size:13px;white-space:nowrap}
+  .grid{display:grid;grid-template-columns:1fr;gap:14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;
+    padding:18px 20px;transition:transform .15s ease,border-color .15s ease}
+  .card:hover{transform:translateY(-1px);border-color:#2a3142}
+  .row{display:flex;gap:14px;align-items:flex-start}
+  .num{flex:0 0 28px;height:28px;border-radius:8px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    color:#0b0d12;font-weight:700;font-size:13px}
+  .body h3{margin:0 0 4px;font-size:16px;letter-spacing:-.005em}
+  .body p{margin:0;color:#c8cee0;font-size:14.5px}
+  .tag{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--accent-2);margin-bottom:6px}
+  section + section{margin-top:36px}
+  .section-head{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .section-head h2{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin:0;font-weight:600}
+  .section-head .bar{flex:1;height:1px;background:var(--line)}
+  footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--mute);font-size:12px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  a{color:var(--accent-2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--good);
+    box-shadow:0 0 0 0 rgba(52,211,153,.7);animation:pulse 2s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(52,211,153,.5)}70%{box-shadow:0 0 0 10px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <div class="kicker"><span class="pulse"></span> &nbsp;Daily Brief · AI Automation</div>
+      <h1>Today in <span>AI Automation</span></h1>
+    </div>
+    <div class="date">Tuesday · 5 May 2026</div>
+  </header>
+
+  <section>
+    <div class="section-head"><h2>Top Stories</h2><div class="bar"></div></div>
+    <div class="grid">
+
+      <article class="card"><div class="row">
+        <div class="num">1</div>
+        <div class="body">
+          <span class="tag">Anthropic · Financial Services</span>
+          <h3>Anthropic ships 10 finance-focused AI agents</h3>
+          <p>New agents automate pitchbook creation, KYC checks and other slow back-office tasks; rollout includes Goldman Sachs and Blackstone integrations.</p>
+        </div>
+      </div></article>
+
+      <article class="card"><div class="row">
+        <div class="num">2</div>
+        <div class="body">
+          <span class="tag">Google · Cloud Next 2026</span>
+          <h3>Vertex AI becomes Gemini Enterprise Agent Platform</h3>
+          <p>Unified agent stack with no-code builder for Workspace, 200+ models (including Claude), managed MCP servers and the production A2A protocol.</p>
+        </div>
+      </div></article>
+
+      <article class="card"><div class="row">
+        <div class="num">3</div>
+        <div class="body">
+          <span class="tag">Salesforce · Enterprise</span>
+          <h3>Agentforce Operations hits general availability</h3>
+          <p>Targets procure-to-pay, order-to-cash, vendor onboarding; early customers report 50–70% cycle-time cuts and 80% less manual data entry.</p>
+        </div>
+      </div></article>
+
+      <article class="card"><div class="row">
+        <div class="num">4</div>
+        <div class="body">
+          <span class="tag">OpenAI · Partnership</span>
+          <h3>OpenAI + PwC build agents for the finance function</h3>
+          <p>Joint agents target forecasting, planning, reporting, procurement, payments and treasury — backed by a fresh $4B enterprise raise.</p>
+        </div>
+      </div></article>
+
+      <article class="card"><div class="row">
+        <div class="num">5</div>
+        <div class="body">
+          <span class="tag">PayPal · Restructuring</span>
+          <h3>PayPal pitches AI-led $1.5B savings turnaround</h3>
+          <p>Automation and restructuring central to the plan as fintechs reframe AI from feature-set to operating model.</p>
+        </div>
+      </div></article>
+
+      <article class="card"><div class="row">
+        <div class="num">6</div>
+        <div class="body">
+          <span class="tag">Robotics · Hyundai</span>
+          <h3>Hyundai details "AI + Robotics" roadmap</h3>
+          <p>LLMs and generative AI being baked into a new modular mobile-robot platform for logistics and personal assistance.</p>
+        </div>
+      </div></article>
+
+    </div>
+  </section>
+
+  <footer>
+    <div>Auto-generated daily · sources: Crescendo, Mean CEO, TechCrunch, Bloomberg, PYMNTS, TNW</div>
+    <div>v1 · 05·05·26</div>
+  </footer>
+</div>
+</body>
+</html>
