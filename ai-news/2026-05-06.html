@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Automation Daily — 6 May 2026</title>
+<style>
+  :root {
+    --bg: #0b0d10;
+    --panel: #11151a;
+    --panel-2: #161b22;
+    --line: #1f2630;
+    --text: #e7ecf2;
+    --muted: #8a96a6;
+    --accent: #ff7a59;
+    --accent-2: #58a6ff;
+    --good: #5ee6a8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: radial-gradient(1200px 600px at 80% -10%, #1a2230 0%, transparent 60%),
+                radial-gradient(900px 500px at -10% 110%, #1d1422 0%, transparent 55%),
+                var(--bg);
+    color: var(--text);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Inter", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.5;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 56px 24px 96px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 8px; }
+  h1 { font-size: clamp(28px, 4.2vw, 44px); margin: 0; letter-spacing: -0.02em; font-weight: 700; }
+  h1 .dot { color: var(--accent); }
+  .date { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 14px; }
+  .lede { color: var(--muted); margin: 8px 0 36px; max-width: 60ch; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.14em; color: var(--muted); margin: 40px 0 14px; font-weight: 600; }
+  .grid { display: grid; gap: 12px; }
+  .card {
+    background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 20px;
+    transition: border-color 120ms ease, transform 120ms ease;
+  }
+  .card:hover { border-color: #2a3340; transform: translateY(-1px); }
+  .card .row { display: flex; align-items: flex-start; gap: 14px; }
+  .num {
+    flex: 0 0 auto;
+    width: 28px; height: 28px;
+    border-radius: 8px;
+    display: grid; place-items: center;
+    font-size: 13px; font-weight: 700;
+    background: rgba(255,122,89,0.12);
+    color: var(--accent);
+    border: 1px solid rgba(255,122,89,0.25);
+  }
+  .card .body { flex: 1 1 auto; }
+  .card h3 { margin: 2px 0 4px; font-size: 16px; letter-spacing: -0.01em; }
+  .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+  .pill {
+    display: inline-block; font-size: 11px; padding: 2px 8px;
+    border-radius: 999px; margin-left: 8px; vertical-align: 2px;
+    background: rgba(88,166,255,0.10); color: var(--accent-2);
+    border: 1px solid rgba(88,166,255,0.25);
+  }
+  .pill.good { background: rgba(94,230,168,0.10); color: var(--good); border-color: rgba(94,230,168,0.25); }
+  .pill.warn { background: rgba(255,122,89,0.10); color: var(--accent); border-color: rgba(255,122,89,0.25); }
+  ul.notes { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  ul.notes li {
+    border-left: 2px solid var(--accent);
+    padding: 4px 0 4px 14px;
+    color: var(--muted);
+    font-size: 14.5px;
+  }
+  ul.notes li b { color: var(--text); font-weight: 600; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 12px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 16px; }
+  footer a { color: var(--accent-2); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>AI Automation Daily<span class="dot">.</span></h1>
+      <div class="date">Wed, 6 May 2026</div>
+    </header>
+    <p class="lede">Eight things that mattered in AI automation today — agents shipping into production, cash moving, and the platform shifts underneath.</p>
+
+    <h2>Today&rsquo;s 8</h2>
+    <div class="grid">
+      <article class="card"><div class="row"><div class="num">1</div><div class="body">
+        <h3>Anthropic ships 10 preconfigured finance agents <span class="pill">Agents</span></h3>
+        <p>A pack of off-the-shelf agents for investment banks, asset managers and insurers — automating common workflows like research, reconciliation and compliance triage.</p>
+      </div></div></article>
+
+      <article class="card"><div class="row"><div class="num">2</div><div class="body">
+        <h3>Salesforce Agentforce Operations goes GA <span class="pill good">Production</span></h3>
+        <p>Customers report 50&ndash;70% faster cycle times and ~80% less manual data entry. The bar for &ldquo;agents in real ops&rdquo; just moved up.</p>
+      </div></div></article>
+
+      <article class="card"><div class="row"><div class="num">3</div><div class="body">
+        <h3>Microsoft commits $10B to Japan AI buildout <span class="pill">Infra</span></h3>
+        <p>Four-year plan with SoftBank and Sakura Internet for data centers, plus training 1M+ engineers by 2030. APAC capacity story keeps accelerating.</p>
+      </div></div></article>
+
+      <article class="card"><div class="row"><div class="num">4</div><div class="body">
+        <h3>Novo Nordisk &times; OpenAI: AI across the whole pharma stack <span class="pill">Enterprise</span></h3>
+        <p>From drug discovery to manufacturing — a deep, end-to-end deployment in a regulated giant. A template other pharma boards will copy.</p>
+      </div></div></article>
+
+      <article class="card"><div class="row"><div class="num">5</div><div class="body">
+        <h3>Palo Alto Networks acquires Portkey <span class="pill warn">Security</span></h3>
+        <p>Agent-security tooling protecting trillions of tokens/month. Signal: the agent runtime is now a category serious enough to consolidate.</p>
+      </div></div></article>
+
+      <article class="card"><div class="row"><div class="num">6</div><div class="body">
+        <h3>HPE self-driving networks land in production <span class="pill">Infra</span></h3>
+        <p>Mist + Aruba Central agents auto-fix VLANs, rogue DHCP, roaming. UK Ministry of Justice cites a ~75% drop in service-desk tickets.</p>
+      </div></div></article>
+
+      <article class="card"><div class="row"><div class="num">7</div><div class="body">
+        <h3>UiPath brings agentic AI to regulated &amp; on-prem <span class="pill">Agents</span></h3>
+        <p>Maestro, Agent Builder and GenAI Activities now run inside customer-controlled infra — unlocking public sector and FSI workloads.</p>
+      </div></div></article>
+
+      <article class="card"><div class="row"><div class="num">8</div><div class="body">
+        <h3>NVIDIA NemoClaw + Isaac Sim: robots from plain English <span class="pill">Physical AI</span></h3>
+        <p>Natural-language commands compile to executable Python for a Nova Carter robot &mdash; no manual coding. Closing the gap between LLMs and physical actuation.</p>
+      </div></div></article>
+    </div>
+
+    <h2>Top 5 Claude Code updates</h2>
+    <ul class="notes">
+      <li><b>Opus 4.7 &ldquo;xhigh&rdquo; effort</b> &mdash; new tier between <code>high</code> and <code>max</code> for finer speed/quality control (v2.1.111+).</li>
+      <li><b><code>/ultrareview</code> cloud code review</b> &mdash; parallel multi-agent review in one command (v2.1.111+).</li>
+      <li><b>Native Windows PowerShell</b> &mdash; Git Bash no longer required; faster startup, better tool compatibility (v2.1.120).</li>
+      <li><b>Auto Mode + Opus 4.7 for Max subs</b> &mdash; high-effort reasoning kicks in automatically on complex tasks.</li>
+      <li><b>MCP <code>alwaysLoad</code></b> &mdash; servers can auto-attach on startup; less ritual, more flow (v2.1.121).</li>
+    </ul>
+
+    <h2>Also worth noting</h2>
+    <ul class="notes">
+      <li><b>Flicker-free TUI</b> &mdash; <code>/tui fullscreen</code> virtualized scrollback for clean large outputs.</li>
+      <li><b>~67% faster <code>--resume</code></b> &mdash; session resumption on big files.</li>
+      <li><b>Bash safety hardening</b> &mdash; rules now correctly handle <code>env</code>/<code>sudo</code>/<code>watch</code> wrappers and block dangerous <code>rm</code>.</li>
+    </ul>
+
+    <footer>
+      <span>Generated 2026-05-06 &middot; AI Automation Daily</span>
+      <span>Sources: TechCrunch, Crescendo AI, RadicalDataScience, Asanify, NVIDIA Blog, Anthropic changelog</span>
+    </footer>
+  </main>
+</body>
+</html>
