@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Daily AI Automation Briefing — 7 May 2026</title>
+<style>
+  :root{
+    --bg:#0b0d12;
+    --panel:#12151c;
+    --line:#1e2330;
+    --text:#e7eaf0;
+    --muted:#8a93a6;
+    --accent:#7c5cff;
+    --accent-2:#22d3ee;
+    --warn:#fbbf24;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);
+    font:15px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Inter,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  a{color:var(--accent-2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:760px;margin:0 auto;padding:48px 24px 80px}
+  header{display:flex;align-items:baseline;justify-content:space-between;
+    border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:28px}
+  header h1{margin:0;font-size:22px;letter-spacing:-.01em}
+  header .date{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+  .kicker{display:inline-block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent);background:rgba(124,92,255,.1);padding:4px 8px;border-radius:999px;
+    margin-bottom:8px}
+  h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);
+    margin:36px 0 14px;font-weight:600}
+  ul.cards{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+  li.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+    padding:14px 16px;transition:border-color .15s,transform .15s}
+  li.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+  .card .title{font-weight:600;color:var(--text);margin:0 0 4px}
+  .card .body{color:var(--muted);font-size:13.5px;margin:0}
+  .tag{display:inline-block;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--accent-2);margin-right:8px;font-weight:600}
+  .tag.warn{color:var(--warn)}
+  footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+    color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <span class="kicker">Daily Brief</span>
+      <h1>AI Automation — what shipped today</h1>
+    </div>
+    <div class="date">Thu, 7 May 2026</div>
+  </header>
+
+  <h2>Top stories</h2>
+  <ul class="cards">
+    <li class="card">
+      <p class="title"><span class="tag">Deal</span>Snowflake × OpenAI sign $200M agentic AI pact</p>
+      <p class="body">OpenAI's models embed directly into the Data Cloud so agents can act on proprietary data inside the warehouse.</p>
+    </li>
+    <li class="card">
+      <p class="title"><span class="tag">Platform</span>IBM unveils watsonx Orchestrate (next gen) at Think 2026</p>
+      <p class="body">Multi-agent orchestration plus Confluent (real-time data) and Sovereign Core (operational independence).</p>
+    </li>
+    <li class="card">
+      <p class="title"><span class="tag">Launch</span>Salesforce ships Agentforce Operations</p>
+      <p class="body">Back-office agent suite — early customers report material productivity wins on routine ops work.</p>
+    </li>
+    <li class="card">
+      <p class="title"><span class="tag">Model</span>NVIDIA releases Nemotron 3 Nano Omni</p>
+      <p class="body">Single model handles vision, audio and language — aimed at edge-friendly agentic deployments.</p>
+    </li>
+    <li class="card">
+      <p class="title"><span class="tag">Enterprise</span>UiPath adds agentic AI to Automation Suite</p>
+      <p class="body">Self-hosted and sovereign-cloud options for regulated industries and public sector.</p>
+    </li>
+    <li class="card">
+      <p class="title"><span class="tag">M&amp;A</span>Palo Alto Networks acquires Portkey</p>
+      <p class="body">Agent-security layer covering autonomous workloads processing trillions of tokens monthly.</p>
+    </li>
+    <li class="card">
+      <p class="title"><span class="tag">Research</span>Tufts neuro-symbolic system: 100× less energy</p>
+      <p class="body">95% robotic task success vs. 34% for conventional models — meaningful step for embodied agents.</p>
+    </li>
+    <li class="card">
+      <p class="title"><span class="tag warn">Reality check</span>79% adopted agents, only 2% fully deployed</p>
+      <p class="body">Reliability remains the wall — 55% of leaders cite errors as the top blocker to scaling.</p>
+    </li>
+  </ul>
+
+  <footer>
+    <span>Compiled from public news sources · TechCrunch, IBM Newsroom, Salesforce, Crescendo, AI Agent Store.</span>
+    <span>Auto-generated brief</span>
+  </footer>
+</div>
+</body>
+</html>
