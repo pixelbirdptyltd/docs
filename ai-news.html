@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Automation Brief — 22 May 2026</title>
+<style>
+  :root {
+    --bg: #0b0d10;
+    --panel: #14171c;
+    --line: #1f242c;
+    --ink: #e9edf2;
+    --muted: #8a93a0;
+    --accent: #c9a96e;
+    --hot: #ff7a59;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+  body {
+    font: 16px/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Inter, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
+  header { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 36px; }
+  .brand { font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; font-size: 13px; color: var(--accent); }
+  .date { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 13px; }
+  h1 {
+    font: 700 38px/1.15 "Iowan Old Style", "Georgia", serif;
+    letter-spacing: -0.02em;
+    margin: 0 0 8px;
+  }
+  .lede { color: var(--muted); margin: 0 0 40px; font-size: 17px; }
+  h2 {
+    font: 600 12px/1 ui-sans-serif, system-ui, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+    margin: 40px 0 16px;
+  }
+  ol { list-style: none; counter-reset: n; padding: 0; margin: 0; }
+  li {
+    counter-increment: n;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    gap: 14px;
+    align-items: start;
+  }
+  li::before {
+    content: counter(n, decimal-leading-zero);
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    font-size: 13px;
+    padding-top: 3px;
+  }
+  .title { font-weight: 600; font-size: 17px; margin: 0 0 4px; }
+  .body { color: var(--muted); font-size: 14.5px; margin: 0; }
+  .tag {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--bg);
+    background: var(--accent);
+    padding: 2px 7px;
+    border-radius: 3px;
+    margin-right: 8px;
+    vertical-align: 2px;
+  }
+  .tag.hot { background: var(--hot); color: #fff; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 12px; text-align: center; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; }
+  a:hover { border-bottom-color: var(--accent); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="brand">AI Automation Brief</span>
+      <span class="date">Fri · 22 May 2026</span>
+    </header>
+
+    <h1>Eight things that moved this week.</h1>
+    <p class="lede">Five Claude Code shifts worth your attention, plus three from the broader automation stack.</p>
+
+    <h2>Claude Code — Top 5</h2>
+    <ol>
+      <li>
+        <div>
+          <p class="title"><span class="tag hot">New</span>Agent View</p>
+          <p class="body">Run <code>claude agents</code> to open one screen for every session — running, blocked on you, or done. Research Preview on Pro, Max, Team, Enterprise and API plans.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <p class="title">Fast mode now runs on Opus 4.7</p>
+          <p class="body">Default model bumped — faster output without dropping to a smaller model. Pin to 4.6 via env var if you need to.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <p class="title"><code>/goal</code> command</p>
+          <p class="body">Keeps Claude working across turns until a completion condition holds — closer to autonomous agent behaviour inside the CLI.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <p class="title">Rewind → “Summarize up to here”</p>
+          <p class="body">Compress earlier context on demand from the Rewind menu. Long sessions now stay sharp without manual <code>/compact</code>.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <p class="title">Rate limits doubled + background sessions</p>
+          <p class="body">Claude Code rate limits 2×, Opus API limits raised. <code>/resume</code> now lists <code>claude --bg</code> and agent-view sessions alongside interactive ones.</p>
+        </div>
+      </li>
+    </ol>
+
+    <h2>Worth noting elsewhere</h2>
+    <ol style="counter-reset: n 5;">
+      <li>
+        <div>
+          <p class="title">Google ships Gemini Omni</p>
+          <p class="body">Multimodal video generation with grounded physics — water pours, shadows fall, balls arc correctly. Aimed squarely at workflow-grade synthetic media.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <p class="title">MCP is becoming the connector standard</p>
+          <p class="body">Pacvue’s Report MCP plugs retail-media data straight into Claude, ChatGPT, Gemini and Copilot. Industry now treating MCP / A2A like HTTP for agents — integrations dropping from months to minutes.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <p class="title">OpenAI opens ChatGPT ads, enterprises restructure around agents</p>
+          <p class="body">Self-serve ad platform inside ChatGPT marks the monetisation pivot. Meanwhile Standard Chartered cut thousands of roles and Meta moved 7,000 staff into AI teams — agentic workflows are now an org-chart event.</p>
+        </div>
+      </li>
+    </ol>
+
+    <footer>Generated 22 May 2026 · sources: code.claude.com, releasebot.io, claudefa.st, martech.org, airstreet.com</footer>
+  </div>
+</body>
+</html>
