@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AI Automation Daily — 24 May 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b0d10;
+    --panel: #11151a;
+    --panel-2: #161b22;
+    --text: #e7ecf3;
+    --muted: #8a94a6;
+    --accent: #16a34a;
+    --accent-2: #07c983;
+    --border: rgba(255,255,255,0.07);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; }
+  body {
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(7,201,131,0.10), transparent 60%),
+      radial-gradient(900px 500px at -10% 10%, rgba(22,163,74,0.12), transparent 55%),
+      var(--bg);
+    min-height: 100vh;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 56px 24px 80px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 32px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: -0.01em; }
+  .brand .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent-2); box-shadow: 0 0 16px var(--accent-2); }
+  .date { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--muted); padding: 6px 10px; border: 1px solid var(--border); border-radius: 999px; }
+  h1 { font-size: clamp(34px, 5vw, 52px); line-height: 1.05; letter-spacing: -0.03em; margin: 0 0 12px; font-weight: 800; }
+  h1 .grad { background: linear-gradient(90deg, #07c983, #16a34a); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .sub { color: var(--muted); font-size: 17px; max-width: 60ch; margin: 0 0 36px; }
+  .meta { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 28px; }
+  .chip { font-size: 12px; padding: 4px 10px; border: 1px solid var(--border); border-radius: 999px; color: var(--muted); }
+  .chip.live { color: var(--accent-2); border-color: rgba(7,201,131,0.3); }
+  .grid { display: grid; gap: 14px; }
+  article {
+    display: grid; grid-template-columns: 44px 1fr; gap: 16px;
+    padding: 20px 22px; background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
+    transition: transform .15s ease, border-color .15s ease, background .15s ease;
+  }
+  article:hover { transform: translateY(-1px); border-color: rgba(7,201,131,0.25); background: var(--panel-2); }
+  .num { font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--accent-2); font-size: 14px; padding-top: 2px; }
+  .title { font-weight: 600; font-size: 17px; letter-spacing: -0.01em; margin: 0 0 6px; }
+  .body { color: var(--muted); font-size: 14.5px; line-height: 1.55; margin: 0; }
+  .tag { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent-2); margin-bottom: 6px; }
+  section.block { margin-top: 44px; }
+  section.block h2 { font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin: 0 0 16px; }
+  .sources { display: grid; gap: 6px; padding-left: 0; list-style: none; }
+  .sources li { font-size: 13px; color: var(--muted); }
+  .sources a { color: var(--text); text-decoration: none; border-bottom: 1px dashed rgba(255,255,255,0.15); }
+  .sources a:hover { color: var(--accent-2); border-bottom-color: var(--accent-2); }
+  footer { margin-top: 56px; color: var(--muted); font-size: 12px; text-align: center; }
+  footer .mono { font-family: 'JetBrains Mono', monospace; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="dot"></span> AI Automation Daily</div>
+    <span class="date">SUN · 24 MAY 2026</span>
+  </header>
+
+  <h1>Today in <span class="grad">AI&nbsp;automation</span>.</h1>
+  <p class="sub">Eight things worth knowing, scraped fresh this morning. Mostly agents getting better at real work — and a few reality checks.</p>
+
+  <div class="meta">
+    <span class="chip live">● Live</span>
+    <span class="chip">8 stories</span>
+    <span class="chip">Updated 09:00 AEST</span>
+  </div>
+
+  <div class="grid">
+
+    <article>
+      <div class="num">01</div>
+      <div>
+        <div class="tag">Claude Code</div>
+        <h3 class="title">Agent View ships — drive multiple Claude sessions from one CLI</h3>
+        <p class="body">Background sessions, peekable status, jump-in-when-needed. Pinned sessions (Ctrl+T) now survive idles and restart in place to apply updates.</p>
+      </div>
+    </article>
+
+    <article>
+      <div class="num">02</div>
+      <div>
+        <div class="tag">Anthropic</div>
+        <h3 class="title">Claude Managed Agents add self-hosted sandboxes + MCP tunnels</h3>
+        <p class="body">Public beta lets enterprises keep tool execution inside their own security perimeter while using Anthropic's orchestration layer. Published 19 May.</p>
+      </div>
+    </article>
+
+    <article>
+      <div class="num">03</div>
+      <div>
+        <div class="tag">Google I/O 2026</div>
+        <h3 class="title">Gemini Spark gets MCP — third-party agent actions land in weeks</h3>
+        <p class="body">Spark, the 24/7 personal agent, will act inside Canva, Instacart, OpenTable and others natively over MCP. Confirmed at I/O this week.</p>
+      </div>
+    </article>
+
+    <article>
+      <div class="num">04</div>
+      <div>
+        <div class="tag">Enterprise</div>
+        <h3 class="title">Camunda ProcessOS launches — agentic workflows with governance built in</h3>
+        <p class="body">An intelligence layer that discovers, re-engineers and continuously optimises processes as governed agents. Closed beta from 20 May.</p>
+      </div>
+    </article>
+
+    <article>
+      <div class="num">05</div>
+      <div>
+        <div class="tag">Infrastructure</div>
+        <h3 class="title">NVIDIA-verified agent skills: portable, signed, machine-readable</h3>
+        <p class="body">A pipeline that catalogs, scans, signs and documents skill packages with skill cards — so agents can audit what they're loading.</p>
+      </div>
+    </article>
+
+    <article>
+      <div class="num">06</div>
+      <div>
+        <div class="tag">Reality check</div>
+        <h3 class="title">Top models still lose document content on long task chains</h3>
+        <p class="body">New evals show meaningful content loss and corruption over extended agent runs — humans still need to monitor delegated professional work.</p>
+      </div>
+    </article>
+
+    <article>
+      <div class="num">07</div>
+      <div>
+        <div class="tag">Workforce</div>
+        <h3 class="title">Intuit cuts ~3,000 roles to reload around AI agents</h3>
+        <p class="body">Adds to 100k+ tech cuts in 2026 tied to automation. Standard Chartered and Meta also re-pointing thousands toward AI teams.</p>
+      </div>
+    </article>
+
+    <article>
+      <div class="num">08</div>
+      <div>
+        <div class="tag">Capex</div>
+        <h3 class="title">Microsoft commits $10B to Japan AI build-out through 2029</h3>
+        <p class="body">Data centres plus training for 1M+ engineers by 2030. Signals where the next wave of automation infra is being staged.</p>
+      </div>
+    </article>
+
+  </div>
+
+  <section class="block">
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li><a href="https://code.claude.com/docs/en/whats-new">Claude Code — What's new</a></li>
+      <li><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md">anthropics/claude-code — CHANGELOG.md</a></li>
+      <li><a href="https://releasebot.io/updates/anthropic/claude-code">Releasebot — Claude Code, May 2026</a></li>
+      <li><a href="https://simonwillison.net/2026/May/6/code-w-claude-2026/">Simon Willison — Code w/ Claude 2026 live blog</a></li>
+      <li><a href="https://www.buildfastwithai.com/blogs/ai-news-today-may-23-2026">BuildFastWithAI — 12 biggest stories, 23 May 2026</a></li>
+      <li><a href="https://medium.com/@davidakpovi/ai-news-week-of-may-18-to-may-24-2026-6cb451ecb766">AI News — Week of 18–24 May 2026</a></li>
+      <li><a href="https://blog.mean.ceo/ai-automation-trends-may-2026/">AI Automation Trends — May 2026</a></li>
+      <li><a href="https://www.crescendo.ai/news/latest-ai-news-and-updates">Crescendo — Latest AI news</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <span class="mono">// generated 2026-05-24 · daily-news/2026-05-24.html</span>
+  </footer>
+</div>
+</body>
+</html>
