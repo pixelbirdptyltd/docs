@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AI Automation Daily — 25 May 2026</title>
+<style>
+  :root{
+    --bg:#0b0d12;
+    --panel:rgba(255,255,255,0.04);
+    --border:rgba(255,255,255,0.08);
+    --text:#e7e9ee;
+    --muted:#9aa3b2;
+    --accent:#c69b6d;          /* Anthropic-ish warm */
+    --accent-2:#7cb7ff;
+    --good:#4ade80;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);
+    font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  body{
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(198,155,109,0.18), transparent 60%),
+      radial-gradient(900px 500px at -10% 10%, rgba(124,183,255,0.12), transparent 60%),
+      var(--bg);
+    min-height:100vh;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:56px 24px 80px}
+  header{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:36px;flex-wrap:wrap}
+  .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:8px 0 0;letter-spacing:-0.02em;
+    background:linear-gradient(180deg,#fff 0%,#cfd4dd 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .meta{color:var(--muted);font-size:14px;text-align:right}
+  .meta b{color:var(--text)}
+  .section-title{display:flex;align-items:center;gap:10px;margin:40px 0 16px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .section-title::before{content:"";width:6px;height:6px;border-radius:999px;background:var(--accent)}
+  .grid{display:grid;gap:14px}
+  .card{
+    background:var(--panel);
+    border:1px solid var(--border);
+    border-radius:14px;
+    padding:18px 20px;
+    transition:transform .15s ease, border-color .15s ease, background .15s ease;
+  }
+  .card:hover{transform:translateY(-1px);border-color:rgba(198,155,109,0.35);background:rgba(255,255,255,0.06)}
+  .row{display:flex;align-items:baseline;gap:14px}
+  .num{font-variant-numeric:tabular-nums;font-weight:600;color:var(--accent);min-width:28px}
+  .title{font-weight:600;font-size:17px;letter-spacing:-0.01em}
+  .desc{color:var(--muted);font-size:14.5px;line-height:1.55;margin:6px 0 0 42px}
+  .tag{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);
+    border:1px solid rgba(198,155,109,0.35);padding:2px 8px;border-radius:999px;margin-left:8px;vertical-align:middle}
+  .tag.blue{color:var(--accent-2);border-color:rgba(124,183,255,0.35)}
+  .tag.green{color:var(--good);border-color:rgba(74,222,128,0.35)}
+  footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--border);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  a{color:var(--accent-2);text-decoration:none}
+  a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="eyebrow">AI Automation Daily</div>
+        <h1>What shipped in AI today.</h1>
+      </div>
+      <div class="meta">
+        <div><b>Mon, 25 May 2026</b></div>
+        <div>Curated · 8 items</div>
+      </div>
+    </header>
+
+    <div class="section-title">Top 5 — Claude Code</div>
+    <div class="grid">
+      <div class="card">
+        <div class="row"><div class="num">01</div><div class="title">Dreaming <span class="tag">new</span></div></div>
+        <div class="desc">Agents now leave notes for themselves. The next agent on the same code reads them, learns from prior mistakes, and starts faster. A consolidation layer spots patterns across tasks.</div>
+      </div>
+      <div class="card">
+        <div class="row"><div class="num">02</div><div class="title">Outcomes <span class="tag">new</span></div></div>
+        <div class="desc">Define success criteria once. Agents iterate against them until the goal holds — no more re-prompting to "try again, but better".</div>
+      </div>
+      <div class="card">
+        <div class="row"><div class="num">03</div><div class="title">Multi-Agent Orchestration <span class="tag">new</span></div></div>
+        <div class="desc">Fan a task out to a fleet of agents and merge results. Pairs with the new Agent View — one screen showing what's running, what's blocked on you, what's done.</div>
+      </div>
+      <div class="card">
+        <div class="row"><div class="num">04</div><div class="title">Redesigned Desktop App <span class="tag blue">ui</span></div></div>
+        <div class="desc">Session sidebar, drag-and-drop workspace, integrated terminal + editor, faster diffs, expanded previews, plus SSH support on Mac.</div>
+      </div>
+      <div class="card">
+        <div class="row"><div class="num">05</div><div class="title">Fast Mode → Opus 4.7 + /goal <span class="tag green">v2.1.142</span></div></div>
+        <div class="desc">Fast mode now runs on Opus 4.7 by default. <code>/goal</code> keeps Claude working across turns until a completion condition holds. <code>/usage</code> breaks cost down by skill, subagent, plugin, and MCP server.</div>
+      </div>
+    </div>
+
+    <div class="section-title">Also worth noting</div>
+    <div class="grid">
+      <div class="card">
+        <div class="row"><div class="num">06</div><div class="title">Meta reassigns 7,000 to AI · 100k+ tech layoffs YTD</div></div>
+        <div class="desc">Meta moved 7k employees to AI teams and cancelled 6k open roles. Standard Chartered to cut 7k+ by 2030. Microsoft's AI chief: 18 months until "all white-collar work" is automatable.</div>
+      </div>
+      <div class="card">
+        <div class="row"><div class="num">07</div><div class="title">Sakana "RL Conductor" + IBM watsonx Orchestrate v2</div></div>
+        <div class="desc">Sakana's 7B orchestration model routes tasks across GPT-5, Claude Sonnet 4 and Gemini 2.5 Pro. IBM dropped a full multi-agent stack (Orchestrate, Confluent, Concert, Sovereign Core) at Think 2026.</div>
+      </div>
+      <div class="card">
+        <div class="row"><div class="num">08</div><div class="title">AI shopping converts 42% better · retail traffic +393% YoY</div></div>
+        <div class="desc">AI-search shoppers convert at a 42% higher rate than email/search. AI-driven retail traffic up 393% year-over-year. Amazon is folding Rufus into Alexa+ across all Echo devices.</div>
+      </div>
+    </div>
+
+    <footer>
+      <div>Sources: Anthropic · Releasebot · TechCrunch · MIT Tech Review · IBM Newsroom · Fortune</div>
+      <div>Generated by Claude · next refresh tomorrow</div>
+    </footer>
+  </div>
+</body>
+</html>
