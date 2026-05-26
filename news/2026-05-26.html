@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AI Automation Daily · 26 May 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#0a0a0b;
+    --panel:#111114;
+    --line:rgba(255,255,255,.08);
+    --ink:#f5f5f7;
+    --muted:#8e8e93;
+    --accent:#22c55e;
+    --accent-2:#a3e635;
+    --warn:#f59e0b;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+  body{
+    background:
+      radial-gradient(900px 500px at 80% -10%, rgba(34,197,94,.10), transparent 60%),
+      radial-gradient(700px 400px at 0% 10%, rgba(163,230,53,.06), transparent 60%),
+      var(--bg);
+    min-height:100vh;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:56px 24px 96px}
+  header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:36px;gap:24px;flex-wrap:wrap}
+  .brand{font-weight:800;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-2)}
+  .date{font-family:"JetBrains Mono",ui-monospace,monospace;color:var(--muted);font-size:13px}
+  h1{font-size:clamp(36px,5.6vw,56px);font-weight:800;line-height:1.05;letter-spacing:-0.03em;margin:8px 0 14px}
+  h1 em{font-style:normal;background:linear-gradient(120deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lede{color:var(--muted);font-size:17px;max-width:62ch;line-height:1.55}
+  .section-title{display:flex;align-items:center;gap:10px;margin:48px 0 18px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .section-title::before{content:"";flex:0 0 28px;height:1px;background:var(--accent)}
+  ol{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+  li.card{
+    background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,0));
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:18px 20px;
+    display:grid;
+    grid-template-columns:36px 1fr;
+    gap:16px;
+    align-items:flex-start;
+    transition:border-color .2s, transform .2s;
+  }
+  li.card:hover{border-color:rgba(34,197,94,.35);transform:translateY(-1px)}
+  .num{font-family:"JetBrains Mono",monospace;color:var(--accent);font-size:13px;padding-top:2px}
+  .title{font-weight:600;font-size:16.5px;letter-spacing:-0.01em;margin:0 0 4px}
+  .body{color:var(--muted);font-size:14.5px;line-height:1.55;margin:0}
+  .tag{display:inline-block;font-family:"JetBrains Mono",monospace;font-size:11px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin-right:6px;margin-top:8px}
+  .tag.hot{color:var(--accent-2);border-color:rgba(163,230,53,.35)}
+  .tag.warn{color:var(--warn);border-color:rgba(245,158,11,.35)}
+  footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer a{color:var(--accent-2);text-decoration:none}
+  footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div>
+        <div class="brand">AI Automation Daily</div>
+      </div>
+      <div class="date">TUE · 26 MAY 2026</div>
+    </header>
+
+    <h1>The week the agents <em>started running themselves.</em></h1>
+    <p class="lede">Anthropic shipped a session-wide command center, scheduled "dreaming" for agents, and bumped fast mode to Opus 4.7. Meanwhile, enterprise AI quietly cut another tranche of white-collar jobs.</p>
+
+    <div class="section-title">Top 5 · Claude Code</div>
+    <ol>
+      <li class="card">
+        <div class="num">01</div>
+        <div>
+          <p class="title">Agent view → one screen for every session</p>
+          <p class="body"><code>claude agents</code> opens a single dashboard showing what's running, what's blocked on you, and what's done. Background sessions pin with Ctrl+T and survive idle.</p>
+          <span class="tag hot">v2.1.139</span><span class="tag">Week 20</span>
+        </div>
+      </li>
+      <li class="card">
+        <div class="num">02</div>
+        <div>
+          <p class="title">Fast mode now runs on Opus 4.7 by default</p>
+          <p class="body">The faster output path no longer downgrades to a smaller model — same Opus quality, accelerated. Toggle with <code>/fast</code>.</p>
+          <span class="tag hot">Opus 4.7</span>
+        </div>
+      </li>
+      <li class="card">
+        <div class="num">03</div>
+        <div>
+          <p class="title">/goal keeps Claude working across turns</p>
+          <p class="body">Define a completion condition and Claude keeps iterating until it holds — useful for "get CI green" and similar terminal-state tasks.</p>
+          <span class="tag">automation</span>
+        </div>
+      </li>
+      <li class="card">
+        <div class="num">04</div>
+        <div>
+          <p class="title">Dreaming · agents that improve between runs</p>
+          <p class="body">A scheduled process reviews past sessions, surfaces patterns and curates memory. Multi-agent orchestration lets a lead delegate to parallel specialists on a shared filesystem.</p>
+          <span class="tag hot">new</span>
+        </div>
+      </li>
+      <li class="card">
+        <div class="num">05</div>
+        <div>
+          <p class="title">Rate limits doubled on Pro, Max &amp; Enterprise</p>
+          <p class="body">Plus plugins now load from <code>.zip</code> archives and URLs (<code>--plugin-url</code>), and auto-mode gets hard-deny rules that override any allow exception.</p>
+          <span class="tag">limits</span><span class="tag">plugins</span>
+        </div>
+      </li>
+    </ol>
+
+    <div class="section-title">Also worth noting</div>
+    <ol>
+      <li class="card">
+        <div class="num">06</div>
+        <div>
+          <p class="title">Sakana's "RL Conductor" routes between frontier models</p>
+          <p class="body">A 7B orchestration model trained via RL dynamically routes tasks across GPT-5, Claude Sonnet 4, Gemini 2.5 Pro and open-source systems — a real multi-vendor agent backbone.</p>
+          <span class="tag">orchestration</span>
+        </div>
+      </li>
+      <li class="card">
+        <div class="num">07</div>
+        <div>
+          <p class="title">Camunda ProcessOS &amp; Salesforce Agentforce Coworker</p>
+          <p class="body">Enterprise workflow vendors shipped agentic process layers in the same week. ProcessOS (closed beta, May 20) converts described outcomes into governed agentic processes; Coworker embeds an AI teammate inside CRM surfaces.</p>
+          <span class="tag">enterprise</span>
+        </div>
+      </li>
+      <li class="card">
+        <div class="num">08</div>
+        <div>
+          <p class="title">The white-collar automation curve is steepening</p>
+          <p class="body">Standard Chartered cut thousands of roles; Meta moved 7,000 staff into AI teams; 2026 tech layoffs now exceed 100,000 — much of it attributed directly to agent automation. Microsoft AI's Suleyman flags an 18-month horizon.</p>
+          <span class="tag warn">signal</span>
+        </div>
+      </li>
+    </ol>
+
+    <footer>
+      <div>Compiled from public sources · Anthropic docs, TechCrunch, Fortune, AI Business, Crescendo News.</div>
+      <div>Next edition · 27 May 2026</div>
+    </footer>
+  </main>
+</body>
+</html>
