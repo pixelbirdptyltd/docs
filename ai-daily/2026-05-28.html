@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AI Automation Daily · 28 May 2026</title>
+<style>
+  :root{
+    --bg:#0b0d10;
+    --panel:#11151a;
+    --line:#1f2630;
+    --ink:#e7ecf3;
+    --mute:#8a95a5;
+    --accent:#ff7a59;
+    --accent2:#7cf0c8;
+    --tag:#1a2230;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font-family:ui-sans-serif,-apple-system,"SF Pro Text","Inter",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;line-height:1.5;}
+  main{max-width:780px;margin:0 auto;padding:56px 24px 96px;}
+  header{display:flex;align-items:baseline;justify-content:space-between;
+    border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:36px;}
+  .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);}
+  h1{font-size:34px;margin:6px 0 0;letter-spacing:-.02em;font-weight:700;}
+  .date{font-variant-numeric:tabular-nums;color:var(--mute);font-size:13px;}
+  section + section{margin-top:40px;}
+  h2{font-size:13px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--accent);margin:0 0 16px;font-weight:600;}
+  ol{list-style:none;padding:0;margin:0;counter-reset:n;}
+  li{counter-increment:n;background:var(--panel);border:1px solid var(--line);
+    border-radius:14px;padding:18px 20px;margin-bottom:12px;position:relative;
+    transition:border-color .15s ease, transform .15s ease;}
+  li:hover{border-color:#33405a;transform:translateY(-1px);}
+  li::before{content:counter(n,decimal-leading-zero);
+    position:absolute;top:18px;right:20px;font-size:11px;color:var(--mute);
+    font-variant-numeric:tabular-nums;letter-spacing:.1em;}
+  .title{font-weight:600;font-size:16px;margin:0 0 6px;padding-right:40px;}
+  .body{color:var(--mute);font-size:14.5px;margin:0;}
+  .body strong{color:var(--ink);font-weight:600;}
+  .tag{display:inline-block;font-size:10.5px;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--accent2);background:var(--tag);
+    border:1px solid var(--line);padding:2px 8px;border-radius:999px;
+    margin-bottom:8px;}
+  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);
+    color:var(--mute);font-size:12px;display:flex;justify-content:space-between;gap:16px;}
+  footer a{color:var(--accent2);text-decoration:none;}
+  footer a:hover{text-decoration:underline;}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <div class="kicker">AI Automation · Daily</div>
+      <h1>What shipped, who moved.</h1>
+    </div>
+    <div class="date">Thu · 28 May 2026</div>
+  </header>
+
+  <section>
+    <h2>Top 5 — Claude Code</h2>
+    <ol>
+      <li>
+        <span class="tag">v2.1.152 · 26 May</span>
+        <p class="title"><code>/code-review --fix</code> auto-applies to your tree</p>
+        <p class="body">Review findings (reuse, simplification, efficiency) now write straight into the working tree. <strong>/simplify</strong> wraps it. Ships with 16 bug fixes.</p>
+      </li>
+      <li>
+        <span class="tag">Model</span>
+        <p class="title">Opus 4.8 + Dynamic Workflows</p>
+        <p class="body">High-effort defaults, faster Fast mode. Ask Claude to <strong>orchestrate tens to hundreds of background agents</strong> for a single task — workflows are now first-class.</p>
+      </li>
+      <li>
+        <span class="tag">UX</span>
+        <p class="title">Agent view + <code>/goal</code></p>
+        <p class="body">One screen per session showing what's running, blocked, done. <strong>/goal</strong> keeps Claude pushing across turns until a completion condition holds.</p>
+      </li>
+      <li>
+        <span class="tag">Security</span>
+        <p class="title">Security-guidance plugin (all users)</p>
+        <p class="body">Installable from the plugin marketplace. Monitors edits, diffs and commits in real time and auto-flags dangerous patterns before they land.</p>
+      </li>
+      <li>
+        <span class="tag">Skills</span>
+        <p class="title">Hot-reload skills, scoped tool access</p>
+        <p class="body"><code>/reload-skills</code> re-scans without restart, SessionStart hooks can request a re-scan, and skills/slash commands can <strong>drop tools via frontmatter</strong> while active.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Also worth noting</h2>
+    <ol>
+      <li>
+        <span class="tag">Labour</span>
+        <p class="title">Suleyman: 18 months to automate white-collar work</p>
+        <p class="body">Microsoft's AI chief gave the most aggressive timeline yet from a Big Tech exec — context for the wave of restructuring below.</p>
+      </li>
+      <li>
+        <span class="tag">Restructuring</span>
+        <p class="title">Meta → 7,000 redeployed to AI; Standard Chartered → 7,000 cuts</p>
+        <p class="body">Meta cancelled 6,000 open roles and moved staff into AI teams. Standard Chartered will shed 7,000+ by 2030 as agents take back-office work. 2026 tech layoffs now past <strong>100,000</strong>.</p>
+      </li>
+      <li>
+        <span class="tag">Enterprise</span>
+        <p class="title">IBM Think 2026: watsonx Orchestrate + Sovereign Core</p>
+        <p class="body">Next-gen multi-agent orchestration, Confluent for real-time data into AI, and a sovereign stack pitched at regulated buyers chasing operational independence.</p>
+      </li>
+    </ol>
+  </section>
+
+  <footer>
+    <span>Compiled 28 May 2026 · 8 points · scraped &amp; summarised by Claude</span>
+    <span><a href="#">archive →</a></span>
+  </footer>
+</main>
+</body>
+</html>
