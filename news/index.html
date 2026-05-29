@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Automation Daily — 29 May 2026</title>
+<style>
+  :root {
+    --bg: #0b0d12;
+    --bg-soft: #11141c;
+    --card: #161a24;
+    --line: #232838;
+    --text: #e7ecf3;
+    --muted: #8b94a7;
+    --accent: #ff8a3d;
+    --accent-2: #7aa2ff;
+    --good: #5ce1a8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
+    font-family: ui-sans-serif, -apple-system, "Inter", "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased; }
+  body {
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(122,162,255,.18), transparent 60%),
+      radial-gradient(900px 500px at -10% 10%, rgba(255,138,61,.16), transparent 55%),
+      var(--bg);
+    min-height: 100vh;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 56px 24px 96px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .kicker { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.05; margin: 8px 0 4px; letter-spacing: -.02em; }
+  .date { color: var(--muted); font-size: 14px; }
+  .lede { color: var(--muted); font-size: 16px; max-width: 60ch; margin: 18px 0 36px; }
+  section { margin-top: 40px; }
+  h2 { font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--accent);
+    margin: 0 0 16px; }
+  .grid { display: grid; gap: 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 18px 20px; transition: transform .15s ease, border-color .15s ease; }
+  .card:hover { border-color: #2e364a; transform: translateY(-1px); }
+  .row { display: flex; gap: 14px; align-items: flex-start; }
+  .num { flex: 0 0 28px; height: 28px; border-radius: 8px; display: grid; place-items: center;
+    background: rgba(255,138,61,.12); color: var(--accent); font-weight: 700; font-size: 13px; }
+  .num.alt { background: rgba(122,162,255,.12); color: var(--accent-2); }
+  .body h3 { margin: 0 0 4px; font-size: 16px; letter-spacing: -.005em; }
+  .body p { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.55; }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--good); background: rgba(92,225,168,.08); padding: 2px 8px; border-radius: 999px;
+    margin-left: 8px; vertical-align: middle; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 12.5px; }
+  footer a { color: var(--accent-2); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  ul.sources { margin: 8px 0 0; padding-left: 18px; }
+  ul.sources li { margin: 4px 0; }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div>
+        <div class="kicker">AI Automation Daily</div>
+        <h1>What shipped while you slept.</h1>
+      </div>
+      <div class="date">Fri, 29 May 2026</div>
+    </header>
+
+    <p class="lede">A short, sharp digest of the biggest moves in agents, automation,
+      and Claude Code from the last 24–72 hours.</p>
+
+    <section>
+      <h2>Top 5 Claude Code updates</h2>
+      <div class="grid">
+        <article class="card"><div class="row">
+          <div class="num">1</div>
+          <div class="body">
+            <h3>Dynamic Workflows <span class="tag">research preview</span></h3>
+            <p>Ask Claude to build a workflow and it orchestrates tens to hundreds
+              of background agents on long-running tasks. Available in CLI, Desktop,
+              and the VS Code extension for Max, Team and Enterprise.</p>
+          </div>
+        </div></article>
+
+        <article class="card"><div class="row">
+          <div class="num">2</div>
+          <div class="body">
+            <h3>Agent View</h3>
+            <p>One screen for every session — what's running, what's blocked on
+              you, and what's done. Finally a useful map of parallel work.</p>
+          </div>
+        </div></article>
+
+        <article class="card"><div class="row">
+          <div class="num">3</div>
+          <div class="body">
+            <h3>Claude Opus 4.8 + 1M context</h3>
+            <p>New default flagship: 1M token context, 128k max output. Fast mode
+              is ~2.5× quicker and ~3× cheaper than before.</p>
+          </div>
+        </div></article>
+
+        <article class="card"><div class="row">
+          <div class="num">4</div>
+          <div class="body">
+            <h3>/goal, Rewind summarisation, fast-mode on Opus 4.7</h3>
+            <p>/goal keeps Claude pushing across turns until a completion
+              condition holds. Rewind menu can compress earlier context with
+              "Summarize up to here". Fast mode now Opus 4.7 by default.</p>
+          </div>
+        </div></article>
+
+        <article class="card"><div class="row">
+          <div class="num">5</div>
+          <div class="body">
+            <h3>Plugin marketplace levels up</h3>
+            <p>Discover/Browse now previews commands, agents, skills, hooks and
+              MCP/LSP servers before install. /reload-plugins refreshes
+              everything live. --plugin-dir accepts .zip archives. Faster MCP
+              startup (up to 2s).</p>
+          </div>
+        </div></article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Also worth noting</h2>
+      <div class="grid">
+        <article class="card"><div class="row">
+          <div class="num alt">6</div>
+          <div class="body">
+            <h3>Anthropic Managed Agents: MCP tunnels</h3>
+            <p>Self-hosted sandboxes hit public beta; a research-preview "MCP
+              tunnels" lets agents call internal MCP servers through an
+              outbound-only encrypted gateway (19 May).</p>
+          </div>
+        </div></article>
+
+        <article class="card"><div class="row">
+          <div class="num alt">7</div>
+          <div class="body">
+            <h3>Camunda ProcessOS &amp; Alteryx Agent Studio</h3>
+            <p>Camunda's ProcessOS (closed beta, 20 May) discovers and rewires
+              business processes as agentic workflows. Alteryx shipped Agent
+              Studio + an MCP Server that pushes agents into Slack and Teams.</p>
+          </div>
+        </div></article>
+
+        <article class="card"><div class="row">
+          <div class="num alt">8</div>
+          <div class="body">
+            <h3>Enterprise adoption tips over</h3>
+            <p>McKinsey: 62% of orgs experimenting or scaling AI agents, 23%
+              already scaling in at least one function. Gartner: 40% of
+              enterprise apps will ship task-specific agents by year-end —
+              up from &lt;5% a year ago.</p>
+          </div>
+        </div></article>
+      </div>
+    </section>
+
+    <footer>
+      Generated 29 May 2026 · Sources:
+      <ul class="sources">
+        <li><a href="https://code.claude.com/docs/en/whats-new">Claude Code — What's new</a></li>
+        <li><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md">claude-code CHANGELOG</a></li>
+        <li><a href="https://releasebot.io/updates/anthropic/claude-code">Releasebot — Claude Code</a></li>
+        <li><a href="https://releasebot.io/updates/anthropic">Releasebot — Anthropic</a></li>
+        <li><a href="https://aiagentstore.ai/ai-agent-news/this-week">AI Agent Store — this week</a></li>
+        <li><a href="https://cloud.google.com/resources/content/ai-agent-trends-2026">Google Cloud — AI agent trends 2026</a></li>
+      </ul>
+    </footer>
+  </main>
+</body>
+</html>
