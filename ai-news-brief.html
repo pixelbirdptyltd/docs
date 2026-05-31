@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Automation Brief · 31 May 2026</title>
+<style>
+  :root {
+    --bg: #0b0d10;
+    --panel: #12161b;
+    --line: #1f262e;
+    --ink: #e8ecf1;
+    --mute: #8a94a3;
+    --accent: #ff6a3d;
+    --accent-soft: #ffb199;
+    --good: #6ee7a7;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+  body {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Inter", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 56px 28px 96px; }
+
+  header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 36px;
+  }
+  .brand {
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .date { font-size: 13px; color: var(--mute); font-variant-numeric: tabular-nums; }
+
+  h1 {
+    font-size: clamp(34px, 5.2vw, 52px);
+    line-height: 1.05;
+    letter-spacing: -0.025em;
+    margin: 0 0 14px;
+    font-weight: 700;
+  }
+  .lede { font-size: 17px; color: var(--mute); max-width: 60ch; margin: 0; }
+
+  section { margin-top: 48px; }
+  h2 {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--mute);
+    margin: 0 0 18px;
+    font-weight: 600;
+  }
+
+  ol.list { list-style: none; padding: 0; margin: 0; counter-reset: row; }
+  ol.list li {
+    counter-increment: row;
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  ol.list li:last-child { border-bottom: none; }
+  ol.list li::before {
+    content: counter(row, decimal-leading-zero);
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    font-size: 13px;
+    font-weight: 600;
+    padding-top: 2px;
+  }
+  .item-title {
+    font-weight: 600;
+    font-size: 18px;
+    letter-spacing: -0.01em;
+    margin: 0 0 4px;
+  }
+  .item-body { color: var(--mute); font-size: 15px; margin: 0; }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 18px;
+  }
+  .card .k { color: var(--mute); font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 6px; }
+  .card .v { font-size: 15px; }
+
+  footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    font-size: 12px;
+    color: var(--mute);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  footer a { color: var(--accent-soft); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+
+  .tag {
+    display: inline-block;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--good);
+    border: 1px solid rgba(110, 231, 167, 0.25);
+    border-radius: 999px;
+    padding: 2px 8px;
+    margin-right: 8px;
+    vertical-align: 2px;
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <span class="brand">AI Automation Brief</span>
+      <span class="date">Sun · 31 May 2026</span>
+    </header>
+
+    <h1>Claude Code goes orchestral. The rest of AI follows.</h1>
+    <p class="lede">A short, sharp daily read on where AI automation actually moved overnight — the five biggest Claude Code shifts and the wider signals worth your attention.</p>
+
+    <section>
+      <h2>Top 5 · Claude Code</h2>
+      <ol class="list">
+        <li>
+          <div>
+            <p class="item-title"><span class="tag">New</span>Opus 4.8 + Fast Mode at a fraction of the cost</p>
+            <p class="item-body">High-effort defaults baked in, plus Fast Mode now runs at 2× standard rate for 2.5× the speed — the price-per-token story has shifted under the table.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <p class="item-title">Multi-agent orchestration goes mainstream</p>
+            <p class="item-body">A lead agent decomposes work and delegates to specialised sub-agents in parallel — each with its own model, prompt, tools and context window — over a shared filesystem.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <p class="item-title">Agent View &amp; background sessions</p>
+            <p class="item-body">Manage many sessions from one CLI surface: send agents to the background, peek at status, jump back when they need you. <code>claude --bg</code> and <code>/resume</code> tie it together.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <p class="item-title">Dreaming — agents that improve between runs</p>
+            <p class="item-body">A scheduled process reviews past sessions, surfaces recurring mistakes and team patterns, and curates them into memory. Agents get measurably better without you re-prompting them.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <p class="item-title">Auto Mode + sandboxed managed agents</p>
+            <p class="item-body">Permission decisions now run through a classifier that screens for destructive actions and prompt injection. Managed Agents execute inside your sandbox and reach only your private MCP servers.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Also worth noting</h2>
+      <ol class="list" style="counter-reset: row 5;">
+        <li>
+          <div>
+            <p class="item-title">Suleyman: 18 months until "all white-collar work" is automatable</p>
+            <p class="item-body">Microsoft's AI chief put a number on it. Treat as directional, not a forecast — but it's the framing every enterprise board will quote this quarter.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <p class="item-title">AI-driven retail traffic up 393% YoY; 42% higher conversion</p>
+            <p class="item-body">Shoppers arriving via AI search convert dramatically better than email or classical search. Quietly the biggest shift in e-commerce attribution in a decade.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <p class="item-title">Agent reliability still cracks past ~20 hops</p>
+            <p class="item-body">New benchmarks show most frontier models lose or corrupt document content across extended task chains. Python coding is the only domain consistently above Microsoft's readiness bar.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Signal board</h2>
+      <div class="grid">
+        <div class="card"><div class="k">Rate limits</div><div class="v">Doubled across Claude Code tiers</div></div>
+        <div class="card"><div class="k">Plugins</div><div class="v">Auto-loaded from <code>.claude/skills</code></div></div>
+        <div class="card"><div class="k">Sandboxing</div><div class="v">Linux PID namespace isolation</div></div>
+        <div class="card"><div class="k">Tooling</div><div class="v">Monitor tool · Perforce mode</div></div>
+      </div>
+    </section>
+
+    <footer>
+      <span>Compiled 31 May 2026 · sources: Anthropic, InfoQ, MIT Tech Review, Fortune, MarTech</span>
+      <span><a href="#top">Back to top ↑</a></span>
+    </footer>
+  </main>
+</body>
+</html>
