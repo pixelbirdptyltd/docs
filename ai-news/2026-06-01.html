@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Automation Daily — 1 Jun 2026</title>
+<style>
+  :root {
+    --bg: #0b0d10;
+    --panel: #14171c;
+    --panel-2: #1a1e25;
+    --ink: #e8ecf1;
+    --ink-dim: #98a2b3;
+    --accent: #07c983;
+    --accent-2: #16a34a;
+    --border: #232830;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 56px 24px 80px; }
+  header { margin-bottom: 40px; }
+  .eyebrow { color: var(--accent); font-size: 13px; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; }
+  h1 { font-size: clamp(34px, 5vw, 48px); line-height: 1.05; margin: 10px 0 12px; letter-spacing: -0.02em; }
+  .date { color: var(--ink-dim); font-size: 14px; }
+  h2 { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-dim); margin: 40px 0 16px; font-weight: 600; }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px; margin: 12px 0; transition: border-color .15s, transform .15s; }
+  .card:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .card .num { color: var(--accent); font-weight: 700; font-size: 13px; letter-spacing: .08em; }
+  .card h3 { margin: 4px 0 8px; font-size: 18px; line-height: 1.3; letter-spacing: -0.01em; }
+  .card p { margin: 0; color: var(--ink-dim); font-size: 15px; }
+  .tag { display: inline-block; padding: 2px 8px; border-radius: 999px; background: rgba(7, 201, 131, 0.12); color: var(--accent); font-size: 11px; font-weight: 600; letter-spacing: .04em; margin-left: 8px; vertical-align: 1px; }
+  .tag.alt { background: rgba(152, 162, 179, 0.12); color: var(--ink-dim); }
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--ink-dim); font-size: 13px; }
+  footer a { color: var(--accent); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .hero-bar { height: 4px; width: 64px; background: linear-gradient(90deg, var(--accent), var(--accent-2)); border-radius: 2px; margin-bottom: 24px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="hero-bar"></div>
+    <div class="eyebrow">AI Automation Daily</div>
+    <h1>What moved in AI automation today.</h1>
+    <div class="date">Monday, 1 June 2026</div>
+  </header>
+
+  <h2>Claude Code — top 5</h2>
+
+  <div class="card">
+    <div class="num">01</div><span class="tag">Models</span>
+    <h3>Opus 4.8 is the new default</h3>
+    <p>Opus 4.8 ships as the default on Max, Team Premium, Enterprise PAYG and the Anthropic API — defaults to high effort, with <code>/effort xhigh</code> for harder jobs. Fast mode also moves to 4.8 at $10 / $50 per M tokens.</p>
+  </div>
+
+  <div class="card">
+    <div class="num">02</div><span class="tag">Workflows</span>
+    <h3>Dynamic workflows + <code>ultracode</code></h3>
+    <p>Orchestrate many sub-agents from a single script. Available in research preview across CLI, Desktop and the VS Code extension; trigger by asking Claude to "create a workflow" or by flipping on <code>ultracode</code> in the effort menu.</p>
+  </div>
+
+  <div class="card">
+    <div class="num">03</div><span class="tag">Safety</span>
+    <h3>Auto mode rolls wider</h3>
+    <p>Auto mode landed on Pro and now runs on Bedrock, Vertex and Foundry for Opus 4.7/4.8. Permission prompts are replaced with background safety checks — routine actions slip through, destructive ones get surfaced and blocked.</p>
+  </div>
+
+  <div class="card">
+    <div class="num">04</div><span class="tag">Plugins</span>
+    <h3>Auto-loaded skills + security-guidance plugin</h3>
+    <p>Anything under <code>.claude/skills</code> now loads automatically — no marketplace round-trip. <code>claude plugin init &lt;name&gt;</code> scaffolds new ones, and the new security-guidance plugin reviews Claude's edits for vulnerabilities in real time.</p>
+  </div>
+
+  <div class="card">
+    <div class="num">05</div><span class="tag">Scale</span>
+    <h3>Background sessions in <code>/resume</code> + 2× rate limits</h3>
+    <p>Sessions started via <code>claude --bg</code> now show up in <code>/resume</code> tagged <code>bg</code>. Claude Code rate limits doubled and Opus API limits raised so larger pipelines stay reliable.</p>
+  </div>
+
+  <h2>Also worth noting</h2>
+
+  <div class="card">
+    <div class="num">06</div><span class="tag alt">Enterprise</span>
+    <h3>Gartner: 40% of enterprise apps to ship task-specific agents this year</h3>
+    <p>Up from &lt;5% in 2025. Multi-agent market projected to compound at 48.5% through 2030 as specialised agents start coordinating across Slack, Teams and ERPs.</p>
+  </div>
+
+  <div class="card">
+    <div class="num">07</div><span class="tag alt">Labour</span>
+    <h3>Meta cuts 8,000, reassigns 7,000 to AI</h3>
+    <p>~10% of headcount gone, with 100k+ tech-sector cuts already booked in 2026. Microsoft's Mustafa Suleyman publicly tipped 18 months until "all white-collar work" is automatable.</p>
+  </div>
+
+  <div class="card">
+    <div class="num">08</div><span class="tag alt">Physical AI</span>
+    <h3>Atlas goes live on the Hyundai line</h3>
+    <p>Boston Dynamics' humanoid started its first real field test at the Savannah plant — first credible humanoid-in-production signal of the year, with Automate 2026 (Chicago, 22–25 Jun) lining up the rest of the sector.</p>
+  </div>
+
+  <footer>
+    Sources: Claude Code changelog &amp; docs · TechCrunch · Fortune · Manufacturing Dive · Gartner · llm-stats.com · Releasebot. Generated 1 Jun 2026.
+  </footer>
+</div>
+</body>
+</html>
