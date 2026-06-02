@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Automation Daily — 2 Jun 2026</title>
+<style>
+  :root {
+    --bg: #0b0d12;
+    --panel: #11141b;
+    --panel-2: #161a23;
+    --line: #232838;
+    --ink: #e7ecf3;
+    --mute: #8a93a6;
+    --accent: #ff6a3d;
+    --accent-2: #ffd166;
+    --good: #5ad6a1;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+  body {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Inter, Roboto, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 56px 24px 80px; }
+  header { margin-bottom: 40px; }
+  .eyebrow {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--mute);
+    padding: 6px 10px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+  }
+  h1 {
+    margin: 18px 0 8px;
+    font-size: clamp(36px, 5vw, 56px);
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+    font-weight: 800;
+    background: linear-gradient(120deg, #fff 0%, var(--accent-2) 60%, var(--accent) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .sub { color: var(--mute); font-size: 16px; }
+  .meta { margin-top: 14px; font-size: 13px; color: var(--mute); }
+  .meta b { color: var(--ink); font-weight: 600; }
+
+  section { margin-top: 36px; }
+  .section-title {
+    display: flex; align-items: baseline; gap: 12px;
+    font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--mute); margin: 0 0 16px;
+  }
+  .section-title .bar { flex: 1; height: 1px; background: var(--line); }
+
+  .card {
+    background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 20px;
+    margin-bottom: 12px;
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    gap: 16px;
+    transition: transform .15s ease, border-color .15s ease;
+  }
+  .card:hover { transform: translateY(-1px); border-color: #2e3447; }
+  .num {
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 20px;
+    color: var(--accent);
+    padding-top: 1px;
+  }
+  .card h3 {
+    margin: 0 0 4px;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  .card p { margin: 0; color: #c4cad8; font-size: 14.5px; }
+  .tag {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--good);
+    margin-left: 8px;
+    vertical-align: middle;
+  }
+  .tag.alt { color: var(--accent-2); }
+
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    font-size: 12.5px;
+    color: var(--mute);
+  }
+  footer a { color: var(--mute); text-decoration: none; border-bottom: 1px dashed #2e3447; }
+  footer a:hover { color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="eyebrow">AI Automation Daily</span>
+    <h1>What moved today.</h1>
+    <div class="sub">A short, sharp brief on Claude Code &amp; agentic AI.</div>
+    <div class="meta"><b>Tue, 2 Jun 2026</b> &middot; 8 items &middot; ~2 min read</div>
+  </header>
+
+  <section>
+    <div class="section-title"><span>Top 5 — Claude Code</span><span class="bar"></span></div>
+
+    <div class="card">
+      <div class="num">01</div>
+      <div>
+        <h3>Opus 4.8 is the new default <span class="tag">Shipped</span></h3>
+        <p>Now default on Max, Team Premium, Enterprise PAYG and the API. High effort by default; <code>/effort xhigh</code> for the gnarly stuff.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="num">02</div>
+      <div>
+        <h3>Dynamic Workflows + <code>ultracode</code> <span class="tag alt">New</span></h3>
+        <p>Claude can now plan a workflow and fan out tens-to-hundreds of background agents for very large tasks. <code>ultracode</code> lets it decide when to do this on its own.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="num">03</div>
+      <div>
+        <h3>Security-guidance plugin <span class="tag">Shipped</span></h3>
+        <p>Live vulnerability review on every edit, a model pass at end-of-turn, and a deeper agentic review on commit/push — and it fixes issues in the same session.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="num">04</div>
+      <div>
+        <h3>Fast mode: 2.5× speed, ~3× cheaper</h3>
+        <p>Opus 4.8 fast mode lands at $10 / $50 per MTok — twice the standard rate, but roughly triple the throughput of the old fast mode.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="num">05</div>
+      <div>
+        <h3>Skills auto-load + safer writes (v2.1.160)</h3>
+        <p>Drop a skill into <code>.claude/skills</code> and it just works — no marketplace. New <code>/reload-skills</code>. Plus a prompt before touching shell startup files and <code>~/.config/git/</code>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title"><span>Also worth noting</span><span class="bar"></span></div>
+
+    <div class="card">
+      <div class="num">06</div>
+      <div>
+        <h3>GitHub Copilot → usage-based billing</h3>
+        <p>From 1 Jun, all plans bill on GitHub AI Credits. Code review now consumes Actions minutes; user-level budgets and a Copilot Max tier arrive. Heavy agent users: re-check your CI spend.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="num">07</div>
+      <div>
+        <h3>The agent market just got real</h3>
+        <p>AI agent market projected past $10B in 2026. Gartner: 40% of enterprise apps embed task-specific agents by year-end. McKinsey: 62% of orgs already piloting or scaling.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="num">08</div>
+      <div>
+        <h3>AgentEnsemble's failure-mode playbook</h3>
+        <p>New operational guide (31 May) for multi-step agents: exception hierarchy, partial-result preservation, explicit exit reasons, and how to tell a transient blip from a config bug.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Sources: Anthropic / Claude Code changelog &middot; GitHub Changelog &middot; aiagentstore.ai &middot; aiagentsdirectory.com.
+    Generated 2 Jun 2026.
+  </footer>
+</div>
+</body>
+</html>
