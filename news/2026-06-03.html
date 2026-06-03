@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AI Automations — Daily Brief · 3 Jun 2026</title>
+<meta name="description" content="Daily, short-sharp scan of AI automation news and the biggest Claude Code updates." />
+<style>
+  :root {
+    --bg: #0b0c10;
+    --panel: #111319;
+    --panel-2: #161a22;
+    --ink: #e9eaee;
+    --muted: #9aa0ad;
+    --line: #1f2330;
+    --accent: #ff7a59;
+    --accent-2: #7c5cff;
+    --good: #4ade80;
+    --code: #ffd49a;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f7f7f5;
+      --panel: #ffffff;
+      --panel-2: #fafafa;
+      --ink: #14161c;
+      --muted: #5a6072;
+      --line: #ececef;
+      --accent: #d6512b;
+      --accent-2: #5b3df0;
+      --good: #16a34a;
+      --code: #8a4b00;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: radial-gradient(1200px 600px at 80% -10%, rgba(124,92,255,.18), transparent 60%),
+                radial-gradient(900px 500px at -10% 10%, rgba(255,122,89,.14), transparent 60%),
+                var(--bg);
+    color: var(--ink);
+    font: 16px/1.55 ui-sans-serif, -apple-system, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+  .brand { display: flex; align-items: center; gap: 10px; letter-spacing: .02em; }
+  .dot { width: 10px; height: 10px; border-radius: 50%;
+         background: linear-gradient(135deg, var(--accent), var(--accent-2));
+         box-shadow: 0 0 24px rgba(255,122,89,.55); }
+  .brand-name { font-weight: 700; font-size: 14px; text-transform: uppercase; }
+  .date { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+  h1 {
+    margin: 28px 0 8px;
+    font-size: clamp(34px, 5vw, 48px);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    font-weight: 800;
+  }
+  h1 .grad {
+    background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .lede { color: var(--muted); font-size: 17px; max-width: 60ch; margin: 0 0 36px; }
+  .section { margin: 40px 0 0; }
+  .section-head {
+    display: flex; align-items: center; gap: 10px;
+    font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
+    margin-bottom: 14px;
+  }
+  .section-head::before {
+    content: ""; width: 22px; height: 1px; background: var(--line);
+  }
+  ol.list { list-style: none; padding: 0; margin: 0; counter-reset: n; }
+  ol.list > li {
+    counter-increment: n;
+    position: relative;
+    padding: 18px 18px 18px 60px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    margin-bottom: 10px;
+    transition: transform .15s ease, border-color .15s ease;
+  }
+  ol.list > li:hover { border-color: rgba(124,92,255,.35); transform: translateY(-1px); }
+  ol.list > li::before {
+    content: counter(n, decimal-leading-zero);
+    position: absolute; left: 18px; top: 18px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700; font-size: 13px;
+    color: var(--accent);
+    background: var(--panel-2);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 4px 8px;
+  }
+  .title { font-weight: 600; font-size: 16px; margin: 0 0 4px; }
+  .desc { color: var(--muted); font-size: 14.5px; margin: 0; }
+  code { color: var(--code); background: var(--panel-2); padding: 1px 6px; border-radius: 6px; font-size: 13px; }
+  .pill {
+    display: inline-block; font-size: 11px; letter-spacing: .06em; text-transform: uppercase;
+    padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line);
+    color: var(--muted); margin-left: 8px; vertical-align: 2px;
+  }
+  .pill.hot { color: var(--accent); border-color: rgba(255,122,89,.35); }
+  footer { margin-top: 56px; color: var(--muted); font-size: 12px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  footer a { color: var(--muted); text-decoration: none; border-bottom: 1px dotted var(--line); }
+  footer a:hover { color: var(--ink); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><span class="dot"></span><span class="brand-name">AI Automations · Daily</span></div>
+      <div class="date">Wed, 3 Jun 2026</div>
+    </header>
+
+    <h1>What moved in <span class="grad">AI automation</span> today.</h1>
+    <p class="lede">Eight things worth your time — the five biggest Claude Code updates, plus the rest of the agentic landscape in one scroll.</p>
+
+    <section class="section">
+      <div class="section-head">Top 5 — Claude Code</div>
+      <ol class="list">
+        <li>
+          <p class="title">Opus 4.8 is now the default <span class="pill hot">Headline</span></p>
+          <p class="desc">Default model for Max, Team Premium, Enterprise PAYG and the API — set to <em>high</em> effort out of the box, with an extra intensity tier for hard tasks.</p>
+        </li>
+        <li>
+          <p class="title">Dynamic Workflows ship</p>
+          <p class="desc">Orchestrate fleets of sub-agents from a single script — the practical foundation for agent-of-agents pipelines inside one repo.</p>
+        </li>
+        <li>
+          <p class="title">Agent View — one screen, every session</p>
+          <p class="desc">Unified surface showing running processes, pending approvals and completed tasks. Finally a sane way to babysit parallel agents.</p>
+        </li>
+        <li>
+          <p class="title"><code>claude ultrareview</code> goes public preview</p>
+          <p class="desc">A fleet of cloud bug-hunting agents you can wire into CI or run as <code>/ultrareview</code> on the current diff.</p>
+        </li>
+        <li>
+          <p class="title">Safer-by-default edits & smarter Auto mode</p>
+          <p class="desc">Confirmation prompts before writing to shell startup files and <code>~/.config/git/</code>; Auto-mode classifier is now better at catching bulk repo exfiltration.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section">
+      <div class="section-head">Also worth noting</div>
+      <ol class="list" style="counter-reset: n 5;">
+        <li>
+          <p class="title">GitHub Copilot moves to AI Credits</p>
+          <p class="desc">From 1 Jun, all plans bill on usage-based credits with user-level budgets and a new <em>Copilot Max</em> tier — agent runs cost tokens + minutes, not seats.</p>
+        </li>
+        <li>
+          <p class="title">Itential FlowAI hits GA at Cisco Live</p>
+          <p class="desc">Governed infrastructure agents with audit trails and human-in-the-loop checkpoints — agentic network ops getting the enterprise scaffolding it needed. GA 1 Jul.</p>
+        </li>
+        <li>
+          <p class="title">Suleyman: 18 months to white-collar automation</p>
+          <p class="desc">Microsoft's AI chief puts a number on the timeline. Hyperbolic or not, it lines up with Microsoft's new in-house model push to cut OpenAI dependency.</p>
+        </li>
+      </ol>
+    </section>
+
+    <footer>
+      <span>Compiled 3 Jun 2026 · short-sharp edition</span>
+      <span><a href="https://code.claude.com/docs/en/whats-new">Claude Code · what's new</a></span>
+    </footer>
+  </div>
+</body>
+</html>
