@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AI Automation Brief · 8 Jun 2026</title>
+<style>
+  :root{
+    --bg:#0b0d12; --panel:#11151c; --line:#1f2530;
+    --ink:#e8ecf2; --mute:#8a93a3; --accent:#ff7a45; --accent2:#8ab4ff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font:16px/1.55 ui-sans-serif,-apple-system,"Inter",Segoe UI,Roboto,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 24px 80px}
+  header{display:flex;align-items:baseline;justify-content:space-between;
+    border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:36px}
+  .brand{font-weight:700;letter-spacing:-.01em;font-size:14px;color:var(--mute);
+    text-transform:uppercase}
+  .brand span{color:var(--accent)}
+  time{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+  h1{font-size:38px;line-height:1.1;letter-spacing:-.02em;margin:0 0 8px;font-weight:700}
+  .lede{color:var(--mute);font-size:17px;margin:0 0 40px;max-width:62ch}
+  section + section{margin-top:44px}
+  h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);
+    margin:0 0 18px;font-weight:700}
+  ol{counter-reset:n;list-style:none;padding:0;margin:0}
+  li{counter-increment:n;position:relative;padding:18px 0 18px 56px;
+    border-top:1px solid var(--line)}
+  li:last-child{border-bottom:1px solid var(--line)}
+  li::before{content:counter(n,decimal-leading-zero);position:absolute;left:0;top:18px;
+    font-variant-numeric:tabular-nums;font-weight:700;color:var(--accent2);
+    font-size:13px;letter-spacing:.04em}
+  .t{font-weight:600;font-size:17px;margin:0 0 4px;letter-spacing:-.005em}
+  .d{color:var(--mute);font-size:14.5px;margin:0}
+  .tag{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--accent);border:1px solid var(--line);background:var(--panel);
+    padding:2px 8px;border-radius:999px;margin-left:8px;vertical-align:1px}
+  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);
+    font-size:12.5px;color:var(--mute);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer a{color:var(--accent2);text-decoration:none}
+  footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">AI Automation <span>Brief</span></div>
+    <time datetime="2026-06-08">Mon · 8 Jun 2026</time>
+  </header>
+
+  <h1>The week agents stopped chatting and started shipping.</h1>
+  <p class="lede">Claude Code goes parallel, Opus 4.8 lands, and rate ceilings double — meanwhile Copilot rewires its pricing and infra agents go GA.</p>
+
+  <section>
+    <h2>Top 5 · Claude Code</h2>
+    <ol>
+      <li>
+        <p class="t">Opus 4.8 is the new default<span class="tag">model</span></p>
+        <p class="d">88.6% on SWE-bench Verified, parallel-subagent workflows, and a 2.5× Fast mode. Migration guidance shipped with the /claude-api skill.</p>
+      </li>
+      <li>
+        <p class="t">Dynamic Workflows research preview<span class="tag">agents</span></p>
+        <p class="d">End-to-end parallel task handling across codebases, migrations and complex engineering — with built-in verification and progress saved across CLI, Desktop, VS Code, API and major clouds.</p>
+      </li>
+      <li>
+        <p class="t">Fallback models (up to three)<span class="tag">v2.1.166</span></p>
+        <p class="d">New <code>fallbackModel</code> setting tries models in order when the primary is overloaded; <code>--fallback-model</code> now applies to interactive sessions too.</p>
+      </li>
+      <li>
+        <p class="t">Rate limits doubled<span class="tag">scale</span></p>
+        <p class="d">Claude Code limits 2×; Opus API limits raised for startups and enterprises. Live now, no opt-in.</p>
+      </li>
+      <li>
+        <p class="t">/ultrareview ships<span class="tag">review</span></p>
+        <p class="d">Comprehensive cloud code review using parallel multi-agent analysis — pointed at the diff, not the file.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Also worth noting</h2>
+    <ol>
+      <li>
+        <p class="t">GitHub Copilot moves to AI Credits<span class="tag">pricing</span></p>
+        <p class="d">From 1 Jun, all plans bill usage-based; Copilot Code Review consumes Actions minutes. New: user-level budgets and a "Copilot Max" tier.</p>
+      </li>
+      <li>
+        <p class="t">Agents jump 12% → 66% on OSWorld<span class="tag">benchmark</span></p>
+        <p class="d">Computer-use task success crosses the usefulness line — the gap between demo and deploy is finally closing.</p>
+      </li>
+      <li>
+        <p class="t">Itential FlowAI hits GA<span class="tag">infra</span></p>
+        <p class="d">Announced at Cisco Live US — role-based, governed infrastructure agents for network and platform teams.</p>
+      </li>
+    </ol>
+  </section>
+
+  <footer>
+    <span>Compiled 8 Jun 2026 · short &amp; sharp</span>
+    <span>
+      <a href="https://code.claude.com/docs/en/changelog">Claude Code changelog</a> ·
+      <a href="https://code.claude.com/docs/en/whats-new">What's new</a>
+    </span>
+  </footer>
+</div>
+</body>
+</html>
