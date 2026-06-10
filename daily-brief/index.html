@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Automation Daily Brief — 10 Jun 2026</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%A1%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #0a0a0f;
+      --panel: #12121a;
+      --panel-2: #1a1a26;
+      --line: #26263a;
+      --ink: #f4f4f8;
+      --mute: #9a9ab0;
+      --accent: #d97757;
+      --accent-2: #7c5cff;
+      --good: #4ade80;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+    body {
+      font-family: ui-sans-serif, -apple-system, "Inter", "Segoe UI", system-ui, sans-serif;
+      font-feature-settings: "ss01", "cv11";
+      line-height: 1.55;
+      background:
+        radial-gradient(1200px 600px at 85% -10%, rgba(217,119,87,0.15), transparent 60%),
+        radial-gradient(900px 500px at -10% 10%, rgba(124,92,255,0.12), transparent 60%),
+        var(--bg);
+      min-height: 100vh;
+    }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 56px 24px 96px; }
+
+    header { margin-bottom: 40px; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--mute);
+    }
+    .dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--good); box-shadow: 0 0 12px rgba(74,222,128,0.6);
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse { 50% { opacity: 0.5; } }
+
+    h1 {
+      font-size: clamp(36px, 6vw, 56px);
+      line-height: 1.05;
+      letter-spacing: -0.025em;
+      margin: 14px 0 10px;
+      font-weight: 700;
+    }
+    h1 .grad {
+      background: linear-gradient(95deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .sub { color: var(--mute); font-size: 17px; max-width: 60ch; }
+
+    .meta {
+      display: flex; gap: 16px; flex-wrap: wrap;
+      margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line);
+      font-size: 13px; color: var(--mute);
+    }
+    .meta b { color: var(--ink); font-weight: 600; }
+
+    .section-label {
+      display: flex; align-items: center; gap: 12px;
+      margin: 44px 0 18px;
+      font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--mute);
+    }
+    .section-label::after {
+      content: ""; flex: 1; height: 1px; background: var(--line);
+    }
+
+    .cards { display: grid; gap: 12px; }
+    .card {
+      display: grid; grid-template-columns: 44px 1fr; gap: 18px;
+      padding: 20px 22px;
+      background: linear-gradient(180deg, var(--panel), var(--panel-2));
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      transition: transform .15s ease, border-color .15s ease;
+    }
+    .card:hover { transform: translateY(-1px); border-color: #38384f; }
+    .num {
+      font-variant-numeric: tabular-nums;
+      font-weight: 700; font-size: 22px;
+      color: var(--accent);
+      line-height: 1.1;
+    }
+    .card.alt .num { color: var(--accent-2); }
+    .card h3 {
+      margin: 0 0 6px; font-size: 17px; font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    .card p { margin: 0; color: var(--mute); font-size: 14.5px; }
+    .tag {
+      display: inline-block; margin-right: 6px;
+      font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase;
+      color: var(--accent); padding: 2px 8px; border-radius: 999px;
+      border: 1px solid rgba(217,119,87,0.35);
+      background: rgba(217,119,87,0.08);
+    }
+    .card.alt .tag {
+      color: var(--accent-2);
+      border-color: rgba(124,92,255,0.35);
+      background: rgba(124,92,255,0.08);
+    }
+
+    footer {
+      margin-top: 56px; padding-top: 22px;
+      border-top: 1px solid var(--line);
+      color: var(--mute); font-size: 13px;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    }
+    footer a { color: var(--ink); text-decoration: none; border-bottom: 1px dotted var(--line); }
+    footer a:hover { border-color: var(--accent); }
+
+    @media (max-width: 540px) {
+      .card { grid-template-columns: 32px 1fr; padding: 18px; }
+      .num { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="eyebrow"><span class="dot"></span> Daily Brief · AI &amp; Automation</div>
+      <h1>What moved in <span class="grad">AI automation</span> today.</h1>
+      <p class="sub">Eight things worth knowing. Five on Claude Code, three on where automation is heading.</p>
+      <div class="meta">
+        <span><b>Date</b> · Wed, 10 Jun 2026</span>
+        <span><b>Read</b> · ~2 min</span>
+        <span><b>Sources</b> · 6</span>
+      </div>
+    </header>
+
+    <div class="section-label">Claude Code · Top 5</div>
+    <section class="cards">
+      <article class="card">
+        <div class="num">01</div>
+        <div>
+          <h3><span class="tag">Model</span>Opus 4.8 is now the Claude Code default</h3>
+          <p>Rolled out to Max, Team Premium, Enterprise PAYG and API. High effort by default; <code>/effort xhigh</code> unlocks even more for the gnarliest tasks. Fast mode now runs on 4.8 too.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="num">02</div>
+        <div>
+          <h3><span class="tag">Agents</span>Dynamic workflows + Agent view</h3>
+          <p>Orchestrate many sub-agents from a single script. The new agent view lets you start runs, send them to the background, peek at status, and jump in only when input is needed.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="num">03</div>
+        <div>
+          <h3><span class="tag">Review</span><code>/ultrareview</code> — parallel cloud code review</h3>
+          <p>Comprehensive review runs in the cloud across multiple agents in parallel. Pull up findings before the diff hits review.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="num">04</div>
+        <div>
+          <h3><span class="tag">DX</span>Safe mode, <code>/cd</code>, <code>/recap</code></h3>
+          <p><code>--safe-mode</code> launches with all customisations off for clean troubleshooting. <code>/cd</code> moves a session without busting the prompt cache. <code>/recap</code> brings you back into a session in seconds.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="num">05</div>
+        <div>
+          <h3><span class="tag">Limits</span>Rate limits doubled, fallback models added</h3>
+          <p>Claude Code rate limits are now 2×, API limits on Opus raised, and a fallback-model retry catches unexpected non-retryable errors. Enterprise TLS proxies work out-of-the-box via OS CA store.</p>
+        </div>
+      </article>
+    </section>
+
+    <div class="section-label">Also Worth Noting</div>
+    <section class="cards">
+      <article class="card alt">
+        <div class="num">06</div>
+        <div>
+          <h3><span class="tag">Industry</span>Agentic automation is going goal-based</h3>
+          <p>The 2026 thesis: agents that research, draft, route, monitor and prepare work across sales, support and ops — not just task-level copilots. Orchestration is the new control layer.</p>
+        </div>
+      </article>
+
+      <article class="card alt">
+        <div class="num">07</div>
+        <div>
+          <h3><span class="tag">Market</span>The enterprise agent platform war</h3>
+          <p>RPA vendors, Copilot ecosystems and orchestrators are colliding. IDC pegs agent-platform spend at <b>US$143B by 2027</b>, cannibalising legacy RPA and BPM software.</p>
+        </div>
+      </article>
+
+      <article class="card alt">
+        <div class="num">08</div>
+        <div>
+          <h3><span class="tag">Launch</span>Alibaba ships Accio Work</h3>
+          <p>A no-code agentic platform for SMEs: specialised agents for compliance, sourcing, supplier negotiations and logistics — live across 100+ markets.</p>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <span>Built fresh · 10 Jun 2026</span>
+      <span>Sources:
+        <a href="https://code.claude.com/docs/en/whats-new">Claude Code docs</a> ·
+        <a href="https://releasebot.io/updates/anthropic/claude-code">Releasebot</a> ·
+        <a href="https://claudefa.st/blog/guide/changelog">Changelog</a> ·
+        <a href="https://www.infoq.com/news/2026/05/code-with-claude/">InfoQ</a> ·
+        <a href="https://blog.mean.ceo/ai-automation-trends-june-2026/">Mean.ceo</a> ·
+        <a href="https://windowsnews.ai/article/2026-enterprise-ai-automation-the-agent-platform-war-behind-rpa-copilots-governance.424066">Windows News</a>
+      </span>
+    </footer>
+  </main>
+</body>
+</html>
