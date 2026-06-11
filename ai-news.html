@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AI Automations Daily — 11 Jun 2026</title>
+<style>
+  :root{
+    --bg:#0b0d12; --panel:#11141c; --line:#1f2430;
+    --ink:#e7ecf3; --mute:#8a93a6; --accent:#7c8cff; --accent2:#21d4a1;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font:16px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Inter,Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:880px;margin:0 auto;padding:48px 24px 80px}
+  header{display:flex;align-items:baseline;justify-content:space-between;gap:16px;
+    padding-bottom:28px;border-bottom:1px solid var(--line);margin-bottom:32px}
+  .brand{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+  h1{font-size:clamp(28px,4vw,42px);margin:8px 0 4px;letter-spacing:-.02em;
+    background:linear-gradient(90deg,#fff 0%,#9fb0ff 60%,#21d4a1 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .date{color:var(--mute);font-variant-numeric:tabular-nums}
+  .pill{display:inline-block;font-size:12px;color:var(--accent2);
+    border:1px solid #1c3a31;background:#0e1a16;border-radius:999px;padding:3px 10px;margin-right:6px}
+  section{margin:28px 0}
+  h2{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);
+    margin:0 0 14px;font-weight:600}
+  ol.cards{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+  ol.cards li{background:var(--panel);border:1px solid var(--line);border-radius:14px;
+    padding:16px 18px;display:grid;grid-template-columns:34px 1fr;gap:14px;align-items:start}
+  .num{font-variant-numeric:tabular-nums;font-weight:700;color:var(--accent);font-size:18px;
+    line-height:1.4}
+  .t{font-weight:650;letter-spacing:-.01em}
+  .d{color:var(--mute);margin-top:4px;font-size:14.5px}
+  footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);
+    color:var(--mute);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .src a{color:var(--mute)}
+  .src a:hover{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <div class="brand">AI Automations · Daily Brief</div>
+      <h1>What shipped in AI, in 8 points.</h1>
+    </div>
+    <div class="date">Thu · 11 Jun 2026</div>
+  </header>
+
+  <section>
+    <h2><span class="pill">Top 5</span>Claude Code updates</h2>
+    <ol class="cards">
+      <li>
+        <div class="num">01</div>
+        <div>
+          <div class="t">Claude Fable 5 lands in Claude Code (v2.1.170).</div>
+          <div class="d">Mythos-class model — Anthropic says capabilities exceed anything they've made generally available. Latest patch is v2.1.173, shipped today.</div>
+        </div>
+      </li>
+      <li>
+        <div class="num">02</div>
+        <div>
+          <div class="t">Nested sub-agents, up to 5 levels deep.</div>
+          <div class="d">Sub-agents can now spawn their own sub-agents, unlocking real fan-out for audits, migrations and research.</div>
+        </div>
+      </li>
+      <li>
+        <div class="num">03</div>
+        <div>
+          <div class="t">Dynamic workflows orchestrate dozens-to-hundreds of subagents.</div>
+          <div class="d">Claude writes a script that coordinates the run — designed for jobs too big for a single conversation (codebase-wide audits, large migrations, cross-checked research).</div>
+        </div>
+      </li>
+      <li>
+        <div class="num">04</div>
+        <div>
+          <div class="t">"Dreaming" in Claude Managed Agents.</div>
+          <div class="d">Agents write notes-to-self about specific tasks; later agents pick them up to ramp faster and avoid repeating earlier mistakes.</div>
+        </div>
+      </li>
+      <li>
+        <div class="num">05</div>
+        <div>
+          <div class="t">Code Review + security-guidance plugin.</div>
+          <div class="d">A built-in Code Review feature (used by every team at Anthropic) plus a plugin that vets Claude's own changes for vulnerabilities as it works. Opus 4.8 is the new default; nested agents, plugin search, Chrome/VSCode workflow polish all round out the release.</div>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section>
+    <h2><span class="pill" style="color:#9fb0ff;border-color:#23305c;background:#0f1428">Also worth noting</span>Across AI automation</h2>
+    <ol class="cards" start="6">
+      <li>
+        <div class="num">06</div>
+        <div>
+          <div class="t">Alibaba launches Accio Work.</div>
+          <div class="d">No-code agentic platform for SMEs — specialised agents for compliance, sourcing, supplier negotiation and logistics across 100+ markets.</div>
+        </div>
+      </li>
+      <li>
+        <div class="num">07</div>
+        <div>
+          <div class="t">Enterprise agent platform war heats up.</div>
+          <div class="d">Microsoft is embedding governance into the OS via Windows Copilot Runtime; RPA vendors and orchestrators are countering with policy engines. IDC tips agent-platform spend to hit <strong>$143B by 2027</strong>, eating into legacy RPA/BPM.</div>
+        </div>
+      </li>
+      <li>
+        <div class="num">08</div>
+        <div>
+          <div class="t">Meta restructures around AI: ~8,000 layoffs.</div>
+          <div class="d">~10% of headcount cut, with a further ~7,000 reassigned into AI-focused teams — a signal of how aggressively incumbents are repricing labour around agents.</div>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <footer>
+    <div>Generated 11 Jun 2026 · short, sharp, daily.</div>
+    <div class="src">
+      Sources:
+      <a href="https://code.claude.com/docs/en/changelog">Claude Code changelog</a> ·
+      <a href="https://releasebot.io/updates/anthropic/claude-code">Releasebot</a> ·
+      <a href="https://www.mindstudio.ai/blog/code-with-claude-2026-new-agent-features">MindStudio</a> ·
+      <a href="https://www.infoq.com/news/2026/05/code-with-claude/">InfoQ</a> ·
+      <a href="https://windowsnews.ai/article/2026-enterprise-ai-automation-the-agent-platform-war-behind-rpa-copilots-governance.424066">WindowsNews</a> ·
+      <a href="https://www.crescendo.ai/news/latest-ai-news-and-updates">Crescendo</a>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
