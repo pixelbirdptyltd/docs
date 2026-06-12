@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Automation Daily — 12 Jun 2026</title>
+<style>
+  :root {
+    --bg: #0b0d12;
+    --panel: #12151c;
+    --panel-2: #171b24;
+    --ink: #e7ecf3;
+    --muted: #8b95a7;
+    --accent: #ff7a59;
+    --accent-2: #6ee7b7;
+    --line: #1f2532;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", system-ui, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
+  header { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 36px; }
+  .brand { font-weight: 700; letter-spacing: -0.02em; font-size: 18px; }
+  .brand .dot { color: var(--accent); }
+  .date { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+  h1 {
+    font-size: clamp(32px, 5vw, 44px);
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    margin: 0 0 12px;
+  }
+  .deck { color: var(--muted); font-size: 16px; max-width: 56ch; margin: 0 0 40px; }
+  h2 {
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 40px 0 16px;
+  }
+  ol.feed { list-style: none; padding: 0; margin: 0; counter-reset: item; }
+  ol.feed > li {
+    counter-increment: item;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 20px 18px 60px;
+    margin-bottom: 12px;
+    position: relative;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+  }
+  ol.feed > li:hover { transform: translateY(-1px); border-color: #2a3140; }
+  ol.feed > li::before {
+    content: counter(item, decimal-leading-zero);
+    position: absolute;
+    left: 20px;
+    top: 18px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    font-size: 13px;
+    color: var(--accent);
+  }
+  .title { font-weight: 600; font-size: 16px; margin: 0 0 4px; }
+  .body { color: var(--muted); font-size: 14px; margin: 0; }
+  .tag {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-2);
+    background: rgba(110, 231, 183, 0.08);
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-left: 8px;
+    vertical-align: middle;
+  }
+  .notable li { padding-left: 60px; }
+  .notable li::before { color: var(--accent-2); }
+  footer {
+    margin-top: 56px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+  }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">AI Automation<span class="dot">.</span>Daily</div>
+      <div class="date">Fri, 12 Jun 2026</div>
+    </header>
+
+    <h1>Claude Code goes recursive, Opus 4.8 lands, and AI eats more of the org chart.</h1>
+    <p class="deck">Today's signal from the AI automation stack: nested agents, doubled rate limits, and a shift from demo to deployment across enterprise.</p>
+
+    <h2>Top 5 Claude Code updates</h2>
+    <ol class="feed">
+      <li>
+        <p class="title">Sub-agents can now nest 5 levels deep <span class="tag">v2.1.172</span></p>
+        <p class="body">Agents can spawn their own agents recursively, enabling true hierarchical task delegation for codebase-scale migrations.</p>
+      </li>
+      <li>
+        <p class="title">Opus 4.8 is now the default model <span class="tag">v2.1.154</span></p>
+        <p class="body">High-effort reasoning baked in. Fast mode is 2.5× faster at 2× the cost. Lean system prompt is the new default.</p>
+      </li>
+      <li>
+        <p class="title">Fable 5 — a Mythos-class model lands <span class="tag">v2.1.170</span></p>
+        <p class="body">Accessible via <code>claude --model fable</code>. Capability beyond any prior GA model, with 1M context by default.</p>
+      </li>
+      <li>
+        <p class="title">Dynamic Workflows + Ultracode <span class="tag">v2.1.154</span></p>
+        <p class="body">Orchestrates hundreds of parallel sub-agents in one session. Ask Claude to build a workflow; <code>/workflows</code> shows execution.</p>
+      </li>
+      <li>
+        <p class="title">Rate limits doubled, Safe Mode added <span class="tag">June</span></p>
+        <p class="body">Doubled limits across developer, startup, and enterprise tiers. New <code>/cd</code> command and per-category <code>/usage</code> breakdowns.</p>
+      </li>
+    </ol>
+
+    <h2>Also worth noting</h2>
+    <ol class="feed notable">
+      <li>
+        <p class="title">Alibaba launches Accio Work</p>
+        <p class="body">No-code agentic platform deploying specialized agents for compliance, sourcing, supplier negotiation, and logistics across 100+ markets.</p>
+      </li>
+      <li>
+        <p class="title">Meta cuts 8,000 in AI restructuring</p>
+        <p class="body">Another 7,000 reassigned to AI teams. 2026 tech-sector cuts now exceed 100,000, with AI automation cited as a direct driver.</p>
+      </li>
+      <li>
+        <p class="title">HHS deploys ChatGPT against federal fraud</p>
+        <p class="body">US Department of Health and Human Services will use LLMs to analyze annual audit reports targeting fraud, waste, and abuse.</p>
+      </li>
+    </ol>
+
+    <footer>
+      <span>Sources: code.claude.com · releasebot.io · crescendo.ai · automation.com</span>
+      <span>Next drop: 13 Jun</span>
+    </footer>
+  </div>
+</body>
+</html>
