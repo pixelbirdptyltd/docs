@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AI Automation Daily — 13 Jun 2026</title>
+<style>
+  :root{
+    --bg:#0a0a0f;
+    --panel:#111118;
+    --line:#1f1f2b;
+    --ink:#f5f5f7;
+    --mute:#8a8aa0;
+    --accent:#c084fc;
+    --accent2:#60a5fa;
+    --tag:#1a1a26;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font:16px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Inter",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:64px 24px 96px}
+  .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin-bottom:18px}
+  h1{font:700 44px/1.05 "SF Pro Display","Inter",system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 12px;
+     background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lede{color:var(--mute);font-size:17px;margin:0 0 48px;max-width:580px}
+  section{margin-bottom:48px}
+  h2{font:600 13px/1 -apple-system,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;
+     color:var(--accent);margin:0 0 20px;display:flex;align-items:center;gap:10px}
+  h2::after{content:"";flex:1;height:1px;background:var(--line)}
+  ol,ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}
+  li{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;
+     transition:border-color .15s ease,transform .15s ease}
+  li:hover{border-color:#33334a;transform:translateY(-1px)}
+  .row{display:flex;gap:14px;align-items:baseline}
+  .num{font:700 14px/1 "SF Mono",ui-monospace,monospace;color:var(--accent);min-width:22px}
+  .title{font-weight:600;font-size:16px;letter-spacing:-.005em}
+  .desc{color:var(--mute);font-size:14.5px;margin-top:4px}
+  .tag{display:inline-block;font:500 11px/1 "SF Mono",ui-monospace,monospace;
+       background:var(--tag);color:var(--mute);padding:4px 8px;border-radius:6px;margin-left:8px;vertical-align:middle}
+  footer{color:var(--mute);font-size:12px;border-top:1px solid var(--line);padding-top:24px;margin-top:64px}
+  footer a{color:var(--mute);text-decoration:none;border-bottom:1px dotted #444}
+  footer a:hover{color:var(--ink)}
+  .src-list{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px;margin-top:10px}
+  @media(max-width:560px){h1{font-size:34px}.wrap{padding:40px 18px 64px}.src-list{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">AI Automation Daily · Sat 13 Jun 2026</div>
+  <h1>What moved in AI automation today.</h1>
+  <p class="lede">A short, sharp scan of what shipped in Claude Code and the wider agent ecosystem — eight things worth your attention.</p>
+
+  <section>
+    <h2>Top 5 · Claude Code</h2>
+    <ol>
+      <li>
+        <div class="row"><span class="num">01</span><div>
+          <span class="title">Claude Opus 4.8 is the new default</span><span class="tag">Week 22</span>
+          <div class="desc">Now default on Max, Team Premium, Enterprise PAYG and the API — high effort by default, with <code>/effort xhigh</code> for the hardest tasks. Fast mode runs on it at $10/$50 per MTok.</div>
+        </div></div>
+      </li>
+      <li>
+        <div class="row"><span class="num">02</span><div>
+          <span class="title">Dynamic workflows orchestrate fleets of subagents</span><span class="tag">Week 22</span>
+          <div class="desc">Claude now writes a script that fans out dozens to hundreds of subagents — a real step up from single-prompt agent loops.</div>
+        </div></div>
+      </li>
+      <li>
+        <div class="row"><span class="num">03</span><div>
+          <span class="title">Auto mode comes to Pro (Sonnet 4.6 supported)</span><span class="tag">Week 21</span>
+          <div class="desc">Background safety checks replace permission prompts. Safe actions just run; risky ones get blocked. Hard-deny rules from Week 19 still trump everything.</div>
+        </div></div>
+      </li>
+      <li>
+        <div class="row"><span class="num">04</span><div>
+          <span class="title">Agent view — one screen for every session</span><span class="tag">Week 20</span>
+          <div class="desc"><code>claude agents</code> shows what's running, what's blocked on you, and what's done. Pairs with background sessions surfacing in <code>/resume</code>.</div>
+        </div></div>
+      </li>
+      <li>
+        <div class="row"><span class="num">05</span><div>
+          <span class="title">/goal keeps Claude on task across turns</span><span class="tag">Week 20</span>
+          <div class="desc">Set a completion condition; Claude keeps working until it holds. Plus <code>/code-review</code> for correctness bugs and <code>/usage</code> attributing spend by skill, subagent, plugin, MCP.</div>
+        </div></div>
+      </li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Also worth noting</h2>
+    <ul>
+      <li>
+        <div class="row"><span class="num">06</span><div>
+          <span class="title">The agent platform war is now about governance</span>
+          <div class="desc">Microsoft is embedding policy into Windows Copilot Runtime; AWS, Google Cloud, GitHub, IBM and Databricks have all converged on the same agent vocabulary — goals, memory, planning, tool use, autonomy.</div>
+        </div></div>
+      </li>
+      <li>
+        <div class="row"><span class="num">07</span><div>
+          <span class="title">Alibaba ships Accio Work for SMEs</span>
+          <div class="desc">No-code, plug-and-play agentic platform with specialist agents for compliance, sourcing, supplier negotiations and logistics across 100+ markets.</div>
+        </div></div>
+      </li>
+      <li>
+        <div class="row"><span class="num">08</span><div>
+          <span class="title">Adoption hits scale — and so do layoffs</span>
+          <div class="desc">62% of orgs are experimenting with or scaling AI agents; 23% are already in production. Meanwhile 100k+ tech roles cut in 2026 are attributed directly to automation.</div>
+        </div></div>
+      </li>
+    </ul>
+  </section>
+
+  <footer>
+    Sources
+    <div class="src-list">
+      <a href="https://code.claude.com/docs/en/whats-new">Claude Code · What's New</a>
+      <a href="https://releasebot.io/updates/anthropic/claude-code">Releasebot · Claude Code</a>
+      <a href="https://appscribed.com/claude-updates-list/">Appscribed · Claude Updates 2026</a>
+      <a href="https://windowsnews.ai/article/2026-enterprise-ai-automation-the-agent-platform-war-behind-rpa-copilots-governance.424066">Windows News · Agent Platform War</a>
+      <a href="https://www.crescendo.ai/news/latest-ai-news-and-updates">Crescendo · Latest AI News</a>
+      <a href="https://www.buildfastwithai.com/blogs/ai-news-today-june-8-2026">Build Fast with AI · 8 Jun 2026</a>
+      <a href="https://blog.mean.ceo/ai-agents-news-june-2026/">Mean.ceo · AI Agents Jun 2026</a>
+      <a href="https://symphony-solutions.com/insights/ai-agents-in-2026">Symphony · AI Agents 2026</a>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
