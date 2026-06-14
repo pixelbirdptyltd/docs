@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AI Automation Daily — 14 Jun 2026</title>
+<style>
+  :root{
+    --bg:#0a0a0f;
+    --panel:#11131a;
+    --line:#1f2230;
+    --ink:#e8e9ee;
+    --muted:#8b8fa3;
+    --accent:#ff7a59;
+    --accent-2:#7c5cff;
+    --good:#5eead4;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font:16px/1.55 ui-sans-serif,system-ui,-apple-system,"Inter","SF Pro Text",Segoe UI,Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:inherit}
+  .wrap{max-width:780px;margin:0 auto;padding:56px 24px 96px}
+  header{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:40px}
+  .eyebrow{font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  .date{font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    color:var(--muted)}
+  h1{font:800 44px/1.05 ui-sans-serif,system-ui,sans-serif;letter-spacing:-.02em;margin:8px 0 12px;
+    background:linear-gradient(92deg,#fff 0%,#fff 40%,var(--accent) 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .lede{color:var(--muted);font-size:17px;max-width:60ch;margin:0 0 28px}
+  .rule{height:1px;background:var(--line);margin:32px 0}
+  section{margin-top:36px}
+  .section-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+  .dot.alt{background:var(--accent-2)}
+  h2{font:700 13px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    letter-spacing:.18em;text-transform:uppercase;margin:0;color:var(--ink)}
+  ol{list-style:none;counter-reset:n;padding:0;margin:0}
+  li{counter-increment:n;display:grid;grid-template-columns:36px 1fr;gap:14px;
+    padding:18px 0;border-top:1px solid var(--line)}
+  li:first-child{border-top:none}
+  li::before{content:counter(n,decimal-leading-zero);
+    font:700 12px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    color:var(--accent);padding-top:4px;letter-spacing:.05em}
+  .alt li::before{color:var(--accent-2)}
+  .title{font-weight:650;color:var(--ink);margin:0 0 4px;font-size:16px}
+  .body{color:var(--muted);font-size:14.5px;margin:0}
+  .tag{display:inline-block;font:600 10.5px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    letter-spacing:.12em;text-transform:uppercase;
+    color:var(--good);border:1px solid #1f3a36;background:#0f1d1c;
+    padding:4px 7px;border-radius:4px;margin-right:8px;vertical-align:1px}
+  footer{margin-top:56px;color:var(--muted);font-size:12.5px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  footer a{color:var(--muted);text-decoration:none;border-bottom:1px dashed #2a2e40}
+  footer a:hover{color:var(--ink)}
+  .src{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="eyebrow">AI Automation Daily</span>
+    <span class="date">SUN · 14 JUN 2026</span>
+  </header>
+
+  <h1>Claude Code goes semi-autonomous; enterprise agents hit escape velocity.</h1>
+  <p class="lede">Eight things worth knowing this morning. Five are Claude Code shipping news, three are the broader signal in AI automation.</p>
+
+  <section>
+    <div class="section-head"><span class="dot"></span><h2>Top 5 — Claude Code</h2></div>
+    <ol>
+      <li>
+        <div>
+          <p class="title"><span class="tag">Models</span>Opus 4.8 is the new default; fast mode is faster and cheaper</p>
+          <p class="body">Opus 4.8 ships as the out-of-the-box model. Fast mode runs quicker at a lower price, so latency-sensitive loops (linting, scaffolding, agent steps) get a free upgrade.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <p class="title"><span class="tag">Agents</span>Nested sub-agents</p>
+          <p class="body">Sub-agents can now spawn their own sub-agents. Real task decomposition — plan, dispatch, summarise — without hand-rolling the orchestration layer.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <p class="title"><span class="tag">Memory</span>"Dreaming" curates managed-agent memory</p>
+          <p class="body">A scheduled job reviews past sessions, finds patterns, and prunes memory between runs. Agents that get better while you sleep is the headline.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <p class="title"><span class="tag">Limits</span>Rate limits doubled; Opus API ceilings raised</p>
+          <p class="body">More headroom for long-running agents and batch jobs. The constraint on building at scale shifts from quota to cost.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <p class="title"><span class="tag">UX</span>Plugin search + smarter model/region routing</p>
+          <p class="body">Plus better Chrome, VS Code and terminal workflows. Less fiddling with which model and where; more time in the editor.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <div class="rule"></div>
+
+  <section>
+    <div class="section-head"><span class="dot alt"></span><h2>Also worth noting</h2></div>
+    <ol class="alt">
+      <li>
+        <div>
+          <p class="title"><span class="tag">Market</span>Gartner: 40% of enterprise apps will embed task-specific agents by end of 2026</p>
+          <p class="body">Up from under 5% in 2025. Agents are graduating from pilot to product surface.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <p class="title"><span class="tag">$$$</span>Enterprise AI agent market: $6.65B → $142.35B by 2035</p>
+          <p class="body">36.9% CAGR. Growth is concentrated in governed, workflow-aware agents — not chatbots.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <p class="title"><span class="tag">Shipping</span>SAP Joule no-code agents GA; Aible adds Nvidia Nemotron 3 Ultra</p>
+          <p class="body">Joule lets customers pull live ERP data and auto-approve. AibleClaw runs long-horizon planning on Nemotron, on cloud or on private servers.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <footer>
+    Compiled 14 Jun 2026 · sources:
+    <div class="src">
+      <a href="https://releasebot.io/updates/anthropic/claude-code">Releasebot — Claude Code</a>
+      <a href="https://releasebot.io/updates/anthropic">Releasebot — Anthropic</a>
+      <a href="https://blog.mean.ceo/claude-code-news-june-2026/">mean.ceo — Claude Code, Jun 2026</a>
+      <a href="https://tygartmedia.com/claude-updates-june-2026/">Tygart Media — Claude Updates Jun 2026</a>
+      <a href="https://claudefa.st/blog/guide/changelog">claudefa.st — Changelog</a>
+      <a href="https://blog.mean.ceo/ai-agents-news-june-2026/">mean.ceo — AI Agents, Jun 2026</a>
+      <a href="https://www.syncsoft.ai/en/blog/enterprise-ai-agents-mainstream-2026">SyncSoft — Enterprise agents 2026</a>
+      <a href="https://www.openpr.com/news/4548036/japan-enterprise-ai-agent-adoption-market-to-reach-estimated-usd">Japan enterprise agent market</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
