@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Automation Daily — 15 Jun 2026</title>
+<style>
+  :root {
+    --bg: #0b0d12;
+    --panel: #11141b;
+    --line: #1f2430;
+    --ink: #e8ebf2;
+    --mute: #8a93a6;
+    --accent: #ff7a59;
+    --accent-2: #7c9cff;
+    --tag-cc: #ff7a59;
+    --tag-mkt: #7c9cff;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+  body {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Inter", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 24px; margin-bottom: 28px; }
+  .kicker {
+    font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--mute); margin-bottom: 10px;
+  }
+  h1 {
+    font-size: clamp(28px, 4.2vw, 40px);
+    line-height: 1.1; margin: 0 0 8px; font-weight: 700; letter-spacing: -0.02em;
+  }
+  h1 .dot { color: var(--accent); }
+  .date { color: var(--mute); font-size: 14px; }
+  section + section { margin-top: 36px; }
+  h2 {
+    font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--mute); margin: 0 0 16px; font-weight: 600;
+  }
+  ol { list-style: none; counter-reset: n; margin: 0; padding: 0; }
+  li {
+    counter-increment: n;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 18px 16px 56px;
+    margin-bottom: 10px;
+    position: relative;
+  }
+  li::before {
+    content: counter(n);
+    position: absolute; left: 16px; top: 14px;
+    width: 28px; height: 28px; border-radius: 8px;
+    background: #1a1f2c; color: var(--ink);
+    font-variant-numeric: tabular-nums; font-weight: 600;
+    display: grid; place-items: center; font-size: 13px;
+  }
+  li.cc::before { background: rgba(255,122,89,0.15); color: var(--tag-cc); }
+  li.mkt::before { background: rgba(124,156,255,0.15); color: var(--tag-mkt); }
+  .title { font-weight: 600; margin-bottom: 4px; letter-spacing: -0.005em; }
+  .body { color: #c4cad8; font-size: 15px; }
+  .tag {
+    display: inline-block; font-size: 10px; letter-spacing: 0.12em;
+    text-transform: uppercase; padding: 2px 8px; border-radius: 999px;
+    margin-left: 8px; vertical-align: 2px;
+  }
+  .tag.cc { background: rgba(255,122,89,0.12); color: var(--tag-cc); }
+  .tag.mkt { background: rgba(124,156,255,0.12); color: var(--tag-mkt); }
+  footer {
+    margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line);
+    color: var(--mute); font-size: 12px; display: flex; justify-content: space-between;
+  }
+  a { color: var(--accent-2); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="kicker">AI Automation Daily</div>
+      <h1>What moved today<span class="dot">.</span></h1>
+      <div class="date">Monday, 15 June 2026</div>
+    </header>
+
+    <section>
+      <h2>Top 5 — Claude Code</h2>
+      <ol>
+        <li class="cc">
+          <div class="title">Opus 4.8 is the new default <span class="tag cc">model</span></div>
+          <div class="body">Claude Code ships Opus 4.8 as default, with a faster Fast Mode at a lower price point. Default agent quality and latency both step up without a config change.</div>
+        </li>
+        <li class="cc">
+          <div class="title">Nested sub-agents <span class="tag cc">agents</span></div>
+          <div class="body">Sub-agents can now spawn their own sub-agents, enabling deeper task decomposition for long-horizon work like multi-repo refactors and full-stack feature builds.</div>
+        </li>
+        <li class="cc">
+          <div class="title">Dynamic Workflows / Managed Agents (public beta) <span class="tag cc">automation</span></div>
+          <div class="body">Schedule Claude to run on cron, with vault-stored env vars and browser-capable integrations. Lets you wire Claude into routine ops — exactly like this daily digest.</div>
+        </li>
+        <li class="cc">
+          <div class="title">Plugin search + Chrome / VS Code / terminal polish <span class="tag cc">workflow</span></div>
+          <div class="body">A new in-app plugin search plus smoother handoff across Chrome, VS Code, and the terminal. Less friction moving an in-progress task between surfaces.</div>
+        </li>
+        <li class="cc">
+          <div class="title">Fable 5 lands — a Mythos-class model <span class="tag cc">model</span></div>
+          <div class="body">Announced 9 June: a long-context, narrative-strong Mythos-class model made safe for general use. Available alongside Opus 4.8 in Code.</div>
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Also worth noting</h2>
+      <ol start="6">
+        <li class="mkt">
+          <div class="title">Gartner: $201.9B agentic AI spend in 2026 <span class="tag mkt">market</span></div>
+          <div class="body">+141% YoY. Gartner now expects 40% of business apps to include task-specific agents by year-end, up from &lt;5% in 2025.</div>
+        </li>
+        <li class="mkt">
+          <div class="title">AWS splits Amazon Connect into 4 agentic products <span class="tag mkt">enterprise</span></div>
+          <div class="body">Connect Decisions, Talent, Customer and Health — each pitched as a "teammate" rather than a tool. Signals the unbundling of generic copilots into vertical agents.</div>
+        </li>
+        <li class="mkt">
+          <div class="title">MetaMask Agent Wallet opens early access <span class="tag mkt">infra</span></div>
+          <div class="body">Lets AI agents execute onchain trades across EVM chains and DeFi primitives under mandatory security checks. Worth watching even if you don't touch crypto — it's the first widely-distributed "agent acts with money" primitive.</div>
+        </li>
+      </ol>
+    </section>
+
+    <footer>
+      <span>Generated by Claude Code · daily routine</span>
+      <span>v2.1.176 · Opus 4.8</span>
+    </footer>
+  </div>
+</body>
+</html>
