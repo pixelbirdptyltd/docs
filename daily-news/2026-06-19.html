@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AI Automation Daily — 19 June 2026</title>
+<style>
+  :root{
+    --bg:#0b0d12; --panel:#11141c; --line:#1d2230;
+    --text:#e8ecf3; --mute:#8b94a7; --accent:#7c5cff; --accent2:#22d3ee;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);
+    font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Inter,Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased;line-height:1.5}
+  .wrap{max-width:880px;margin:0 auto;padding:48px 24px 96px}
+  header{display:flex;align-items:baseline;justify-content:space-between;gap:16px;
+    padding-bottom:24px;border-bottom:1px solid var(--line);margin-bottom:32px}
+  .brand{font-weight:700;letter-spacing:-.02em;font-size:22px}
+  .brand span{background:linear-gradient(90deg,var(--accent),var(--accent2));
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .date{color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
+  h1{font-size:38px;line-height:1.1;letter-spacing:-.03em;margin:8px 0 8px}
+  .lede{color:var(--mute);font-size:16px;margin:0 0 40px;max-width:62ch}
+  h2{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);
+    margin:40px 0 14px;font-weight:600}
+  ol.list{list-style:none;padding:0;margin:0;counter-reset:item}
+  ol.list li{counter-increment:item;display:grid;grid-template-columns:32px 1fr;
+    gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+  ol.list li:last-child{border-bottom:none}
+  ol.list li::before{content:counter(item,decimal-leading-zero);
+    color:var(--accent);font-variant-numeric:tabular-nums;font-weight:700;font-size:14px;
+    padding-top:2px}
+  .title{font-weight:600;font-size:16px;margin:0 0 4px}
+  .desc{color:var(--mute);font-size:14px;margin:0}
+  .tag{display:inline-block;padding:2px 8px;border:1px solid var(--line);border-radius:999px;
+    color:var(--mute);font-size:11px;margin-right:6px;vertical-align:middle}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .card .title{font-size:15px}
+  footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);
+    color:var(--mute);font-size:12px;display:flex;justify-content:space-between;gap:12px}
+  a{color:var(--accent2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  @media (max-width:640px){
+    h1{font-size:30px}
+    .grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span>AI Automation</span> Daily</div>
+    <div class="date">Fri, 19 Jun 2026</div>
+  </header>
+
+  <h1>Agents move from demo to deploy.</h1>
+  <p class="lede">A live agentic payment in Singapore, Claude Code ships <code>/cd</code> and nested sub-agents, and Stanford clocks autonomous agents at 66% on OSWorld. Here&rsquo;s what mattered today.</p>
+
+  <h2>Top 5 Claude Code updates</h2>
+  <ol class="list">
+    <li>
+      <div>
+        <p class="title"><span class="tag">v2.1.183 &middot; 19 Jun</span>Auto mode blocks destructive git</p>
+        <p class="desc">Auto mode now refuses git commands that would discard local work unless the user explicitly asked for it.</p>
+      </div>
+    </li>
+    <li>
+      <div>
+        <p class="title"><span class="tag">Week 24</span><code>/cd</code> mid-session, no cache rebuild</p>
+        <p class="desc">Move a running session to a new working directory without losing the prompt cache &mdash; faster context switches across repos.</p>
+      </div>
+    </li>
+    <li>
+      <div>
+        <p class="title"><span class="tag">Week 24</span>Sub-agents spawn sub-agents</p>
+        <p class="desc">Background chains now nest up to five levels, plus <code>--safe-mode</code> for clean-room debugging and <code>fallbackModel</code> for up to three fallbacks.</p>
+      </div>
+    </li>
+    <li>
+      <div>
+        <p class="title"><span class="tag">Week 23</span>Auto mode on Bedrock, Vertex &amp; Foundry</p>
+        <p class="desc">Opus 4.7 and 4.8 on third-party clouds drop permission prompts for background safety checks. Plus safer edits in <code>acceptEdits</code> for executable files.</p>
+      </div>
+    </li>
+    <li>
+      <div>
+        <p class="title"><span class="tag">Week 22</span>Dynamic workflows &amp; Opus 4.8</p>
+        <p class="desc">Claude writes a script that orchestrates dozens to hundreds of subagents; Opus 4.8 lands as default for Max, Team Premium and Enterprise with <code>/effort xhigh</code>.</p>
+      </div>
+    </li>
+  </ol>
+
+  <h2>Also worth noting</h2>
+  <div class="grid">
+    <div class="card">
+      <p class="title">First live agentic payment</p>
+      <p class="desc">DBS Bank + Mastercard processed a real-world transaction in Singapore where an AI agent autonomously booked and paid for a Changi Airport ride &mdash; no human tap.</p>
+    </div>
+    <div class="card">
+      <p class="title">OSWorld jumps 12% &rarr; 66%</p>
+      <p class="desc">Stanford&rsquo;s AI Index reports a five-fold rise in agent task-success on real desktops in a year &mdash; computer-use is finally crossing the usefulness line.</p>
+    </div>
+    <div class="card">
+      <p class="title">HPE goes all-in on agentic</p>
+      <p class="desc">At HPE Discover 2026, agentic AI extensions ship across GreenLake and Morpheus &mdash; enterprise hybrid cloud picks its lane.</p>
+    </div>
+  </div>
+
+  <footer>
+    <span>Generated by a Claude Code routine &middot; max 8 points</span>
+    <span>Next run: 20 Jun 2026</span>
+  </footer>
+</div>
+</body>
+</html>
