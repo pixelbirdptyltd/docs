@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Automation Daily — 20 June 2026</title>
+<style>
+  :root {
+    --bg: #0b0d12;
+    --panel: #12151c;
+    --line: #1e2230;
+    --text: #e8ecf2;
+    --muted: #8a93a6;
+    --accent: #ff7a45;
+    --accent-2: #7aa2ff;
+    --good: #58d39b;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased; line-height: 1.55; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+  header { margin-bottom: 40px; }
+  .eyebrow { font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--muted); margin-bottom: 14px; }
+  h1 { font-size: 38px; line-height: 1.1; margin: 0 0 10px;
+    background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    letter-spacing: -0.02em; }
+  .sub { color: var(--muted); font-size: 15px; }
+  h2 { font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--muted); margin: 44px 0 16px; font-weight: 600; }
+  .card { background: var(--panel); border: 1px solid var(--line);
+    border-radius: 14px; padding: 18px 20px; margin-bottom: 12px;
+    display: flex; gap: 16px; align-items: flex-start;
+    transition: border-color .2s ease, transform .2s ease; }
+  .card:hover { border-color: #2a3146; transform: translateY(-1px); }
+  .num { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 18px;
+    color: var(--accent); min-width: 28px; }
+  .num.alt { color: var(--accent-2); }
+  .body h3 { margin: 0 0 4px; font-size: 17px; font-weight: 600; letter-spacing: -0.01em; }
+  .body p { margin: 0; color: var(--muted); font-size: 14.5px; }
+  .pill { display: inline-block; font-size: 11px; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--good); border: 1px solid #1f3a2c;
+    background: #0f1a14; padding: 2px 8px; border-radius: 999px;
+    margin-left: 8px; vertical-align: middle; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 12px; }
+  footer a { color: var(--muted); text-decoration: none; border-bottom: 1px dotted #3a4258; }
+  footer a:hover { color: var(--text); }
+  .src { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">AI Automation Daily · Saturday 20 June 2026</div>
+    <h1>Today in AI automation</h1>
+    <p class="sub">A short read. Five Claude Code shifts that matter, three more you should know about.</p>
+  </header>
+
+  <h2>Top 5 — Claude Code</h2>
+
+  <div class="card">
+    <div class="num">01</div>
+    <div class="body">
+      <h3>Dynamic Workflows <span class="pill">Research preview</span></h3>
+      <p>A single orchestrator now spawns hundreds of parallel subagents from a Claude-written script, each with its own context window, and aggregates results — shipped as a first-class primitive, not custom glue.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="num">02</div>
+    <div class="body">
+      <h3>Auto Mode goes broad <span class="pill">Now on Bedrock / Vertex / Foundry</span></h3>
+      <p>Background safety checks replace endless "press y" prompts on low-risk actions, while sensitive operations still gate to a human. The safer alternative to <code>--dangerously-skip-permissions</code>.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="num">03</div>
+    <div class="body">
+      <h3>Dreaming — agents that improve overnight</h3>
+      <p>A scheduled subagent reads recent session transcripts, drops contradicted facts, merges duplicates and rebuilds <code>MEMORY.md</code>. Long-running agents now get sharper between runs instead of bloating.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="num">04</div>
+    <div class="body">
+      <h3>Computer Use lands in the CLI</h3>
+      <p>Claude can drive native apps and UIs directly from the terminal session — bridging the gap between code edits and the desktop work that surrounds them.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="num">05</div>
+    <div class="body">
+      <h3>Nested sub-agents + quality-of-life</h3>
+      <p>Sub-agents can spawn their own (capped at 5 levels). Plus <code>/cd</code> to move a session's working directory without dumping the prompt cache, and <code>--safe-mode</code> to launch with all customisations off for troubleshooting.</p>
+    </div>
+  </div>
+
+  <h2>Also worth noting</h2>
+
+  <div class="card">
+    <div class="num alt">06</div>
+    <div class="body">
+      <h3>Salesforce buys Fin for ~$3.6B</h3>
+      <p>Autonomous customer-service agent platform folds into Agentforce, covering chat, email, phone, SMS, WhatsApp and Slack. The consolidation wave in agentic CX is on.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="num alt">07</div>
+    <div class="body">
+      <h3>Anthropic doubles limits — again</h3>
+      <p>Claude Code rate limits doubled, and Claude Cowork (the non-developer desktop app) limits doubled at no extra cost. Capacity, not pricing, is the lever this quarter.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="num alt">08</div>
+    <div class="body">
+      <h3>The readiness gap is the real story</h3>
+      <p>Fivetran's 2026 Agentic AI Readiness Index: ~60% of enterprises are spending millions, but only 15% are production-ready. Plumbing, governance and evals are still the bottleneck — not models.</p>
+    </div>
+  </div>
+
+  <footer>
+    Generated 20 Jun 2026 · Scheduled daily routine
+    <div class="src">
+      <a href="https://code.claude.com/docs/en/whats-new">Claude Code · What's new</a>
+      <a href="https://www.infoq.com/news/2026/05/anthropic-claude-code-auto-mode/">InfoQ · Auto Mode</a>
+      <a href="https://claudefa.st/blog/guide/mechanics/auto-dream">claudefa.st · Dreaming</a>
+      <a href="https://www.buildfastwithai.com/blogs/ai-news-today-june-19-2026">BuildFastWithAI · 19 Jun</a>
+      <a href="https://www.marketingprofs.com/opinions/2026/55065/ai-update-june-19-2026-ai-news-and-views-from-the-past-week">MarketingProfs · Weekly</a>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
