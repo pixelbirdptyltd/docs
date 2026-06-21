@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Daily AI Digest — 21 Jun 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0a0f;
+    --bg-2: #11111a;
+    --card: rgba(255,255,255,0.04);
+    --card-border: rgba(255,255,255,0.08);
+    --ink: #f3f4f6;
+    --muted: #9ca3af;
+    --accent: #f97316;
+    --accent-2: #a855f7;
+    --accent-3: #22d3ee;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+    min-height: 100vh;
+    background-image:
+      radial-gradient(900px 500px at 12% -10%, rgba(168,85,247,0.18), transparent 60%),
+      radial-gradient(700px 400px at 90% 0%, rgba(249,115,22,0.14), transparent 60%),
+      radial-gradient(600px 600px at 50% 110%, rgba(34,211,238,0.10), transparent 60%);
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 56px 24px 96px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .kicker {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .date {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  h1 {
+    font-size: clamp(36px, 6vw, 56px);
+    line-height: 1.05;
+    margin: 14px 0 8px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    background: linear-gradient(100deg, #fff 30%, var(--accent) 70%, var(--accent-2));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .sub { color: var(--muted); font-size: 17px; max-width: 60ch; }
+  section { margin-top: 48px; }
+  h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 600;
+  }
+  .grid { display: grid; gap: 14px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 20px 22px;
+    backdrop-filter: blur(8px);
+    transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    gap: 16px;
+    align-items: start;
+  }
+  .card:hover { transform: translateY(-1px); border-color: rgba(255,255,255,0.16); background: rgba(255,255,255,0.06); }
+  .num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--bg);
+    width: 32px; height: 32px;
+    border-radius: 10px;
+    display: grid; place-items: center;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  }
+  .card h3 { margin: 2px 0 4px; font-size: 17px; font-weight: 600; letter-spacing: -0.01em; }
+  .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+  .tag {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    padding: 3px 8px;
+    border-radius: 999px;
+    margin-left: 8px;
+    vertical-align: middle;
+  }
+  .tag.cc   { background: rgba(249,115,22,0.14); color: #fdba74; border: 1px solid rgba(249,115,22,0.3); }
+  .tag.ind  { background: rgba(34,211,238,0.12); color: #67e8f9; border: 1px solid rgba(34,211,238,0.3); }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--card-border);
+    color: var(--muted);
+    font-size: 12.5px;
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  }
+  footer a { color: var(--muted); text-decoration: none; border-bottom: 1px dashed rgba(255,255,255,0.18); }
+  footer a:hover { color: var(--ink); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="kicker">Daily AI Digest</span>
+      <span class="date">Sun · 21 Jun 2026</span>
+    </header>
+    <h1>What moved in AI &amp; automation today.</h1>
+    <p class="sub">Five biggest Claude Code shifts, plus three industry signals worth your attention. Read in under a minute.</p>
+
+    <section>
+      <h2>Top 5 — Claude Code</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="num">01</div>
+          <div>
+            <h3>Artifacts go live <span class="tag cc">Beta</span></h3>
+            <p>Turn a session into a shareable visual page — PR walkthroughs, dashboards, release checklists — with private org-only links and version history. Team &amp; Enterprise.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <div>
+            <h3>Auto mode gets guardrails <span class="tag cc">Safety</span></h3>
+            <p>Destructive commands now blocked unless explicitly asked: <code>git reset --hard</code>, <code>git clean -fd</code>, <code>git commit --amend</code> on foreign commits, and <code>terraform/pulumi/cdk destroy</code>.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <div>
+            <h3>Implicit agent teams</h3>
+            <p>With <code>CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1</code>, every session ships with one implicit team — spawn teammates directly via the Agent tool's <code>name</code> param. No setup.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="num">04</div>
+          <div>
+            <h3>Nested sub-agents, 5 deep</h3>
+            <p>Sub-agents can now spawn their own sub-agents. The panel shows the full tree with descendant counts; background chains capped at 5 levels to prevent runaway fan-out.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="num">05</div>
+          <div>
+            <h3><code>/cd</code> &amp; smarter plugins</h3>
+            <p>Relocate a live session to a new directory without rebuilding prompt cache. Plus <code>/plugin list</code> with <code>--enabled/--disabled</code> filters and version-range enforcement for managed deployments.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Also worth noting</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="num">06</div>
+          <div>
+            <h3>Fable 5 &amp; Mythos 5 back online <span class="tag ind">Anthropic</span></h3>
+            <p>Anthropic restored global access to Fable 5 on 18 Jun after a US export-control directive paused it. Identity verification and nationality-based controls now gate the API.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="num">07</div>
+          <div>
+            <h3>Salesforce buys Fin for ~$3.6B <span class="tag ind">M&amp;A</span></h3>
+            <p>The autonomous-agent platform folds into Agentforce — a clear bet that orchestration, not models, is where enterprise value lands.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="num">08</div>
+          <div>
+            <h3>Automate 2026 kicks off Wed <span class="tag ind">Event</span></h3>
+            <p>Chicago, 22–25 Jun. 50K+ attendees, 1,000 exhibitors, and a heavy spotlight on humanoid robotics and agentic workflow orchestration.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <span>Compiled 21 Jun 2026 · auto-generated daily</span>
+      <span>Sources: code.claude.com · TechCrunch · MarketingProfs · Automation.com</span>
+    </footer>
+  </div>
+</body>
+</html>
