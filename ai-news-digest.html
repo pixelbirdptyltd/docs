@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AI Automation Digest — 22 Jun 2026</title>
+<style>
+  :root {
+    --bg: #0b0d10;
+    --panel: #14181d;
+    --line: #1f262d;
+    --ink: #e9eef3;
+    --mute: #8a96a3;
+    --accent: #7cf0a2;
+    --accent-2: #6ea8ff;
+    --warn: #ffb86b;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: ui-sans-serif, -apple-system, "Inter", "Segoe UI", system-ui, sans-serif;
+    font-feature-settings: "ss01", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 28px;
+  }
+  .brand {
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--mute);
+  }
+  .brand .dot {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+    margin-right: 8px;
+    transform: translateY(-1px);
+    box-shadow: 0 0 12px var(--accent);
+  }
+  time {
+    font-size: 12px;
+    color: var(--mute);
+    font-variant-numeric: tabular-nums;
+  }
+  h1 {
+    font-size: clamp(28px, 4.2vw, 40px);
+    line-height: 1.1;
+    margin: 0 0 8px;
+    letter-spacing: -0.02em;
+  }
+  .lede {
+    color: var(--mute);
+    font-size: 15px;
+    margin: 0 0 36px;
+    max-width: 56ch;
+  }
+  h2 {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--mute);
+    margin: 36px 0 14px;
+    font-weight: 600;
+  }
+  ol.points {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    counter-reset: pt;
+  }
+  ol.points li {
+    counter-increment: pt;
+    position: relative;
+    padding: 18px 18px 18px 60px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    margin-bottom: 10px;
+    transition: border-color .15s, transform .15s;
+  }
+  ol.points li:hover {
+    border-color: #2c3641;
+    transform: translateY(-1px);
+  }
+  ol.points li::before {
+    content: counter(pt, decimal-leading-zero);
+    position: absolute;
+    left: 18px;
+    top: 18px;
+    font-variant-numeric: tabular-nums;
+    font-size: 12px;
+    color: var(--accent);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+  }
+  ol.points .title {
+    font-weight: 600;
+    margin-bottom: 4px;
+    font-size: 15px;
+  }
+  ol.points .body {
+    color: var(--mute);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  ol.points .tag {
+    display: inline-block;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent-2);
+    border: 1px solid #233346;
+    background: #111722;
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-right: 8px;
+    vertical-align: 2px;
+  }
+  ol.points li.other .tag {
+    color: var(--warn);
+    border-color: #3a2c1a;
+    background: #1b140c;
+  }
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--mute);
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  footer a {
+    color: var(--mute);
+    text-decoration: none;
+    border-bottom: 1px dotted #2c3641;
+  }
+  footer a:hover { color: var(--ink); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <span class="brand"><span class="dot"></span>Daily AI &middot; Automation Digest</span>
+    <time datetime="2026-06-22">Mon, 22 Jun 2026</time>
+  </header>
+
+  <h1>What moved in AI today.</h1>
+  <p class="lede">Eight things worth your minute &mdash; five from Claude Code, three from everywhere else.</p>
+
+  <h2>Claude Code &mdash; top 5</h2>
+  <ol class="points">
+    <li>
+      <div class="title"><span class="tag">w24</span>The <code>/cd</code> command</div>
+      <div class="body">Move a running session to a new working directory mid-conversation without rebuilding the prompt cache. Long-running agents can finally hop repos.</div>
+    </li>
+    <li>
+      <div class="title"><span class="tag">w24</span>Nested sub-agents</div>
+      <div class="body">Sub-agents can now spawn their own sub-agents, capped at five levels deep. Plus <code>--safe-mode</code> for clean-boot debugging and <code>fallbackModel</code> for resilient runs.</div>
+    </li>
+    <li>
+      <div class="title"><span class="tag">w23</span>Auto mode on Bedrock, Vertex &amp; Foundry</div>
+      <div class="body">Background safety checks replace permission prompts for Opus 4.7 / 4.8 on third-party providers. Enterprises finally get the same auto loop as the API.</div>
+    </li>
+    <li>
+      <div class="title"><span class="tag">w22</span>Claude Opus 4.8 is the new default</div>
+      <div class="body">Default for Max, Team Premium, Enterprise PAYG and API. High effort by default, <code>/effort xhigh</code> for the gnarliest tasks. Fast mode lands at $10/$50 per MTok.</div>
+    </li>
+    <li>
+      <div class="title"><span class="tag">w22</span>Dynamic workflows</div>
+      <div class="body">Claude writes a script that orchestrates dozens-to-hundreds of subagents in one session &mdash; codebase-scale migrations in a single command.</div>
+    </li>
+  </ol>
+
+  <h2>Also worth noting</h2>
+  <ol class="points" start="6" style="counter-reset: pt 5;">
+    <li class="other">
+      <div class="title"><span class="tag">model</span>Anthropic ships Fable 5 &amp; Mythos 5</div>
+      <div class="body">Launched 9 Jun &mdash; a new capability tier above Opus 4.8. Reasoning-first, multimodal default. Expect them to land in Claude Code shortly.</div>
+    </li>
+    <li class="other">
+      <div class="title"><span class="tag">enterprise</span>Agentic AI hits production</div>
+      <div class="body">NVIDIA's State of AI 2026: telco leads at 48% deploying autonomous workflows, retail/CPG close behind at 47%. OSWorld success rate jumped 12% &rarr; 66% (Stanford AI Index).</div>
+    </li>
+    <li class="other">
+      <div class="title"><span class="tag">consumer</span>Siri AI rewrite ships</div>
+      <div class="body">Apple's redesigned Siri puts a real assistant in front of users who've never opened ChatGPT &mdash; the biggest distribution event for AI this month.</div>
+    </li>
+  </ol>
+
+  <footer>
+    <span>Compiled by a Claude Code routine &middot; refreshed daily 09:00 local</span>
+    <span><a href="https://code.claude.com/docs/en/whats-new">code.claude.com/whats-new</a></span>
+  </footer>
+</main>
+</body>
+</html>
