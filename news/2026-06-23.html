@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AI Automation Daily — 23 Jun 2026</title>
+<style>
+  :root {
+    --bg: #0b0d12;
+    --panel: #11141c;
+    --ink: #e7ecf3;
+    --mute: #8a93a6;
+    --line: #1d2230;
+    --accent: #ff7a1a;
+    --accent-2: #7c5cff;
+    --good: #34d399;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font: 15px/1.55 ui-sans-serif, system-ui, -apple-system, "Inter", "Segoe UI", Roboto, sans-serif;
+    color: var(--ink);
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(124,92,255,.18), transparent 60%),
+      radial-gradient(900px 500px at -10% 10%, rgba(255,122,26,.14), transparent 60%),
+      var(--bg);
+    min-height: 100vh;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 56px 24px 80px; }
+  header { display: flex; justify-content: space-between; align-items: end; gap: 24px; border-bottom: 1px solid var(--line); padding-bottom: 20px; margin-bottom: 32px; }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 24px var(--accent); }
+  h1 { font-size: 28px; letter-spacing: -.02em; margin: 0; }
+  .sub { color: var(--mute); font-size: 13px; }
+  .meta { color: var(--mute); font-size: 13px; text-align: right; }
+  .meta b { color: var(--ink); font-weight: 600; }
+
+  section { margin: 36px 0; }
+  h2 { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--mute); margin: 0 0 16px; font-weight: 600; }
+
+  .grid { display: grid; gap: 14px; }
+  .card {
+    background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,0)) , var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 20px;
+    transition: transform .15s ease, border-color .15s ease;
+  }
+  .card:hover { border-color: #2a3247; transform: translateY(-1px); }
+  .card .top { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+  .num {
+    width: 26px; height: 26px; border-radius: 8px;
+    display: grid; place-items: center; font-weight: 700; font-size: 13px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: #0b0d12;
+  }
+  .card h3 { margin: 0; font-size: 16px; letter-spacing: -.01em; }
+  .card p { margin: 6px 0 0; color: #c6cdda; }
+  .tag {
+    display: inline-block; font-size: 11px; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--mute); border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; margin-left: auto;
+  }
+  .tag.good { color: var(--good); border-color: rgba(52,211,153,.3); }
+
+  ul.flat { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  ul.flat li { background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent-2); border-radius: 10px; padding: 12px 14px; color: #c6cdda; }
+  ul.flat li b { color: var(--ink); }
+
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--mute); font-size: 12px; display: flex; justify-content: space-between; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">
+      <span class="dot"></span>
+      <div>
+        <h1>AI Automation Daily</h1>
+        <div class="sub">A short-sharp signal cut from a noisy day.</div>
+      </div>
+    </div>
+    <div class="meta">
+      <b>Tue · 23 Jun 2026</b><br />
+      Issue #001 · Pixelbird
+    </div>
+  </header>
+
+  <section>
+    <h2>Top 5 — Claude Code this week</h2>
+    <div class="grid">
+
+      <div class="card">
+        <div class="top">
+          <span class="num">1</span>
+          <h3>Auto-mode now blocks destructive ops</h3>
+          <span class="tag good">Safety</span>
+        </div>
+        <p><code>git reset --hard</code>, <code>git clean -fd</code>, <code>terraform destroy</code> and friends are blocked unless you explicitly asked. <code>--amend</code> is also blocked on commits the agent didn't author this session.</p>
+      </div>
+
+      <div class="card">
+        <div class="top">
+          <span class="num">2</span>
+          <h3><code>/design-sync</code> — Claude Code ⇄ Claude Design</h3>
+          <span class="tag">Workflow</span>
+        </div>
+        <p>Two-way sync between your repo and Claude Design. Pull design tokens/components into code, or push what you built back into the design system.</p>
+      </div>
+
+      <div class="card">
+        <div class="top">
+          <span class="num">3</span>
+          <h3>Stream-stall handling, less twitchy</h3>
+          <span class="tag">Reliability</span>
+        </div>
+        <p>Auto-retry now waits 20s of silence (up from 10s) and the hint reads <em>"Waiting for API response, will retry in…"</em>. Fewer false retries on long thinking.</p>
+      </div>
+
+      <div class="card">
+        <div class="top">
+          <span class="num">4</span>
+          <h3>Fable 5 + 1M context, normalised</h3>
+          <span class="tag">Models</span>
+        </div>
+        <p>Fable 5 ships with 1M-token context by default; the <code>[1m]</code> suffix is now stripped automatically. Clearer deprecation warnings on older model IDs.</p>
+      </div>
+
+      <div class="card">
+        <div class="top">
+          <span class="num">5</span>
+          <h3>Prompt-time <code>/config</code>, faster startup</h3>
+          <span class="tag">DX</span>
+        </div>
+        <p>Flexible per-prompt config, new macOS sandbox + notification controls, snappier startup, less terminal clutter, and a sweep of fixes across subagents, WebSearch, tmux and background tasks.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>Also worth noting</h2>
+    <ul class="flat">
+      <li><b>Salesforce → Fin, ~$3.6B.</b> Buys the autonomous-agent platform to bolt onto Agentforce — chat, email, phone, SMS, WhatsApp, Slack handled by agents.</li>
+      <li><b>Automate 2026, Chicago (22–25 Jun).</b> 50k+ attendees, NVIDIA-sponsored Humanoid Pavilion with 20+ humanoid robots. The trade-show moment for embodied agents.</li>
+      <li><b>OSWorld jump: 12% → 66%.</b> Computer-use agents quietly crossed a usability line on the standard benchmark — small task automations are starting to actually land.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <span>Compiled 23 Jun 2026 · Sources: Releasebot, Anthropic, MarketingProfs, BuildFastWithAI, A3</span>
+    <span>v0.1</span>
+  </footer>
+
+</div>
+</body>
+</html>
