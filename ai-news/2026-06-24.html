@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Automation Daily — 24 Jun 2026</title>
+  <style>
+    :root{
+      --bg:#0b0c10;
+      --panel:#12141b;
+      --ink:#e9ecf1;
+      --muted:#8a93a6;
+      --line:#1f2330;
+      --accent:#ff7a59;
+      --accent-2:#7c5cff;
+      --good:#4ade80;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+      font:16px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Inter,Roboto,sans-serif;
+      -webkit-font-smoothing:antialiased}
+    .wrap{max-width:780px;margin:0 auto;padding:56px 24px 96px}
+    .eyebrow{display:flex;align-items:center;gap:10px;color:var(--muted);
+      font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+    .dot{width:8px;height:8px;border-radius:50%;background:var(--good);
+      box-shadow:0 0 0 4px rgba(74,222,128,.15)}
+    h1{margin:14px 0 6px;font-size:44px;line-height:1.05;letter-spacing:-.02em;font-weight:700}
+    h1 span{background:linear-gradient(90deg,var(--accent),var(--accent-2));
+      -webkit-background-clip:text;background-clip:text;color:transparent}
+    .lede{color:var(--muted);font-size:17px;margin:0 0 40px;max-width:60ch}
+    h2{display:flex;align-items:baseline;gap:12px;margin:48px 0 18px;
+      font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
+    h2::after{content:"";flex:1;height:1px;background:var(--line)}
+    .card{display:grid;grid-template-columns:36px 1fr;gap:16px;
+      padding:18px 20px;border:1px solid var(--line);border-radius:14px;
+      background:var(--panel);margin:10px 0;transition:border-color .15s,transform .15s}
+    .card:hover{border-color:#2a3045;transform:translateY(-1px)}
+    .num{font-variant-numeric:tabular-nums;color:var(--accent);
+      font-weight:700;font-size:18px;padding-top:1px}
+    .card h3{margin:0 0 4px;font-size:16px;font-weight:600;letter-spacing:-.005em}
+    .card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.55}
+    code{font:13px ui-monospace,SFMono-Regular,Menlo,monospace;
+      background:#1a1d28;border:1px solid var(--line);padding:1px 6px;border-radius:6px;color:#d6dcec}
+    footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);
+      color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+    footer a{color:var(--muted);text-decoration:none;border-bottom:1px dotted #3a4055}
+    footer a:hover{color:var(--ink)}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="eyebrow"><span class="dot"></span><span>AI Automation Daily · Wed 24 Jun 2026</span></div>
+    <h1>What shipped, what moved, <span>what matters.</span></h1>
+    <p class="lede">Eight points, no fluff. Five Claude Code updates worth your attention, plus three signals from the wider AI automation market.</p>
+
+    <h2>Claude Code · top 5</h2>
+
+    <div class="card">
+      <div class="num">01</div>
+      <div>
+        <h3>Nested sub-agents (up to 5 levels deep)</h3>
+        <p>Agents can now spawn their own sub-agents, forming implicit teams for deeper task decomposition. Background chains are capped at five levels.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="num">02</div>
+      <div>
+        <h3><code>/cd</code> mid-session directory switch</h3>
+        <p>Move the active session to a new working directory without rebuilding the prompt cache — a big speedup for monorepo work.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="num">03</div>
+      <div>
+        <h3><code>fallbackModel</code> chains</h3>
+        <p>Configure up to three fallback models tried in order. Combined with doubled rate limits, long agent runs are far more resilient.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="num">04</div>
+      <div>
+        <h3><code>sandbox.credentials</code> hardening</h3>
+        <p>Block sandboxed commands from reading credential files and secret env vars. Pairs with new org-level model restrictions in the picker.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="num">05</div>
+      <div>
+        <h3><code>--safe-mode</code> for troubleshooting</h3>
+        <p>Launch Claude Code with every customization disabled — hooks, plugins, settings — to isolate misbehaving config in seconds.</p>
+      </div>
+    </div>
+
+    <h2>Worth noting</h2>
+
+    <div class="card">
+      <div class="num">06</div>
+      <div>
+        <h3>Anthropic ships Fable 5 &amp; Mythos 5 — then hits export controls</h3>
+        <p>Launched 9 Jun as a tier above Opus 4.8. On 12 Jun, a US export-control directive barred access by foreign nationals — check your org's seat eligibility.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="num">07</div>
+      <div>
+        <h3>Agent benchmarks leap: 12% → 66% on OSWorld</h3>
+        <p>Computer-use agents are no longer a demo. The jump on OSWorld is the clearest signal yet that desktop automation is crossing into production-grade.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="num">08</div>
+      <div>
+        <h3>Salesforce to acquire Fin for ~$3.6B</h3>
+        <p>The autonomous-agent platform folds into Agentforce — the biggest consolidation move this month, and a clear bet that agents become a CRM-layer feature.</p>
+      </div>
+    </div>
+
+    <footer>
+      <span>Generated 24 Jun 2026 · sources: Anthropic release notes, TechCrunch, VentureBeat, Crescendo AI</span>
+      <a href="./">archive</a>
+    </footer>
+  </main>
+</body>
+</html>
