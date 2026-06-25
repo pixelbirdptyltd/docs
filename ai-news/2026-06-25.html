@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AI Automation Daily — 25 June 2026</title>
+<style>
+  :root {
+    --bg: #0b0d10;
+    --panel: #13171c;
+    --line: #1f262e;
+    --ink: #e7ecf2;
+    --mute: #8a95a3;
+    --accent: #d97757;
+    --accent-soft: rgba(217, 119, 87, 0.12);
+    --chip: #1a2129;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", system-ui, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
+  header { margin-bottom: 40px; }
+  .kicker {
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-size: 38px;
+    line-height: 1.1;
+    margin: 0 0 10px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .date { color: var(--mute); font-size: 14px; }
+  h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--mute);
+    margin: 44px 0 18px;
+    font-weight: 600;
+  }
+  .item {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 12px;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .item:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .num {
+    min-width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 13px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1px;
+  }
+  .body { flex: 1; }
+  .title {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 4px;
+    color: var(--ink);
+  }
+  .desc { font-size: 14px; color: var(--mute); margin: 0; }
+  .desc code {
+    background: var(--chip);
+    color: var(--ink);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 12.5px;
+    font-family: "SF Mono", ui-monospace, Menlo, monospace;
+  }
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    font-size: 12px;
+    color: var(--mute);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  footer a { color: var(--mute); text-decoration: none; border-bottom: 1px dotted var(--line); }
+  footer a:hover { color: var(--accent); border-color: var(--accent); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="kicker">AI Automation Daily</div>
+      <h1>What shipped, what shifted.</h1>
+      <div class="date">Thursday, 25 June 2026</div>
+    </header>
+
+    <h2>Top 5 — Claude Code updates</h2>
+
+    <div class="item">
+      <span class="num">1</span>
+      <div class="body">
+        <p class="title">Auto mode lands on Bedrock, Vertex &amp; Foundry</p>
+        <p class="desc">Background safety checks replace permission prompts for Opus 4.7 and 4.8 on the major enterprise providers — the biggest unlock yet for autonomous agent runs inside regulated stacks.</p>
+      </div>
+    </div>
+
+    <div class="item">
+      <span class="num">2</span>
+      <div class="body">
+        <p class="title">Sub-agents can now spawn sub-agents</p>
+        <p class="desc">Hierarchical agent chains up to five levels deep, with scoped permissions and per-agent cost attribution. Real multi-tier task decomposition without hand-rolled orchestration.</p>
+      </div>
+    </div>
+
+    <div class="item">
+      <span class="num">3</span>
+      <div class="body">
+        <p class="title"><code>/cd</code> — change working directory mid-session</p>
+        <p class="desc">Move to a new repo or folder without rebuilding the prompt cache or losing context. Small command, huge for monorepo and multi-project workflows.</p>
+      </div>
+    </div>
+
+    <div class="item">
+      <span class="num">4</span>
+      <div class="body">
+        <p class="title"><code>fallbackModel</code> with up to 3 tiers</p>
+        <p class="desc">Configure an ordered fallback chain so sessions degrade gracefully when a model is overloaded or rate-limited, instead of failing hard.</p>
+      </div>
+    </div>
+
+    <div class="item">
+      <span class="num">5</span>
+      <div class="body">
+        <p class="title"><code>--safe-mode</code> &amp; safer auto-edits</p>
+        <p class="desc">Boot with all customizations disabled to triage misbehaving plugins, and <code>acceptEdits</code> now pauses before writing files that can execute code. Plus stuck remote MCP calls now abort after 5 minutes instead of hanging.</p>
+      </div>
+    </div>
+
+    <h2>Also worth noting</h2>
+
+    <div class="item">
+      <span class="num">6</span>
+      <div class="body">
+        <p class="title">Salesforce to acquire Fin for ~$3.6B</p>
+        <p class="desc">Autonomous-agent platform folds into Agentforce, doubling down on the bet that AI agents — not seats — are the next CRM unit of value.</p>
+      </div>
+    </div>
+
+    <div class="item">
+      <span class="num">7</span>
+      <div class="body">
+        <p class="title">Meta cuts ~8,000 roles in AI restructuring</p>
+        <p class="desc">Roughly 10% of headcount, pushing 2026's tech layoff tally past 100,000 — many explicitly attributed to AI automation displacing repetitive workflows.</p>
+      </div>
+    </div>
+
+    <div class="item">
+      <span class="num">8</span>
+      <div class="body">
+        <p class="title">Agility Robotics going public at $2.5B via SPAC</p>
+        <p class="desc">Humanoid-robot maker behind Digit merges with Churchill Capital XI — the first major listed pure-play on warehouse humanoids hitting production.</p>
+      </div>
+    </div>
+
+    <footer>
+      <span>Curated daily · 8 picks max</span>
+      <span>
+        <a href="https://code.claude.com/docs/en/whats-new">Claude Code changelog</a> ·
+        <a href="https://www.crescendo.ai/news/latest-ai-news-and-updates">AI news wire</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>
