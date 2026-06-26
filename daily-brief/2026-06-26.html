@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AI Automation Brief · 26 Jun 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #0b0d12;
+    --panel: #11141b;
+    --panel-2: #161a23;
+    --line: #232838;
+    --text: #e8ecf3;
+    --muted: #8a93a6;
+    --accent: #c98bff;
+    --accent-2: #6ee7b7;
+    --warm: #ffb86b;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(201,139,255,0.10), transparent 60%),
+      radial-gradient(900px 500px at -10% 110%, rgba(110,231,183,0.08), transparent 60%),
+      var(--bg);
+    min-height: 100vh;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 56px 24px 96px; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--muted);
+  }
+  .eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent-2); box-shadow: 0 0 12px var(--accent-2); }
+  h1 {
+    font-size: clamp(34px, 5vw, 52px);
+    line-height: 1.05; letter-spacing: -0.02em;
+    margin: 14px 0 8px; font-weight: 800;
+    background: linear-gradient(90deg, #fff 0%, #c98bff 60%, #6ee7b7 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .sub { color: var(--muted); font-size: 16px; margin-bottom: 36px; }
+  .section-title {
+    display: flex; align-items: baseline; justify-content: space-between;
+    margin: 40px 0 16px;
+  }
+  .section-title h2 {
+    font-size: 18px; font-weight: 700; margin: 0;
+    text-transform: uppercase; letter-spacing: 0.14em;
+  }
+  .section-title .count { font-family: 'JetBrains Mono', monospace; color: var(--muted); font-size: 12px; }
+  .stack { display: grid; gap: 12px; }
+  .item {
+    background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 20px;
+    display: grid; grid-template-columns: 36px 1fr; gap: 16px;
+    transition: transform .12s ease, border-color .12s ease;
+  }
+  .item:hover { transform: translateY(-1px); border-color: #2c3346; }
+  .num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px; font-weight: 600;
+    color: var(--accent);
+    padding-top: 2px;
+  }
+  .item h3 { margin: 0 0 4px; font-size: 16px; font-weight: 600; letter-spacing: -0.005em; }
+  .item p { margin: 0; color: var(--muted); font-size: 14.5px; }
+  .item.note { border-color: rgba(255,184,107,0.25); }
+  .item.note .num { color: var(--warm); }
+  .tag {
+    display: inline-block; font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; padding: 2px 8px; border-radius: 999px;
+    background: rgba(201,139,255,0.10); color: var(--accent);
+    border: 1px solid rgba(201,139,255,0.25);
+    margin-left: 8px; vertical-align: middle;
+  }
+  .item.note .tag { background: rgba(255,184,107,0.10); color: var(--warm); border-color: rgba(255,184,107,0.25); }
+  footer {
+    margin-top: 48px; padding-top: 18px;
+    border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 12.5px;
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  }
+  footer a { color: var(--muted); text-decoration: none; border-bottom: 1px dashed var(--line); }
+  footer a:hover { color: var(--text); }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="eyebrow"><span class="dot"></span> Daily Brief · Friday 26 Jun 2026</span>
+    <h1>AI Automation, today.</h1>
+    <p class="sub">Five Claude Code shifts worth your attention, plus three signals from the wider agent market.</p>
+
+    <div class="section-title">
+      <h2>Claude Code · Top 5</h2>
+      <span class="count">recent weeks</span>
+    </div>
+    <div class="stack">
+      <article class="item">
+        <div class="num">01</div>
+        <div>
+          <h3>Sub-agents now spawn sub-agents <span class="tag">Wk 24 · Jun 8</span></h3>
+          <p>Background chains run up to five levels deep. Layered task decomposition without orchestration glue — a lead agent delegates to specialists working in parallel on the same filesystem.</p>
+        </div>
+      </article>
+      <article class="item">
+        <div class="num">02</div>
+        <div>
+          <h3>Auto mode goes everywhere <span class="tag">Wk 21–23 · May–Jun</span></h3>
+          <p>Permission prompts replaced by a background safety classifier. Now live on Pro, Bedrock, Vertex and Foundry across Opus 4.7 / 4.8 — the middle ground between approve-everything and <code>--dangerously-skip-permissions</code>.</p>
+        </div>
+      </article>
+      <article class="item">
+        <div class="num">03</div>
+        <div>
+          <h3>Claude Opus 4.8 is the new default <span class="tag">Wk 22 · May 25</span></h3>
+          <p>High effort on by default, <code>/effort xhigh</code> for the hardest tasks, fast mode at $10/$50 per MTok. Ships alongside dynamic workflows that orchestrate hundreds of subagents from a Claude-written script.</p>
+        </div>
+      </article>
+      <article class="item">
+        <div class="num">04</div>
+        <div>
+          <h3>Agent view + <code>/goal</code> <span class="tag">Wk 20 · May 11</span></h3>
+          <p><code>claude agents</code> opens one screen for every session — what's running, what's blocked on you, what's done. <code>/goal</code> keeps Claude working across turns until a completion condition holds.</p>
+        </div>
+      </article>
+      <article class="item">
+        <div class="num">05</div>
+        <div>
+          <h3>Computer use lands in the CLI <span class="tag">Wk 14 · Mar 30</span></h3>
+          <p>Claude opens native apps, clicks through UI and verifies changes from your terminal. Useful for closing the loop on anything only a GUI can confirm — visual regressions, OAuth flows, packaged installers.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="section-title">
+      <h2>Also worth noting</h2>
+      <span class="count">wider market</span>
+    </div>
+    <div class="stack">
+      <article class="item note">
+        <div class="num">06</div>
+        <div>
+          <h3>Gartner: $206.5B in agent-software spend this year <span class="tag">+139% YoY</span></h3>
+          <p>The fastest-growing slice of enterprise software. From $86.4B in 2025 — pricing power is shifting from seat-licences to agent-runtime.</p>
+        </div>
+      </article>
+      <article class="item note">
+        <div class="num">07</div>
+        <div>
+          <h3>Microsoft launches "Autopilots" with Scout <span class="tag">Entra-identified</span></h3>
+          <p>Always-on autonomous agents with their own governed identity. Pairs with the new Work IQ APIs (Jun 16) exposing generic MCP tools and a semantic index over org behaviour.</p>
+        </div>
+      </article>
+      <article class="item note">
+        <div class="num">08</div>
+        <div>
+          <h3>OpenAI previews GPT-5.6, Apple ships redesigned Siri <span class="tag">model cycle</span></h3>
+          <p>GPT-5.6 targeted for late June as a meaningful step over 5.5. Apple's Siri overhaul ships AI to people who've never opened ChatGPT — distribution, not capability, is now the bottleneck.</p>
+        </div>
+      </article>
+    </div>
+
+    <footer>
+      <span>Generated 26 Jun 2026 · auto-refreshed daily</span>
+      <span><a href="https://code.claude.com/docs/en/whats-new">code.claude.com/whats-new</a></span>
+    </footer>
+  </main>
+</body>
+</html>
