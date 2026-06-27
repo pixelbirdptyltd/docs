@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Automation Digest — 27 Jun 2026</title>
+  <style>
+    :root {
+      --bg: #0a0f0d;
+      --panel: #11181500;
+      --card: #0f1613;
+      --line: #1c2a23;
+      --text: #e7f0ea;
+      --muted: #8aa097;
+      --accent: #07c983;
+      --accent-2: #16a34a;
+      --accent-dim: #15803d;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); }
+    body {
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      background:
+        radial-gradient(1200px 600px at 10% -10%, rgba(7,201,131,0.10), transparent 60%),
+        radial-gradient(900px 500px at 110% 10%, rgba(22,163,74,0.08), transparent 60%),
+        var(--bg);
+      min-height: 100vh;
+    }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 56px 28px 80px; }
+    header { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 36px; }
+    .tag {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--accent); font-weight: 600;
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); }
+    h1 {
+      font-size: clamp(34px, 5vw, 52px);
+      line-height: 1.05;
+      margin: 10px 0 6px;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+    }
+    h1 .grad {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .date { color: var(--muted); font-size: 14px; }
+    .lede { color: var(--muted); font-size: 16px; max-width: 64ch; margin: 18px 0 0; }
+
+    section { margin-top: 40px; }
+    .section-title {
+      display: flex; align-items: center; gap: 12px;
+      font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--muted); font-weight: 600; margin-bottom: 16px;
+    }
+    .section-title::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+    .grid { display: grid; gap: 12px; }
+    .card {
+      border: 1px solid var(--line);
+      background: var(--card);
+      border-radius: 14px;
+      padding: 18px 20px;
+      transition: border-color .15s ease, transform .15s ease;
+    }
+    .card:hover { border-color: rgba(7,201,131,0.4); transform: translateY(-1px); }
+    .row { display: flex; align-items: baseline; gap: 14px; }
+    .num {
+      flex: 0 0 auto;
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+      color: var(--accent);
+      font-size: 14px;
+      min-width: 22px;
+    }
+    .body { flex: 1; }
+    .body h3 {
+      margin: 0 0 4px;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: -0.005em;
+    }
+    .body p { margin: 0; color: var(--muted); font-size: 14.5px; }
+    .pill {
+      display: inline-block;
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(7,201,131,0.10);
+      color: var(--accent);
+      border: 1px solid rgba(7,201,131,0.25);
+      margin-left: 8px;
+      vertical-align: 2px;
+      letter-spacing: 0.04em;
+    }
+    .pill.amber { color: #f5b454; background: rgba(245,180,84,0.08); border-color: rgba(245,180,84,0.25); }
+    .pill.red { color: #f47171; background: rgba(244,113,113,0.08); border-color: rgba(244,113,113,0.25); }
+
+    footer {
+      margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
+      color: var(--muted); font-size: 12.5px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <span class="tag"><span class="dot"></span> Daily AI Automation Digest</span>
+        <h1>What shipped <span class="grad">today</span>.</h1>
+        <div class="date">Saturday · 27 June 2026</div>
+      </div>
+    </header>
+
+    <p class="lede">A short, sharp scan of the day's AI &amp; automation news — Claude Code first, then anything else worth a glance.</p>
+
+    <section>
+      <div class="section-title">Top 5 — Claude Code</div>
+      <div class="grid">
+        <article class="card">
+          <div class="row">
+            <div class="num">01</div>
+            <div class="body">
+              <h3>Artifacts go live <span class="pill">beta</span></h3>
+              <p>Turn a Claude Code session's output into a live, shareable web page that updates in place as work progresses. Beta on Team &amp; Enterprise, with private org-only sharing and version history.</p>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="row">
+            <div class="num">02</div>
+            <div class="body">
+              <h3>Nested sub-agents, 3 levels deep</h3>
+              <p>Parent agents can now spawn children up to three layers down — enabling clean task decomposition across multiple modules. Paired with per-agent cost attribution.</p>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="row">
+            <div class="num">03</div>
+            <div class="body">
+              <h3>Opus 4.6 — 1M context, fully rolled out</h3>
+              <p>The 1M-token window is now available to Max, Team, and Enterprise users. Roughly 750,000 words of code &amp; context in a single conversation.</p>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="row">
+            <div class="num">04</div>
+            <div class="body">
+              <h3><code>/cd</code> &amp; <code>/rewind</code> — session control</h3>
+              <p><code>/cd</code> moves a session to a new working directory mid-conversation without rebuilding the prompt cache. <code>/rewind</code> restores a conversation from before <code>/clear</code> was run.</p>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="row">
+            <div class="num">05</div>
+            <div class="body">
+              <h3>Community tool marketplace + fallback models</h3>
+              <p>Discover and share community tools from inside Claude Code. <code>fallbackModel</code> config builds resilient model chains so a single provider blip doesn't kill the run.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">Also worth noting</div>
+      <div class="grid">
+        <article class="card">
+          <div class="row">
+            <div class="num">06</div>
+            <div class="body">
+              <h3>Anthropic ships Fable 5 + Mythos 5 <span class="pill amber">policy watch</span></h3>
+              <p>Launched 9 June. Three days later the US issued an export-control directive citing national security concerns — worth tracking if you build on the new tier.</p>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="row">
+            <div class="num">07</div>
+            <div class="body">
+              <h3>Meta cuts ~8,000 in AI restructuring <span class="pill red">labor impact</span></h3>
+              <p>Tech sector layoffs have crossed 100,000 in 2026, with a growing share attributed directly to AI automation displacing workflow roles.</p>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="row">
+            <div class="num">08</div>
+            <div class="body">
+              <h3>HPE × NVIDIA expand the agentic stack</h3>
+              <p>HPE's AI Factory portfolio adds NVIDIA Vera CPU for agent orchestration and the NVIDIA Agent Toolkit for managing autonomous multi-agent systems in production.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <div>Built by your daily routine · sources: Anthropic release notes, Claude Code changelog, devFlokers, automation.com, crescendo.ai</div>
+      <div>v1 · 27.06.2026</div>
+    </footer>
+  </div>
+</body>
+</html>
