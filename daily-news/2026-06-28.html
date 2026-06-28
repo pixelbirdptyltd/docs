@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AI Automation Daily — 28 June 2026</title>
+<style>
+  :root{
+    --bg:#0b0d12; --fg:#e7ecf3; --muted:#8a93a6; --line:#1c2030;
+    --accent:#7c5cff; --accent2:#22d3a6; --card:#10131c;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font:16px/1.55 ui-sans-serif,system-ui,-apple-system,Segoe UI,Inter,Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent2);text-decoration:none;border-bottom:1px solid transparent;transition:border-color .15s}
+  a:hover{border-color:var(--accent2)}
+  .wrap{max-width:760px;margin:0 auto;padding:48px 24px 80px}
+  header{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:32px}
+  .brand{font-weight:700;letter-spacing:-.01em;font-size:18px}
+  .brand .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:8px;vertical-align:middle;box-shadow:0 0 12px var(--accent)}
+  .date{color:var(--muted);font-variant-numeric:tabular-nums;font-size:13px}
+  h1{font-size:34px;line-height:1.1;letter-spacing:-.02em;margin:0 0 8px}
+  h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lede{color:var(--muted);font-size:15px;margin:0 0 36px}
+  h2{font-size:13px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin:40px 0 14px;font-weight:600}
+  ol.list{list-style:none;padding:0;margin:0;counter-reset:n}
+  ol.list li{counter-increment:n;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px 16px 56px;margin:10px 0;position:relative;transition:border-color .15s,transform .15s}
+  ol.list li:hover{border-color:#2a3046;transform:translateY(-1px)}
+  ol.list li::before{content:counter(n,decimal-leading-zero);position:absolute;left:16px;top:14px;font-weight:700;font-size:14px;color:var(--accent);font-variant-numeric:tabular-nums}
+  .item-title{font-weight:600;font-size:15px;margin:0 0 4px}
+  .item-body{color:var(--muted);font-size:14px;margin:0}
+  .tag{display:inline-block;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent2);border:1px solid #1f3a32;background:#0e1a17;padding:2px 8px;border-radius:999px;margin-right:8px;vertical-align:middle}
+  footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  footer a{color:var(--muted);border-bottom:1px dotted #303651}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="dot"></span>AI Automation Daily</div>
+    <div class="date">Sun · 28 Jun 2026</div>
+  </header>
+
+  <h1>The 5 biggest <span class="grad">Claude Code</span> updates this week</h1>
+  <p class="lede">Plus three other automation moves worth a glance — distilled to eight points.</p>
+
+  <h2>Claude Code · Top 5</h2>
+  <ol class="list">
+    <li>
+      <p class="item-title"><span class="tag">New</span>Dynamic workflows on by default</p>
+      <p class="item-body">Max, Team and API users now get multi-agent orchestration out of the box. Ask Claude to build a workflow, or flip on <code>ultracode</code> for code-shaped tasks.</p>
+    </li>
+    <li>
+      <p class="item-title"><span class="tag">Model</span>Opus 4.8 ships</p>
+      <p class="item-body">Stronger coding, agentic and reasoning skills than 4.7. Fast-mode on 4.7 is deprecated and is removed on 24 July — migrate to 4.8 fast-mode now.</p>
+    </li>
+    <li>
+      <p class="item-title"><span class="tag">CLI</span><code>claude mcp login</code> / <code>logout</code></p>
+      <p class="item-body">Authenticate MCP servers straight from the shell instead of the interactive <code>/mcp</code> menu. Stored creds can be cleared in one command.</p>
+    </li>
+    <li>
+      <p class="item-title"><span class="tag">UX</span><code>/rewind</code> survives <code>/clear</code></p>
+      <p class="item-body">You can now resume a conversation from before you cleared it. Combined with background-subagent prompts surfacing in the main session (instead of auto-denying), recoverability is sharply better.</p>
+    </li>
+    <li>
+      <p class="item-title"><span class="tag">Share</span>Artifacts beta on Team &amp; Enterprise</p>
+      <p class="item-body">Turn a session's output into a live, shareable page on claude.ai that updates in place as the session runs — useful for live dashboards and status pages.</p>
+    </li>
+  </ol>
+
+  <h2>Also worth noting</h2>
+  <ol class="list" start="6">
+    <li>
+      <p class="item-title"><span class="tag">M&amp;A</span>Salesforce buying Fin for ~$3.6B</p>
+      <p class="item-body">Autonomous-agent platform folded into Agentforce — bets on omni-channel CX automation (chat, email, phone, SMS, WhatsApp, Slack).</p>
+    </li>
+    <li>
+      <p class="item-title"><span class="tag">Security</span>OpenAI launches GPT‑5.5‑Cyber + Daybreak</p>
+      <p class="item-body">Threat modelling, vuln-finding, patching and remediation as an automated loop. 85.6% on CyberGym, well ahead of the base GPT‑5.5.</p>
+    </li>
+    <li>
+      <p class="item-title"><span class="tag">Market</span>Gartner: agent software hits $206B in 2026</p>
+      <p class="item-body">Up 139% YoY. Orchestration and governance — not raw model quality — are now where vendors are competing.</p>
+    </li>
+  </ol>
+
+  <footer>
+    <div>Compiled automatically · sources: Anthropic release notes, Releasebot, Build Fast with AI, mean.ceo, Gartner</div>
+    <div>Next run · 29 Jun 2026</div>
+  </footer>
+</div>
+</body>
+</html>
