@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Automation Daily — 30 Jun 2026</title>
+<style>
+  :root{
+    --bg:#0b0d12; --panel:#11141b; --line:#1f2430;
+    --ink:#e7ecf3; --mute:#8b94a7; --accent:#ffb866; --tag:#2a3142;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font:16px/1.55 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:720px;margin:0 auto;padding:56px 24px 96px}
+  header{display:flex;align-items:baseline;justify-content:space-between;
+    border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:36px}
+  h1{font-size:22px;letter-spacing:-0.01em;margin:0;font-weight:600}
+  h1 span{color:var(--accent)}
+  .date{color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
+  h2{font-size:11px;letter-spacing:0.16em;text-transform:uppercase;
+    color:var(--mute);margin:40px 0 14px;font-weight:600}
+  ol{list-style:none;counter-reset:n;padding:0;margin:0}
+  li{counter-increment:n;position:relative;padding:18px 0 18px 44px;
+    border-bottom:1px solid var(--line)}
+  li:last-child{border-bottom:none}
+  li::before{content:counter(n,decimal-leading-zero);position:absolute;left:0;top:20px;
+    font-variant-numeric:tabular-nums;color:var(--accent);font-weight:600;
+    font-size:13px;letter-spacing:0.02em}
+  .title{font-size:16px;font-weight:600;margin:0 0 4px;line-height:1.4}
+  .body{color:var(--mute);font-size:14px;margin:0}
+  .tag{display:inline-block;font-size:10px;letter-spacing:0.1em;
+    text-transform:uppercase;color:var(--ink);background:var(--tag);
+    padding:3px 8px;border-radius:4px;margin-right:8px;vertical-align:1px}
+  footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);
+    color:var(--mute);font-size:12px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  footer a{color:var(--mute);text-decoration:none;border-bottom:1px dotted var(--line)}
+  footer a:hover{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>AI Automation <span>Daily</span></h1>
+    <div class="date">Tue, 30 Jun 2026</div>
+  </header>
+
+  <h2>Five biggest Claude Code updates</h2>
+  <ol>
+    <li>
+      <p class="title"><span class="tag">Wk 26</span>MCP login from the shell</p>
+      <p class="body"><code>claude mcp login</code> authenticates a configured MCP server without the interactive menu; <code>claude mcp logout</code> clears credentials. Cleaner CI and headless flows.</p>
+    </li>
+    <li>
+      <p class="title"><span class="tag">Wk 25</span>Artifacts — live shareable session pages</p>
+      <p class="body">Sessions can now publish to a live claude.ai page that updates in place. Useful for PR walkthroughs, incident pages and dashboards. Beta on Team / Enterprise.</p>
+    </li>
+    <li>
+      <p class="title"><span class="tag">Wk 24</span><code>/cd</code> + nested sub-agents</p>
+      <p class="body">Move a session to a new working directory mid-conversation without rebuilding the prompt cache. Sub-agents can also now spawn sub-agents up to five levels deep.</p>
+    </li>
+    <li>
+      <p class="title"><span class="tag">Wk 23</span>Auto mode on Bedrock / Vertex / Foundry</p>
+      <p class="body">Background safety classifier replaces permission prompts on third-party providers for Opus 4.7 and 4.8 — finally usable in locked-down enterprise envs.</p>
+    </li>
+    <li>
+      <p class="title"><span class="tag">Wk 22</span>Opus 4.8 + dynamic workflows</p>
+      <p class="body">Opus 4.8 is the new default on Max / Team Premium / Enterprise PAYG, high effort by default, <code>/effort xhigh</code> for the hardest tasks. Dynamic workflows orchestrate hundreds of subagents from a script Claude writes.</p>
+    </li>
+  </ol>
+
+  <h2>Also worth noting</h2>
+  <ol>
+    <li>
+      <p class="title">AI agent software spend → $206.5B in 2026</p>
+      <p class="body">Up 139% YoY from $86.4B — fastest-growing slice of enterprise software. HPE extended its agentic strategy across GreenLake and Morpheus at Discover 2026.</p>
+    </li>
+    <li>
+      <p class="title">Meta cuts 8,000 in AI restructuring</p>
+      <p class="body">~10% of headcount out; 7,000 reassigned to AI teams. Brings 2026 tech-sector cuts past 100,000, most attributed directly to automation.</p>
+    </li>
+    <li>
+      <p class="title">Governance is the new bottleneck</p>
+      <p class="body">GSPANN: 74% of agent deployments get rolled back without governance in place. FactMR projects the AI-agent audit &amp; assurance market to grow at 44% CAGR through 2036.</p>
+    </li>
+  </ol>
+
+  <footer>
+    <span>Compiled 30 Jun 2026 · sources: Anthropic, Crescendo, TechCrunch, Gartner, Releasebot</span>
+    <span><a href="https://code.claude.com/docs/en/whats-new">code.claude.com/whats-new</a></span>
+  </footer>
+</div>
+</body>
+</html>
